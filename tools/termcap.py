@@ -185,6 +185,8 @@ def draw_frame(
     header: str,
     caption: str | None,
     band_style: str = "bar",
+    mascot: str = "none",
+    mascot_phase: float = 0.0,
 ) -> Image.Image:
     img = Image.new("RGB", (W, H), BG)
     d = ImageDraw.Draw(img)
@@ -213,6 +215,11 @@ def draw_frame(
     # cursor
     if cursor_on:
         d.rectangle([PAD + f_end_x(lines), y - 4, PAD + f_end_x(lines) + 14, y + BODY_FONT - 4], fill=INK)
+
+    # the small character, in its own card in the corner of the terminal
+    if mascot and mascot != "none":
+        from mascot import draw as draw_mascot  # lazy: mascot imports termcap
+        draw_mascot(img, mascot, mascot_phase, W, H - BAND_H)
 
     # caption band - the one rule broken on purpose
     if caption is not None:

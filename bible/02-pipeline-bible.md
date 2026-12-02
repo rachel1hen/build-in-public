@@ -52,6 +52,21 @@ python tools/make_episode.py --episode ep01 --skip-capture        # reuse an ear
 Two caption styles ship: `bar` (the default, a solid lower-third with an orange rule) and
 `rule` (the same text with a short orange mark and no bar). The default is the better one.
 
+Three character styles ship too:
+
+```bash
+python tools/make_episode.py --episode ep01 --mascot dancer     # a small person that dances
+python tools/make_episode.py --episode ep01 --mascot portrait   # a generated anime face
+python tools/make_episode.py --episode ep01 --mascot none       # the terminal alone
+```
+
+The episode spec can set it instead, so a rebuild without the flag keeps the same face:
+`{"mascot": "dancer"}` in `episodes/<id>/spec.json`.
+
+`dancer` is drawn in code and needs nothing. `portrait` reads `assets/mascot/portrait.png`
+and **falls back to the dancer when that file is absent**, so a missing asset can never break
+a build - drop the portrait in and rebuild and the same episode gets the face.
+
 ---
 
 ## 2. The four steps, if you want to run them by hand

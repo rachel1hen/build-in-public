@@ -22,12 +22,28 @@ behind them, not an opinion about a tool.
 | Codec | H.264 video, AAC stereo audio |
 | Voice | one Edge TTS voice, `en-US-GuyNeural` by default |
 | Captions | burned in, one line per spoken sentence, at the bottom |
-| Visuals | the terminal, plus a caption band. Nothing else |
+| Visuals | the terminal, one small character, a caption band. Nothing else |
 | Music | one bed under the voice at low volume, or none |
 
 **The one screen.** A terminal window fills the frame. A dim breadcrumb sits at the top with
 the episode title. Commands are typed one character at a time while the voice-over talks over
 them. Output prints as it arrives. Nothing else is ever on screen.
+
+**The character.** A small figure sits in its own card in the bottom-right corner of the
+terminal, and it moves while the command types. It is the channel's one piece of warmth in a
+cold terminal, and it is what makes the frame feel inhabited rather than recorded. Two
+options, one switch (`--mascot`, or `"mascot"` in the episode spec):
+
+| mode | what it is |
+|---|---|
+| `dancer` | a small person drawn in code, dancing while the command types. No asset, no network, identical in CI and on this machine |
+| `portrait` | a generated anime face cut into a circle, bobbing in the same corner. Uses `assets/mascot/portrait.png` and falls back to the dancer when that file is absent |
+| `none` | no character. The terminal alone |
+
+The rules it follows: it is small, it lives in its own opaque card so terminal text never
+bleeds through it, it uses only the three colours already in the world, it never covers the
+command line or the caption band, and it never carries a claim. The accent colour on its
+eyes and collar is the only bright thing on it.
 
 **The caption band** is a solid bar across the bottom with one orange rule on its left edge -
 the only accent in the frame. It is a broadcast lower-third over terminal footage, not part of
@@ -148,6 +164,8 @@ breathe.
   they may never depict a terminal, a browser or a result.
 - **No emoji.** One accent colour, no icons.
 - **No more than 30 seconds.**
+- **No detail for its own sake.** One idea, one number. The character is warmth, not content:
+  it never carries a claim, a fact or a second idea.
 
 ---
 

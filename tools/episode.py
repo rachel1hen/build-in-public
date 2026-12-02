@@ -45,6 +45,7 @@ class Episode:
     band_style: str
     beats: list[Beat]
     out_dir: Path
+    mascot: str = "dancer"
 
     @staticmethod
     def load(spec_path: Path, out_dir: Path) -> "Episode":
@@ -67,6 +68,7 @@ class Episode:
             band_style=spec.get("band_style", "bar"),
             beats=beats,
             out_dir=out_dir,
+            mascot=spec.get("mascot", "dancer"),
         )
 
 
@@ -191,7 +193,8 @@ def render_frames(ep: Episode, captions: list[dict]) -> int:
         lines, header, cursor = _visible_lines(ep, t)
         cap = _active_caption(captions, t)
         img = termcap.draw_frame(
-            lines, cursor, header, cap, band_style=ep.band_style
+            lines, cursor, header, cap, band_style=ep.band_style,
+            mascot=ep.mascot, mascot_phase=t
         )
         img.save(frames_dir / f"{n:05d}.png")
     return total

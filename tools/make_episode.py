@@ -28,6 +28,8 @@ def main() -> int:
     ap.add_argument("--bgm", default=None, help="optional music bed")
     ap.add_argument("--band-style", default=None, choices=["bar", "rule"],
                     help="caption band style")
+    ap.add_argument("--mascot", default=None, choices=["none", "dancer", "portrait"],
+                    help="the small character in the corner of the terminal")
     ap.add_argument("--skip-capture", action="store_true",
                     help="reuse the output of an earlier capture run")
     args = ap.parse_args()
@@ -41,6 +43,8 @@ def main() -> int:
     ep = episode.Episode.load(spec_path, out_dir)
     if args.band_style:
         ep.band_style = args.band_style
+    if args.mascot:
+        ep.mascot = args.mascot
     out_dir.mkdir(parents=True, exist_ok=True)
 
     print(f"[1/4] capture: {sum(1 for b in ep.beats if b.cmd)} real commands")

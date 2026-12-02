@@ -1,0 +1,32 @@
+# build-in-public video pipeline
+#
+# Every credential this pipeline can use is declared here so the count is
+# checkable on screen and in CI. All of them are empty on purpose: the
+# pipeline uses no paid account, so nothing needs filling in.
+#
+# Check it with:  python tools/check_keys.py assets/pipeline-config.toml
+
+[voice]
+# Edge TTS. No key, no account, no signup.
+edge_tts_api_key = ""
+
+[images]
+# Free image generation, or a browser session the operator signs into
+# themselves. The browser route needs no key at all.
+image_provider_api_key = ""
+
+[stock]
+# Paid stock footage. Deliberately unused.
+pexels_api_keys = []
+pixabay_api_keys = []
+
+[video]
+# Paid text-to-video. Deliberately unused: video generation costs credits,
+# so stills are made first and a paid clip only after one is approved.
+video_api_key = ""
+video_api_token = ""
+
+[publish]
+# YouTube upload. Left empty on purpose; publishing is a separate job.
+youtube_api_key = ""
+youtube_refresh_token = ""

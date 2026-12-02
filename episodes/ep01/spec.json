@@ -1,0 +1,36 @@
+{
+  "id": "ep01",
+  "title": "I Made This Video With Zero API Keys",
+  "voice": "en-US-GuyNeural",
+  "band_style": "bar",
+  "beats": [
+    {
+      "say": "This video was made with zero API keys.",
+      "cmd": "python -c \"import edge_tts;print('edge-tts',edge_tts.__version__,'- no account, no key')\"",
+      "label": "build-in-public - voice",
+      "dwell": 0.7
+    },
+    {
+      "say": "The voice you are hearing is Edge TTS. No account. No key.",
+      "label": "build-in-public - voice",
+      "dwell": 0.6
+    },
+    {
+      "say": "So let me count the credentials in the whole config.",
+      "cmd": "python tools/check_keys.py assets/pipeline-config.toml",
+      "label": "build-in-public - credentials",
+      "dwell": 0.8
+    },
+    {
+      "say": "Zero. And the video is running right now.",
+      "cmd": "ffprobe -v error -select_streams v:0 -show_entries stream=width,height,codec_name:format=duration -of csv=p=0 assets/source.mp4",
+      "label": "build-in-public - proof",
+      "dwell": 0.9
+    },
+    {
+      "say": "Where the images came from costs credits I'll show you next time. Subscribe if you want that.",
+      "label": "build-in-public - next",
+      "dwell": 0.7
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+# build artifacts and local state
+.venv/
+out/
+__pycache__/
+*.pyc
+.DS_Store
+
+# the frames are large and are rebuilt by the pipeline
+out/**/frames/

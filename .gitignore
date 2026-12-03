@@ -7,3 +7,7 @@ __pycache__/
 
 # the frames are large and are rebuilt by the pipeline
 out/**/frames/
+
+# the voice reference and the audio cut from it: these belong in the secrets,
+# never in the repository
+voices/

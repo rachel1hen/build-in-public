@@ -1,0 +1,2 @@
+# The voice model. Torch comes with it, on the CPU build the runner needs.
+chatterbox-tts>=0.1

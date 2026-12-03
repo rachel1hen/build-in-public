@@ -65,9 +65,9 @@ def proof_capture(out_dir: Path) -> dict:
     }
 
 
-def proof_refusal(out_dir: Path) -> dict:
+def proof_refusal(ep_id: str, out_dir: Path) -> dict:
     """The assembler must refuse and explain, not write a silent file."""
-    frames = out_dir / "ep01" / "frames"
+    frames = out_dir / ep_id / "frames"
     target = out_dir / "proof-assembler" / "should-not-exist.mp4"
     message = ""
     try:
@@ -110,7 +110,7 @@ def main() -> int:
 
     results = {
         "capture_runs_commands": proof_capture(out),
-        "assembler_refuses": proof_refusal(out),
+        "assembler_refuses": proof_refusal(args.episode, out),
         "captions_match_speech": proof_captions(args.episode, out),
     }
     for name, res in results.items():

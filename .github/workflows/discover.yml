@@ -1,0 +1,71 @@
+name: Discover
+
+on:
+  workflow_dispatch:
+    inputs:
+      days:
+        description: "How far back to look"
+        required: false
+        default: "7"
+      min_stars:
+        description: "The least a repository may have"
+        required: false
+        default: "20"
+  schedule:
+    # Every morning. The clip that is made today is made from yesterday's list.
+    - cron: "23 4 * * *"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: discover-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  discover:
+    name: find the next subject
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Find the candidates
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          python tools/discover.py \
+            --days "${{ inputs.days || 7 }}" \
+            --min-stars "${{ inputs.min_stars || 20 }}" \
+            --out "episodes/discover/$(date -u +%F).json"
+
+      - name: Check the shortlist
+        run: |
+          python - <<'PY'
+          import json, os, glob
+          files = sorted(glob.glob("episodes/discover/*.json"))
+          assert files, "nothing was written"
+          body = json.load(open(files[-1], encoding="utf-8"))
+          rows = body["shortlist"]
+          assert rows, "the shortlist is empty"
+          print(f"{len(rows)} entries, {body['counts']}")
+          for row in rows[:5]:
+              print(" ", row.get("repo") or row.get("title", "")[:60])
+          PY
+
+      - name: Keep the shortlist
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add "episodes/discover"
+          git commit -m "discover: the candidates for $(date -u +%F)" || echo "nothing to commit"
+          git push
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: discover
+          path: episodes/discover

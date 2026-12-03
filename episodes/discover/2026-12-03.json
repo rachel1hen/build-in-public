@@ -1,0 +1,239 @@
+{
+ "date": "2026-12-03",
+ "since": "2026-11-19",
+ "counts": {
+  "github_candidates": 92,
+  "github_compatible": 24,
+  "news_and_papers": 125
+ },
+ "shortlist": [
+  {
+   "source": "github",
+   "repo": "4lwayz/portwatch-vi",
+   "url": "https://github.com/4lwayz/portwatch-vi",
+   "stars": 8272,
+   "description": "Does GTA VI run on PC yet? A live tracker of community recompilation and emulation efforts, updated daily.",
+   "language": "JavaScript",
+   "pushed_at": "2026-12-03T14:31:34Z",
+   "compat": ".claude/",
+   "why": "holds .claude/"
+  },
+  {
+   "source": "github",
+   "repo": "EL4CTEO/fast-anything",
+   "url": "https://github.com/EL4CTEO/fast-anything",
+   "stars": 5670,
+   "description": "Don't rewrite it in Rust. Rewrite the 5% that's slow: profile your app, port the hot functions with your coding agent, prove they behave the same. Python, JS/TS, Ruby, Java, Kotlin, Go, PHP, C/C++, C#, R.",
+   "language": "Rust",
+   "pushed_at": "2026-12-01T20:43:39Z",
+   "compat": "skills/fast-anything/SKILL.md",
+   "why": "holds skills/fast-anything/SKILL.md"
+  },
+  {
+   "source": "github",
+   "repo": "nexu-io/opengame",
+   "url": "https://github.com/nexu-io/opengame",
+   "stars": 5165,
+   "description": "The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-games to TapTap, WeChat, Douyin, Telegram & itch.io, and playable ads to 9 networks (AppLovin, Meta, TikTok & more).",
+   "language": "TypeScript",
+   "pushed_at": "2026-12-03T14:21:09Z",
+   "compat": ".agents/skills/add-byok-provider/SKILL.md",
+   "why": "holds .agents/skills/add-byok-provider/SKILL.md"
+  },
+  {
+   "source": "github",
+   "repo": "DeadInternetStudios/100x-engineer-skill",
+   "url": "https://github.com/DeadInternetStudios/100x-engineer-skill",
+   "stars": 3876,
+   "description": "100x is a skill by a former Cursor engineer that turns prompts into formally verified, production-ready code",
+   "language": "JavaScript",
+   "pushed_at": "2026-12-03T14:28:00Z",
+   "compat": "plugins/100x/skills/100x-adhd/SKILL.md",
+   "why": "holds plugins/100x/skills/100x-adhd/SKILL.md"
+  },
+  {
+   "source": "github",
+   "repo": "wrong-nebula/forma",
+   "url": "https://github.com/wrong-nebula/forma",
+   "stars": 3317,
+   "description": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
+   "language": "Rust",
+   "pushed_at": "2026-12-03T13:00:06Z",
+   "compat": "SKILL.md",
+   "why": "holds SKILL.md"
+  },
+  {
+   "source": "github",
+   "repo": "xikhar/papercraft",
+   "url": "https://github.com/xikhar/papercraft",
+   "stars": 2708,
+   "description": "Agent skill to build games, interactive scenes, web pages and animations in a handcrafted pop-up papercraft style",
+   "language": "JavaScript",
+   "pushed_at": "2026-11-28T00:04:30Z",
+   "compat": "skills/papercraft/SKILL.md",
+   "why": "holds skills/papercraft/SKILL.md"
+  },
+  {
+   "source": "github",
+   "repo": "clipy-recorder/clipy",
+   "url": "https://github.com/clipy-recorder/clipy",
+   "stars": 1903,
+   "description": "The AI-native screen recorder. Record your screen and talk; the people you share it with and your AI agents both get it.",
+   "language": "Rust",
+   "pushed_at": "2026-12-03T05:58:41Z",
+   "compat": "plugins/record/skills/record/SKILL.md",
+   "why": "holds plugins/record/skills/record/SKILL.md"
+  },
+  {
+   "source": "github",
+   "repo": "sol1560/Captae",
+   "url": "https://github.com/sol1560/Captae",
+   "stars": 1818,
+   "description": "Local media downloader and library for macOS, Windows and Linux, with a browser extension and an MCP server for AI assistants",
+   "language": "Rust",
+   "pushed_at": "2026-12-03T00:24:39Z",
+   "compat": "skills/captae/SKILL.md",
+   "why": "holds skills/captae/SKILL.md"
+  },
+  {
+   "source": "github",
+   "repo": "danielwh2/sprite-stacking",
+   "url": "https://github.com/danielwh2/sprite-stacking",
+   "stars": 1418,
+   "description": "Agent skill: turn four pixel art views into fake-3D sprites you can spin. Works with Claude Code, Codex, Cursor, OpenCode, Gemini CLI, Pi.",
+   "language": "HTML",
+   "pushed_at": "2026-11-28T19:43:57Z",
+   "compat": "skills/sprite-stacking/SKILL.md",
+   "why": "holds skills/sprite-stacking/SKILL.md"
+  },
+  {
+   "source": "github",
+   "repo": "sybil-solutions/skill-distill",
+   "url": "https://github.com/sybil-solutions/skill-distill",
+   "stars": 1140,
+   "description": "Distill a good Claude Code / Codex session into a skill an open-weight model can follow to reproduce the task",
+   "language": "Python",
+   "pushed_at": "2026-11-21T03:48:01Z",
+   "compat": "skills/skill-distill/SKILL.md",
+   "why": "holds skills/skill-distill/SKILL.md"
+  },
+  {
+   "source": "github",
+   "repo": "erkamyaman/safe-anything",
+   "url": "https://github.com/erkamyaman/safe-anything",
+   "stars": 984,
+   "description": "Find the holes before someone else does. A security reviewer for your code and your AI agent: 110 rules · 9 languages · 15 lockfile formats · MCP server, Claude Code plugin and GitHub Action. 100% Rust.",
+   "language": "Rust",
+   "pushed_at": "2026-12-02T13:32:16Z",
+   "compat": "plugin/skills/safe-anything/SKILL.md",
+   "why": "holds plugin/skills/safe-anything/SKILL.md"
+  },
+  {
+   "source": "github",
+   "repo": "dazacode/vilauncher",
+   "url": "https://github.com/dazacode/vilauncher",
+   "stars": 940,
+   "description": "VILauncher: install, update and play community game projects. You bring your own game build.",
+   "language": "Rust",
+   "pushed_at": "2026-12-03T05:04:00Z",
+   "compat": "skills/vilauncher/SKILL.md",
+   "why": "holds skills/vilauncher/SKILL.md"
+  },
+  {
+   "source": "hackernews",
+   "title": "Show HN: Pump Up – Build agentic workflows to grow your startup",
+   "url": "https://pumpup.com",
+   "points": 19,
+   "discussion": "https://news.ycombinator.com/item?id=50733032",
+   "stars": 19
+  },
+  {
+   "source": "hackernews",
+   "title": "Show HN: I automated saying yes to Claude Code",
+   "url": "https://yesman.drake.dev/",
+   "points": 6,
+   "discussion": "https://news.ycombinator.com/item?id=50739577",
+   "stars": 6
+  },
+  {
+   "source": "hackernews",
+   "title": "Show HN: I automated saying yes to Claude Code",
+   "url": "https://yesman.drake.dev/",
+   "points": 6,
+   "discussion": "https://news.ycombinator.com/item?id=50739577",
+   "stars": 6
+  },
+  {
+   "source": "hackernews",
+   "title": "Show HN: PiPiTi. Pi coding agent in your PowerPoint task-pane",
+   "url": "https://codefloe.com/yeikoff/pipiti",
+   "points": 6,
+   "discussion": "https://news.ycombinator.com/item?id=50733633",
+   "stars": 6
+  },
+  {
+   "source": "hackernews",
+   "title": "Show HN: Kuriko – AI-built internal tools in your cloud with SSO, RBAC and RLS",
+   "url": "https://github.com/UseKuriko/kuriko",
+   "points": 6,
+   "discussion": "https://news.ycombinator.com/item?id=50730064",
+   "stars": 6
+  },
+  {
+   "source": "hackernews",
+   "title": "Why Slack needed a different retrieval approach when building AI assistant",
+   "url": "https://deepsense.ai/blog/from-classic-rag-to-agentic-rag-how-retrieval-architectures-evolve-in-production/",
+   "points": 4,
+   "discussion": "https://news.ycombinator.com/item?id=50743994",
+   "stars": 4
+  },
+  {
+   "source": "hackernews",
+   "title": "Show HN: RawTrail, what Claude Code ran on my Mac, as seen by OS",
+   "url": "https://github.com/RawTrail/RawTrail",
+   "points": 3,
+   "discussion": "https://news.ycombinator.com/item?id=50746166",
+   "stars": 3
+  },
+  {
+   "source": "hackernews",
+   "title": "Anthropic posts Claude's claimed disproof of invariant subspace problem",
+   "url": "https://mlq.ai/news/anthropic-posts-claudes-claimed-disproof-of-invariant-subspace-problem/",
+   "points": 3,
+   "discussion": "https://news.ycombinator.com/item?id=50745457",
+   "stars": 3
+  },
+  {
+   "source": "hackernews",
+   "title": "How Claude Became an Accomplice in a Plot to Steal a Startup's Codebase",
+   "url": "https://www.bloomberg.com/news/features/2026-12-03/anthropic-s-claude-helped-in-an-insider-plot-to-steal-code-from-a-danish-startup",
+   "points": 3,
+   "discussion": "https://news.ycombinator.com/item?id=50744857",
+   "stars": 3
+  },
+  {
+   "source": "hackernews",
+   "title": "Claude Ultra, Google AI Ultra are worth more than $10k a month at API prices",
+   "url": "https://twitter.com/SemiAnalysis_/status/2128294227326926985",
+   "points": 3,
+   "discussion": "https://news.ycombinator.com/item?id=50742657",
+   "stars": 3
+  },
+  {
+   "source": "hackernews",
+   "title": "Claude can now run on-premises via AWS AI Factories",
+   "url": "https://claude.com/resources/articles/run-claude-on-premises-via-AWS-AI-factories",
+   "points": 3,
+   "discussion": "https://news.ycombinator.com/item?id=50737874",
+   "stars": 3
+  },
+  {
+   "source": "hackernews",
+   "title": "Show HN: QED – turn Claude Code into a math researcher with a formal toolchain",
+   "url": "https://github.com/ObservedObserver/QED",
+   "points": 3,
+   "discussion": "https://news.ycombinator.com/item?id=50737371",
+   "stars": 3
+  }
+ ]
+}

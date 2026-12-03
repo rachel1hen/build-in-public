@@ -1,0 +1,5 @@
+# Everything the episode job needs: the voice model, the browser that takes
+# the picture of the repository, and the drawing library.
+-r requirements-voice.txt
+playwright>=1.40
+pillow>=11

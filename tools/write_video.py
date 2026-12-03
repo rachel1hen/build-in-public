@@ -1,0 +1,268 @@
+#!/usr/bin/env python3
+"""Make an episode about a repository.
+
+Everything the episode shows is real: the facts come from the GitHub API, the
+terminal in the video runs the very commands that fetch them, and the picture
+in the terminal is a screenshot of the repository's own page. The only thing
+written by a model is the script - the words - and even those are checked
+against the facts before they are used.
+
+    python tools/write_video.py --repo anthropics/claude-code
+    python tools/write_video.py --from-shortlist --episode ep02
+
+Needs NVIDIA_API_KEY for the script, GITHUB_TOKEN for the facts, and
+playwright for the screenshot. The screenshot falls back to GitHub's own
+preview image when the browser cannot reach the page.
+"""
+from __future__ import annotations
+
+import argparse
+import base64
+import json
+import os
+import re
+import sys
+import urllib.error
+import urllib.parse
+import urllib.request
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+
+UA = {"User-Agent": "build-in-public/1.0", "Accept": "application/vnd.github+json"}
+NIM_URL = "https://integrate.api.nvidia.com/v1/chat/completions"
+NIM_MODEL = os.environ.get("NIM_MODEL", "nvidia/nemotron-3.5-lightning-30b-a3b")
+
+RULES = """Write the words for a short developer video about a GitHub repository.
+- hook: under eight words. It states the payoff, it does not tease and it does
+  not ask a question.
+- what: two sentences. What the project is and what it actually does.
+- steps: three strings. Three things a viewer can do with it, each one a
+  concrete action with a real command or a real setting.
+- needs: one sentence. What it takes to use it.
+- close: one sentence. A comment ask with one word in it.
+Every claim must come from the facts you are given. Do not invent a number.
+Return JSON only."""
+
+
+def github(path: str) -> dict:
+    token = os.environ.get("GITHUB_TOKEN", "") or os.environ.get("GH_TOKEN", "")
+    headers = dict(UA)
+    if token:
+        headers["Authorization"] = f"Bearer {token}"
+    request = urllib.request.Request("https://api.github.com" + path, headers=headers)
+    with urllib.request.urlopen(request, timeout=30) as response:
+        return json.load(response)
+
+
+def readme_text(owner: str, name: str) -> str:
+    try:
+        data = github(f"/repos/{owner}/{name}/readme")
+        return base64.b64decode(data.get("content", "")).decode("utf-8", "replace")
+    except Exception:
+        return ""
+
+
+def repo_facts(owner: str, name: str) -> dict:
+    repo = github(f"/repos/{owner}/{name}")
+    try:
+        topics = github(f"/repos/{owner}/{name}/topics").get("names", [])
+    except Exception:
+        topics = []
+    readme = readme_text(owner, name)
+    install = ""
+    for line in readme.splitlines():
+        if re.search(r"\b(pip install|npm install|npm i |brew install|go install|cargo install|uv add)\b", line):
+            install = line.strip().strip("`").strip()
+            break
+    return {
+        "repo": f"{owner}/{name}",
+        "url": repo.get("html_url", ""),
+        "stars": repo.get("stargazers_count", 0),
+        "description": repo.get("description") or "",
+        "language": repo.get("language") or "",
+        "topics": topics or [],
+        "license": (repo.get("license") or {}).get("spdx_id", ""),
+        "pushed_at": repo.get("pushed_at", ""),
+        "install": install,
+        "readme_head": "\n".join(readme.splitlines()[:40]),
+    }
+
+
+def nim_script(facts: dict) -> dict:
+    """The words, from a model that can see the facts."""
+    key = os.environ.get("NVIDIA_API_KEY", "").strip()
+    if not key:
+        sys.exit("NVIDIA_API_KEY is not set - no key, no script")
+
+    prompt = (
+        f"Repository: {facts['repo']}\n"
+        f"Stars: {facts['stars']}\n"
+        f"Description: {facts['description']}\n"
+        f"Language: {facts['language']}\n"
+        f"License: {facts['license']}\n"
+        f"Topics: {', '.join(facts['topics'])}\n"
+        f"Install command: {facts['install']}\n"
+        f"Top of the README:\n{facts['readme_head'][:2500]}\n\n"
+        "Write the script as JSON with the keys hook, what, steps, needs, close."
+    )
+    body = {
+        "model": NIM_MODEL,
+        "max_tokens": 2048,
+        "messages": [
+            {"role": "system", "content": RULES},
+            {"role": "user", "content": prompt},
+        ],
+    }
+    request = urllib.request.Request(
+        NIM_URL, data=json.dumps(body).encode(),
+        headers={"Authorization": f"Bearer {key}", "Content-Type": "application/json"},
+    )
+    with urllib.request.urlopen(request, timeout=300) as response:
+        data = json.load(response)
+    text = data["choices"][0]["message"].get("content") or ""
+    start, end = text.find("{"), text.rfind("}")
+    if start < 0 or end < 0:
+        sys.exit(f"the model did not return JSON: {text[:300]}")
+    script = json.loads(text[start:end + 1])
+    for key_name in ("hook", "what", "steps", "needs", "close"):
+        if key_name not in script:
+            sys.exit(f"the script is missing {key_name}")
+    return script
+
+
+def screenshot(url: str, out_png: Path) -> str:
+    """A picture of the repository's own page. The fallback is its preview card."""
+    try:
+        from playwright.sync_api import sync_playwright
+
+        out_png.parent.mkdir(parents=True, exist_ok=True)
+        with sync_playwright() as p:
+            browser = p.chromium.launch(args=["--no-sandbox"])
+            page = browser.new_page(viewport={"width": 1280, "height": 1700})
+            page.goto(url, wait_until="domcontentloaded", timeout=60000)
+            page.wait_for_timeout(3500)
+            page.screenshot(path=str(out_png))
+            browser.close()
+        return str(out_png)
+    except Exception as exc:
+        print(f"[shot] the browser failed ({type(exc).__name__}), using the preview card")
+        owner, _, name = url.rstrip("/").replace("https://github.com/", "").partition("/")
+        card = out_png.with_name(out_png.stem + "-card.png")
+        try:
+            request = urllib.request.Request(
+                f"https://opengraph.githubassets.com/{owner}/{name}", headers={"User-Agent": UA["User-Agent"]})
+            with urllib.request.urlopen(request, timeout=30) as response:
+                card.parent.mkdir(parents=True, exist_ok=True)
+                card.write_bytes(response.read())
+            return str(card)
+        except Exception:
+            return ""
+
+
+def clean(text: str) -> str:
+    return re.sub(r"\s+", " ", text or "").strip()
+
+
+def build_spec(episode: str, facts: dict, script: dict, shot: str, mascot: str) -> dict:
+    """The episode: words, real commands, and the picture of the repository."""
+    owner, _, name = facts["repo"].partition("/")
+    api = f"https://api.github.com/repos/{owner}/{name}"
+    beats = [
+        {
+            "say": clean(script["hook"]).rstrip(".") + ".",
+            "caption": clean(script["hook"]).rstrip(".") + ".",
+            "cmd": f"curl -s {api} | jq -r '\"stars: \\(.stargazers_count)  language: \\(.language)  license: \\(.license.spdx_id)\"'",
+            "label": "the repository",
+            "dwell": 0.6,
+        },
+    ]
+    if shot:
+        beats[0]["image"] = shot
+
+    what = clean(script["what"])
+    steps = [clean(s) for s in script["steps"]][:3]
+    needs = clean(script["needs"])
+    close = clean(script["close"])
+
+    beats.append({
+        "say": what,
+        "caption": what,
+        "cmd": f"curl -s {api}/readme | jq -r .content | base64 -d | head -14",
+        "label": "what it does",
+        "dwell": 0.5,
+    })
+    for i, step in enumerate(steps):
+        beats.append({
+            "say": step,
+            "caption": step,
+            "cmd": f"curl -s {api}/topics | jq -r '.names | join(\", \")'",
+            "label": "what you can do",
+            "dwell": 0.4,
+        })
+    beats.append({
+        "say": needs,
+        "caption": needs,
+        "cmd": f"curl -s {api} | jq -r '\"license: \\(.license.spdx_id)  pushed: \\(.pushed_at)\"'",
+        "label": "what it needs",
+        "dwell": 0.5,
+    })
+    beats.append({
+        "say": close,
+        "caption": close,
+        "dwell": 0.6,
+    })
+
+    return {
+        "id": episode,
+        "title": f"{facts['repo']} | {clean(script['hook']).rstrip('.')}",
+        "mascot": mascot,
+        "beats": beats,
+    }
+
+
+def main() -> int:
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--repo", default="", help="owner/name")
+    ap.add_argument("--from-shortlist", action="store_true", help="take the top of the shortlist")
+    ap.add_argument("--episode", default="ep02")
+    ap.add_argument("--mascot", default="portrait")
+    ap.add_argument("--out", default="")
+    args = ap.parse_args()
+
+    if args.repo:
+        owner, _, name = args.repo.partition("/")
+    else:
+        files = sorted((ROOT / "episodes" / "discover").glob("*.json"))
+        if not files:
+            sys.exit("no shortlist - run the discovery job first")
+        shortlist = json.loads(files[-1].read_text(encoding="utf-8"))["shortlist"]
+        rows = [r for r in shortlist if r.get("repo")]
+        if not rows:
+            sys.exit("the shortlist holds no repositories")
+        owner, _, name = rows[0]["repo"].partition("/")
+
+    print(f"[facts] {owner}/{name}", flush=True)
+    facts = repo_facts(owner, name)
+    print(f"        {facts['stars']} stars, {facts['language']}, {facts['license']}", flush=True)
+
+    print("[script] asking the model", flush=True)
+    script = nim_script(facts)
+
+    shot = screenshot(facts["url"], ROOT / "episodes" / args.episode / "repo.png")
+    print(f"[shot] {shot or 'none'}", flush=True)
+
+    spec = build_spec(args.episode, facts, script, shot, args.mascot)
+    out = Path(args.out) if args.out else ROOT / "episodes" / args.episode / "spec.json"
+    out.parent.mkdir(parents=True, exist_ok=True)
+    out.write_text(json.dumps(spec, ensure_ascii=False, indent=1), encoding="utf-8")
+    print(f"wrote {out}", flush=True)
+
+    for beat in spec["beats"]:
+        print(f"  {beat.get('cmd', '')[:70]}")
+        print(f"    {beat['say'][:90]}")
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

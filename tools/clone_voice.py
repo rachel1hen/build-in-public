@@ -51,6 +51,23 @@ def sentences(text: str) -> list[str]:
     return parts or [text.strip()]
 
 
+def load_model(device: str = "cpu"):
+    """The model, on the cpu. There is no gpu in this pipeline."""
+    import torch
+    from chatterbox.tts import ChatterboxTTS
+
+    torch.manual_seed(0)
+    print("loading the model on cpu", flush=True)
+    return ChatterboxTTS.from_pretrained(device=device)
+
+
+def speak(model, reference: Path, text: str, out_path: Path, temperature: float = 0.7) -> float:
+    """Speak one line and write it. Returns its length in seconds."""
+    wav = model.generate(text, audio_prompt_path=str(reference), temperature=temperature)
+    audio = wav.squeeze().cpu().numpy() if hasattr(wav, "squeeze") else wav
+    return write_wav(out_path, audio)
+
+
 def write_wav(path: Path, samples, sample_rate: int = 24000) -> float:
     """Write one sentence's audio and return its length in seconds."""
     import numpy as np
@@ -100,19 +117,16 @@ def main() -> int:
         reference = decode_reference(dict(os.environ), work)
 
     import torch
-    from chatterbox.tts import ChatterboxTTS
 
     torch.manual_seed(args.seed)
-    print(f"loading the model on cpu (reference: {reference.stat().st_size} bytes)", flush=True)
-    model = ChatterboxTTS.from_pretrained(device="cpu")
+    model = load_model("cpu")
+    print(f"reference: {reference.stat().st_size} bytes", flush=True)
 
     lines = sentences(script)
     captions: list[dict] = []
     clock = 0.0
     for i, line in enumerate(lines):
-        wav = model.generate(line, audio_prompt_path=str(reference), temperature=args.temperature)
-        audio = wav.squeeze().cpu().numpy() if hasattr(wav, "squeeze") else wav
-        length = write_wav(out / f"line{i:02d}.wav", audio)
+        length = speak(model, reference, line, out / f"line{i:02d}.wav", args.temperature)
         captions.append({"index": i, "text": line, "start": round(clock, 3),
                          "end": round(clock + length, 3),
                          "file": f"line{i:02d}.wav"})

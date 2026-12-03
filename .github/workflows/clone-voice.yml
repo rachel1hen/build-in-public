@@ -67,13 +67,14 @@ jobs:
           fi
 
       - name: Check the result
+        env:
+          EP: ${{ inputs.episode || 'sample' }}
         run: |
-          EP="${{ inputs.episode || 'sample' }}"
           test -f "out/$EP/voice/voice.json"
           test -f "out/$EP/voice/captions.srt"
           python - <<'PY'
           import json, os
-          ep = os.environ.get("EP", "sample")
+          ep = os.environ["EP"]
           manifest = json.load(open(f"out/{ep}/voice/voice.json", encoding="utf-8"))
           lines = manifest["lines"]
           assert manifest["sentences"] == len(lines), "the manifest disagrees with itself"

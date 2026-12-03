@@ -187,6 +187,7 @@ def draw_frame(
     band_style: str = "bar",
     mascot: str = "none",
     mascot_phase: float = 0.0,
+    image: str | None = None,
 ) -> Image.Image:
     img = Image.new("RGB", (W, H), BG)
     d = ImageDraw.Draw(img)
@@ -215,6 +216,24 @@ def draw_frame(
     # cursor
     if cursor_on:
         d.rectangle([PAD + f_end_x(lines), y - 4, PAD + f_end_x(lines) + 14, y + BODY_FONT - 4], fill=INK)
+
+    # a picture in the terminal: the screenshot of the repository, sitting in
+    # the window the footage is drawn in
+    if image:
+        try:
+            shot = Image.open(image).convert("RGB")
+        except Exception:
+            shot = None
+        if shot:
+            top = BODY_TOP
+            bottom = H - BAND_H - 150
+            box_w, box_h = W - 2 * PAD, bottom - top
+            shot.thumbnail((box_w, box_h), Image.LANCZOS)
+            px = (W - shot.width) // 2
+            py = top + max(0, (box_h - shot.height) // 2)
+            d.rectangle([px - 10, py - 10, px + shot.width + 10, py + shot.height + 10],
+                        fill=(8, 8, 8), outline=HAIR, width=1)
+            img.paste(shot, (px, py))
 
     # the small character, in its own card in the corner of the terminal
     if mascot and mascot != "none":

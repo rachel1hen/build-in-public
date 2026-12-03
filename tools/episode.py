@@ -15,6 +15,8 @@ from pathlib import Path
 import termcap
 import voice as voicelib
 
+ROOT = Path(__file__).resolve().parent.parent
+
 FPS = 30
 TYPE_MS = 12          # world motion: type out at 12 ms per character
 MIN_TYPING = 0.55
@@ -36,6 +38,9 @@ class Beat:
     outputs: list[str] = field(default_factory=list)
     audio: str = ""
     sentences: int = 0
+    # a picture shown in the terminal while this beat plays: the screenshot of
+    # the repository the episode is about
+    image: str = ""
 
 
 @dataclass
@@ -59,6 +64,7 @@ class Episode:
                 cwd=b.get("cwd", ""),
                 label=b.get("label", ""),
                 dwell=float(b.get("dwell", 0.45)),
+                image=str((b.get("image") or "")),
             )
             for b in spec["beats"]
         ]
@@ -95,6 +101,8 @@ def capture_all(ep: Episode) -> None:
 
 def voice_all(ep: Episode) -> list[dict]:
     """Speak every line and collect the captions from the engine's own boundaries."""
+    if os.environ.get("EPISODE_VOICE") == "clone":
+        return voice_all_cloned(ep)
     audio_dir = ep.out_dir / "audio"
     captions: list[dict] = []
     parts: list[Path] = []
@@ -113,6 +121,56 @@ def voice_all(ep: Episode) -> list[dict]:
         offset += beat.duration
     if parts:
         voicelib.merge_audio(parts, audio_dir / "voice.mp3")
+    voicelib.write_srt(captions, ep.out_dir / "captions.srt")
+    return captions
+
+
+def voice_all_cloned(ep: Episode) -> list[dict]:
+    """Speak every line in the cloned voice.
+
+    The same contract as the stock voice: one file per line, one merged track,
+    and one caption per line that starts when the line starts. The difference
+    is where the voice comes from - a reference clip held in the secrets rather
+    than a stock engine.
+    """
+    import subprocess
+
+    import clone_voice
+
+    audio_dir = ep.out_dir / "audio"
+    audio_dir.mkdir(parents=True, exist_ok=True)
+    work = audio_dir / "_work"
+    work.mkdir(exist_ok=True)
+
+    reference = clone_voice.decode_reference(dict(os.environ), work)
+    model = clone_voice.load_model("cpu")
+
+    captions: list[dict] = []
+    parts: list[Path] = []
+    offset = 0.0
+    for i, beat in enumerate(ep.beats):
+        if not beat.say:
+            continue
+        wav = audio_dir / f"beat{i:02d}.wav"
+        length = clone_voice.speak(model, reference, beat.say, wav)
+        beat.audio = str(wav)
+        parts.append(wav)
+        captions.append({"text": beat.say, "start": round(offset, 3),
+                         "end": round(offset + length, 3)})
+        beat.sentences = 1
+        beat.duration = length
+        offset += length
+        print(f"      line {i}: {length:.2f}s  {beat.say[:52]}", flush=True)
+
+    if parts:
+        listing = audio_dir / "concat.txt"
+        listing.write_text("\n".join(f"file '{p.as_posix()}'" for p in parts), encoding="utf-8")
+        subprocess.run(
+            ["ffmpeg", "-y", "-loglevel", "error", "-f", "concat", "-safe", "0",
+             "-i", str(listing), "-c:a", "libmp3lame", "-b:a", "192k",
+             str(audio_dir / "voice.mp3")],
+            check=True,
+        )
     voicelib.write_srt(captions, ep.out_dir / "captions.srt")
     return captions
 
@@ -184,6 +242,19 @@ def _active_caption(captions: list[dict], t: float) -> str | None:
     return None
 
 
+def _active_image(ep: Episode, t: float) -> str | None:
+    """The picture on screen at time t, if the beat playing has one."""
+    for beat in ep.beats:
+        if not beat.image:
+            continue
+        if beat.start <= t < beat.start + beat.duration:
+            path = Path(beat.image)
+            if not path.is_absolute():
+                path = ROOT / path
+            return str(path) if path.exists() else None
+    return None
+
+
 def render_frames(ep: Episode, captions: list[dict]) -> int:
     """Write one PNG per frame and the timing manifest beside them."""
     frames_dir = ep.out_dir / "frames"
@@ -197,7 +268,7 @@ def render_frames(ep: Episode, captions: list[dict]) -> int:
         cap = _active_caption(captions, t)
         img = termcap.draw_frame(
             lines, cursor, header, cap, band_style=ep.band_style,
-            mascot=ep.mascot, mascot_phase=t
+            mascot=ep.mascot, mascot_phase=t, image=_active_image(ep, t)
         )
         img.save(frames_dir / f"{n:05d}.png")
     return total

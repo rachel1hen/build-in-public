@@ -41,15 +41,20 @@ NIM_MODELS = [
 ]
 
 RULES = """Write the words for a short developer video about a GitHub repository.
-- hook: under eight words. It states the payoff, it does not tease and it does
+The whole script is spoken in about half a minute, so it must be short.
+- hook: at most seven words. It states the payoff, it does not tease and it does
   not ask a question.
-- what: two sentences. What the project is and what it actually does.
-- steps: three strings. Three things a viewer can do with it, each one a
-  concrete action with a real command or a real setting.
-- needs: one sentence. What it takes to use it.
-- close: one sentence. A comment ask with one word in it.
-Every claim must come from the facts you are given. Do not invent a number.
+- what: one or two short sentences. What the project is and what it does.
+- steps: three strings of at most nine words each. Three things a viewer can do
+  with it, each one a concrete action.
+- needs: one short sentence. What it takes to use it.
+- close: one short sentence. A comment ask with one word in it.
+The whole script must be under forty words. Use only the facts you are given:
+a command, a number or a name may only appear if it is in the facts. Never
+invent an install command. Do not write a word like "Try?" on its own.
 Return JSON only."""
+
+WORD_BUDGET = 45
 
 
 def github(path: str) -> dict:
@@ -189,6 +194,50 @@ def clean(text: str) -> str:
     return re.sub(r"\s+", " ", text or "").strip()
 
 
+def script_words(script: dict) -> int:
+    pieces = [script.get("hook", ""), script.get("what", ""),
+              script.get("needs", ""), script.get("close", "")]
+    pieces += list(script.get("steps", []))
+    return len(" ".join(pieces).split())
+
+
+def fact_check(script: dict, facts: dict) -> list[str]:
+    """Drop any step that names a command the repository does not have.
+
+    A model will happily invent an install line. The facts carry the real one,
+    so a step that names a command which is not in the README is dropped rather
+    than published.
+    """
+    readme = (facts.get("readme_head", "") + " " + facts.get("install", "")).lower()
+    kept = []
+    for step in script.get("steps", []):
+        commands = re.findall(r"\b(pip install|npm install|npm i |brew install|go install|cargo install|uv add|git clone)\b[^\s,.;]*",
+                              step.lower())
+        if commands and not any(cmd in readme for cmd in commands):
+            print(f"[facts] dropping a step with a command the repo does not have: {step[:60]}")
+            continue
+        kept.append(step)
+    script["steps"] = kept
+    return kept
+
+
+def trim_script(script: dict, facts: dict) -> dict:
+    """Make the script fit the window this channel publishes in."""
+    fact_check(script, facts)
+    if script_words(script) <= WORD_BUDGET:
+        return script
+    # drop the longest step first, then the last sentence of "what"
+    steps = sorted(script.get("steps", []), key=len, reverse=True)
+    while steps and script_words(script) > WORD_BUDGET:
+        script["steps"] = [s for s in script["steps"] if s is not steps[0]]
+        steps.pop(0)
+    what = clean(script.get("what", ""))
+    sentences = [s for s in re.split(r"(?<=[.!?])\s+", what) if s]
+    if sentences:
+        script["what"] = sentences[0]
+    return script
+
+
 def build_spec(episode: str, facts: dict, script: dict, shot: str, mascot: str) -> dict:
     """The episode: words, real commands, and the picture of the repository."""
     owner, _, name = facts["repo"].partition("/")
@@ -217,11 +266,16 @@ def build_spec(episode: str, facts: dict, script: dict, shot: str, mascot: str) 
         "label": "what it does",
         "dwell": 0.5,
     })
+    step_commands = [
+        f"curl -s {api}/topics | jq -r '.names | join(\", \")'",
+        f"curl -s {api}/readme | jq -r .content | base64 -d | grep -m3 -iE 'install|usage|example'",
+        f"curl -s {api}/releases | jq -r '.[0].tag_name // \"no release yet\"'",
+    ]
     for i, step in enumerate(steps):
         beats.append({
             "say": step,
             "caption": step,
-            "cmd": f"curl -s {api}/topics | jq -r '.names | join(\", \")'",
+            "cmd": step_commands[i % len(step_commands)],
             "label": "what you can do",
             "dwell": 0.4,
         })
@@ -272,7 +326,8 @@ def main() -> int:
     print(f"        {facts['stars']} stars, {facts['language']}, {facts['license']}", flush=True)
 
     print("[script] asking the model", flush=True)
-    script = nim_script(facts)
+    script = trim_script(nim_script(facts), facts)
+    print(f"        {script_words(script)} words", flush=True)
 
     shot = screenshot(facts["url"], ROOT / "episodes" / args.episode / "repo.png")
     print(f"[shot] {shot or 'none'}", flush=True)

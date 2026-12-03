@@ -41,13 +41,16 @@ passed the compatibility test, and the URL. The previous run's file is kept, so
 
 Makes the video.
 
-**The script** is written by Claude through your own API key, kept in the
-repository as a secret. The prompt carries the house rules the channel already
-proved on itself: the hook states the payoff in under eight words, the script
-says what the tool does, says three things the viewer can actually do with it,
-and says what it takes to run it. The model returns JSON, and the job fails
-loudly if the key is missing - a video with a made-up script is worse than no
-video.
+**The script** is written by a model through your own NVIDIA key, kept in the
+repository as a secret (`NVIDIA_API_KEY`). The same key that powers Claude Code
+through `tools/nim_proxy.py`, so there is nothing new to sign up for. The
+prompt carries the house rules the channel already proved on itself: the hook
+states the payoff in under eight words, the script says what the tool does,
+says three things the viewer can actually do with it, and says what it takes
+to run it. The models are tried in order, because the big ones spend their
+budget reasoning and come back with nothing while the small one answers in one
+go. The job fails loudly if the key is missing - a video with a made-up script
+is worse than no video.
 
 **The video shows the repo.** Two panels, side by side:
 - the real GitHub page, screenshotted with headless Chromium (Playwright);
@@ -79,12 +82,15 @@ reference clip, it takes `device="cpu"`, and its README measures the small
 model at **3x realtime on eight cores** - roughly realtime on a CI runner's two
 cores. It beats OpenVoice v2 (MIT, but no documented CPU path) and XTTS-v2
 (its licence is non-commercial, which is wrong for a channel that will one day
-be monetised).
+be monetised). On the runner it loads in about ninety seconds and takes forty
+seconds per line.
 
 **The reference clip** cannot live in the repository - it is public. It goes in
-as a repository secret: six to eight seconds, downsampled to mono opus, which
-fits inside GitHub's 48 KB secret limit. If it will not fit, the fallback is a
-private companion repository holding the clip.
+as a repository secret (`VOICE_REF_B64`): ten seconds cut from the narration,
+downsampled to mono opus, which fits inside GitHub's 48 KB secret limit. The
+limit is smaller than it looks: the value is sealed and base64'd again, so the
+plaintext has to stay under about 36 KB, which is why the reference is 18 kbps
+opus rather than the 24 kbps one that would fit if it were not sealed.
 
 **How it speaks**: sentence by sentence, exactly like the GTA channel's voice
 tool does. Each sentence's audio is measured, so a caption cannot drift off the

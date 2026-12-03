@@ -1,0 +1,73 @@
+name: Build episode
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "tools/**"
+      - "episodes/**"
+      - "assets/**"
+      - ".github/workflows/**"
+  workflow_dispatch:
+    inputs:
+      episode:
+        description: "Episode id to build"
+        default: "ep01"
+      commit_video:
+        description: "Commit the finished mp4 back into the repo"
+        type: boolean
+        default: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt
+
+      - name: Check the toolchain
+        run: |
+          ffmpeg -version | head -1
+          ffprobe -version | head -1
+
+      - name: Build the episode
+        run: python tools/make_episode.py --episode "${{ inputs.episode || 'ep01' }}"
+
+      - name: Run the proof checks
+        run: python tools/proof.py --episode "${{ inputs.episode || 'ep01' }}"
+
+      - name: Verify the finished file
+        run: |
+          EP="${{ inputs.episode || 'ep01' }}"
+          ffprobe -v error -show_entries format=duration \
+            -show_entries stream=codec_type,codec_name,width,height,channels \
+            -of json "out/$EP/$EP.mp4"
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: episode-${{ inputs.episode || 'ep01' }}
+          path: |
+            out/${{ inputs.episode || 'ep01' }}/${{ inputs.episode || 'ep01' }}.mp4
+            out/${{ inputs.episode || 'ep01' }}/sheet-${{ inputs.episode || 'ep01' }}.png
+            out/${{ inputs.episode || 'ep01' }}/captions.srt
+            out/${{ inputs.episode || 'ep01' }}/${{ inputs.episode || 'ep01' }}.json
+
+      - name: Commit the finished video
+        if: ${{ github.event_name == 'workflow_dispatch' && inputs.commit_video }}
+        run: |
+          EP="${{ inputs.episode || 'ep01' }}"
+          mkdir -p "episodes/$EP/built"
+          cp "out/$EP/$EP.mp4" "episodes/$EP/built/$EP.mp4"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add "episodes/$EP/built/$EP.mp4"
+          git commit -m "build: $EP mp4" || echo "nothing to commit"
+          git push

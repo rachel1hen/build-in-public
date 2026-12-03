@@ -1,2 +1,4 @@
-# The voice model. Torch comes with it, on the CPU build the runner needs.
+# The voice model and the drawing library. Torch comes with chatterbox, on the
+# CPU build the runner needs.
 chatterbox-tts>=0.1
+pillow>=11

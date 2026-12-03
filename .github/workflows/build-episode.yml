@@ -31,7 +31,7 @@ jobs:
       - name: Install dependencies
         run: |
           python -m pip install --upgrade pip
-          pip install -r requirements.txt
+          pip install -r requirements-voice.txt
 
       - name: Install ffmpeg
         run: |
@@ -46,6 +46,9 @@ jobs:
           ffprobe -version | head -1
 
       - name: Build the episode
+        env:
+          EPISODE_VOICE: clone
+          VOICE_REF_B64: ${{ secrets.VOICE_REF_B64 }}
         run: python tools/make_episode.py --episode "${{ inputs.episode || 'ep01' }}"
 
       - name: Run the proof checks

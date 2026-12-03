@@ -11,8 +11,6 @@ import re
 from dataclasses import dataclass, field
 from pathlib import Path
 
-import edge_tts
-
 SENTENCE_SPLIT = re.compile(r"(?<=[.!?])\s+")
 
 
@@ -26,6 +24,8 @@ class Utterance:
 
 
 async def _speak(text: str, voice: str, rate: str = "+0%") -> Utterance:
+    import edge_tts
+
     out = Utterance(text=text)
     comm = edge_tts.Communicate(text, voice, rate=rate, boundary="SentenceBoundary")
     chunks: list[bytes] = []

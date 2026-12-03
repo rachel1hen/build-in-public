@@ -224,6 +224,9 @@ def fact_check(script: dict, facts: dict) -> list[str]:
 def trim_script(script: dict, facts: dict) -> dict:
     """Make the script fit the window this channel publishes in."""
     fact_check(script, facts)
+    close = clean(script.get("close", ""))
+    if len(close.split()) < 4 or not close.endswith((".", "!", "?")):
+        script["close"] = 'Comment "SKILL" if you want more like this.'
     if script_words(script) <= WORD_BUDGET:
         return script
     # drop the longest step first, then the last sentence of "what"

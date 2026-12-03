@@ -35,6 +35,7 @@ class Beat:
     type_end: float = 0.0
     outputs: list[str] = field(default_factory=list)
     audio: str = ""
+    sentences: int = 0
 
 
 @dataclass
@@ -105,7 +106,9 @@ def voice_all(ep: Episode) -> list[dict]:
         utt = voicelib.speak(beat.say, ep.voice_name, mp3)
         beat.audio = str(mp3)
         parts.append(mp3)
-        captions.extend(voicelib.caption_timings(utt, offset))
+        beat_captions = voicelib.caption_timings(utt, offset)
+        captions.extend(beat_captions)
+        beat.sentences = len(beat_captions)
         beat.duration = max(utt.duration, voicelib.probe_duration(mp3))
         offset += beat.duration
     if parts:
@@ -217,6 +220,7 @@ def manifest(ep: Episode, captions: list[dict], frames: int) -> dict:
                 "duration": round(b.duration, 3),
                 "output_lines": len(b.outputs),
                 "exit": b.outputs[-1] if b.outputs else None,
+                "sentences": b.sentences,
             }
             for b in ep.beats
         ],

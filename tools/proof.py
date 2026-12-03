@@ -97,7 +97,7 @@ def proof_captions(ep_id: str, out_dir: Path) -> dict:
         "captions_in_srt": captions,
         "manifest_caption_count": manifest["caption_count"],
         "spoken_sentences": spoken,
-        "ok": captions == manifest["caption_count"] and (spoken == 0 or captions == spoken),
+        "ok": captions == manifest["caption_count"] == spoken,
     }
 
 

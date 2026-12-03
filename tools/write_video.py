@@ -31,7 +31,14 @@ ROOT = Path(__file__).resolve().parent.parent
 
 UA = {"User-Agent": "build-in-public/1.0", "Accept": "application/vnd.github+json"}
 NIM_URL = "https://integrate.api.nvidia.com/v1/chat/completions"
-NIM_MODEL = os.environ.get("NIM_MODEL", "nvidia/nemotron-3.5-lightning-30b-a3b")
+# The small model first: it answers a short script in one go, while the big
+# ones spend the budget reasoning and come back with nothing.
+NIM_MODELS = [
+    os.environ.get("NIM_MODEL", ""),
+    "nvidia/nemotron-3.5-bolt-e4b",
+    "z-ai/glm-5.3-flash",
+    "mistralai/mistral-large-4-1t-a52b",
+]
 
 RULES = """Write the words for a short developer video about a GitHub repository.
 - hook: under eight words. It states the payoff, it does not tease and it does
@@ -90,7 +97,12 @@ def repo_facts(owner: str, name: str) -> dict:
 
 
 def nim_script(facts: dict) -> dict:
-    """The words, from a model that can see the facts."""
+    """The words, from a model that can see the facts.
+
+    The models are tried in order: the first one that returns a complete script
+    wins. A model that spends its whole budget reasoning returns nothing, and
+    that is a normal outcome, not a failure.
+    """
     key = os.environ.get("NVIDIA_API_KEY", "").strip()
     if not key:
         sys.exit("NVIDIA_API_KEY is not set - no key, no script")
@@ -106,29 +118,42 @@ def nim_script(facts: dict) -> dict:
         f"Top of the README:\n{facts['readme_head'][:2500]}\n\n"
         "Write the script as JSON with the keys hook, what, steps, needs, close."
     )
-    body = {
-        "model": NIM_MODEL,
-        "max_tokens": 2048,
-        "messages": [
-            {"role": "system", "content": RULES},
-            {"role": "user", "content": prompt},
-        ],
-    }
-    request = urllib.request.Request(
-        NIM_URL, data=json.dumps(body).encode(),
-        headers={"Authorization": f"Bearer {key}", "Content-Type": "application/json"},
-    )
-    with urllib.request.urlopen(request, timeout=300) as response:
-        data = json.load(response)
-    text = data["choices"][0]["message"].get("content") or ""
-    start, end = text.find("{"), text.rfind("}")
-    if start < 0 or end < 0:
-        sys.exit(f"the model did not return JSON: {text[:300]}")
-    script = json.loads(text[start:end + 1])
-    for key_name in ("hook", "what", "steps", "needs", "close"):
-        if key_name not in script:
-            sys.exit(f"the script is missing {key_name}")
-    return script
+    last = ""
+    for model in [m for m in NIM_MODELS if m]:
+        body = {
+            "model": model,
+            "max_tokens": 2500,
+            "messages": [
+                {"role": "system", "content": RULES},
+                {"role": "user", "content": prompt},
+            ],
+        }
+        request = urllib.request.Request(
+            NIM_URL, data=json.dumps(body).encode(),
+            headers={"Authorization": f"Bearer {key}", "Content-Type": "application/json"},
+        )
+        try:
+            with urllib.request.urlopen(request, timeout=300) as response:
+                data = json.load(response)
+        except urllib.error.HTTPError as exc:
+            last = f"{model}: http {exc.code}"
+            print(f"[script] {model} refused ({exc.code})", flush=True)
+            continue
+        text = data["choices"][0]["message"].get("content") or ""
+        start, end = text.find("{"), text.rfind("}")
+        if start < 0 or end < 0:
+            last = f"{model}: no json"
+            print(f"[script] {model} answered with nothing usable", flush=True)
+            continue
+        script = json.loads(text[start:end + 1])
+        missing = [k for k in ("hook", "what", "steps", "needs", "close") if k not in script]
+        if missing:
+            last = f"{model}: missing {missing}"
+            print(f"[script] {model} left out {missing}", flush=True)
+            continue
+        print(f"[script] {model} wrote it", flush=True)
+        return script
+    sys.exit(f"no model wrote a script ({last})")
 
 
 def screenshot(url: str, out_png: Path) -> str:

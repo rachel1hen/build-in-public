@@ -49,8 +49,16 @@ jobs:
           if [ -z "$RUN" ]; then
             # the artifact is named after the episode, so ask for the artifact
             # rather than guessing which run made it
-            RUN=$(gh api "repos/${{ github.repository }}/actions/artifacts?name=episode-$EP" \
-              --jq '.artifacts | map(select(.expired == false)) | sort_by(.created_at) | last | .workflow_run.id' || true)
+            RESP=$(curl -sS -H "Authorization: Bearer $GH_TOKEN" \
+              -H "Accept: application/vnd.github+json" \
+              "https://api.github.com/repos/${{ github.repository }}/actions/artifacts?name=episode-$EP")
+            echo "artifacts: $(echo "$RESP" | jq -c '.total_count')"
+            RUN=$(echo "$RESP" | jq -r \
+              '.artifacts | map(select(.expired == false)) | sort_by(.created_at) | last | .workflow_run.id // empty')
+          fi
+          if [ -z "$RUN" ]; then
+            echo "::error::no run found for episode $EP"
+            exit 1
           fi
           echo "run=$RUN" >> "$GITHUB_OUTPUT"
           echo "episode=$EP" >> "$GITHUB_OUTPUT"

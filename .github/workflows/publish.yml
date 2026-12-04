@@ -68,8 +68,9 @@ jobs:
           curl -sSL -H "Authorization: Bearer $GH_TOKEN" \
             "https://api.github.com/repos/${{ github.repository }}/actions/artifacts/$ART/zip" \
             -o "episode-$EP.zip"
-          mkdir -p "out/$EP"
-          unzip -o -q "episode-$EP.zip" -d "out/$EP"
+          # the zip keeps the paths the artifact was uploaded with, so it
+          # unpacks into out/<episode>/ where the publisher expects it
+          unzip -o -q "episode-$EP.zip" -d .
           ls -la "out/$EP"
 
       - name: Publish

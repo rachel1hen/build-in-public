@@ -1,54 +1,54 @@
 {
  "id": "ep02",
- "title": "sybil-solutions/skill-distill | Reproduce good AI work with open models",
+ "title": "wrong-nebula/forma | Faster pure-Rust headless Blender rewrite",
  "mascot": "portrait",
  "beats": [
   {
-   "say": "Reproduce good AI work with open models.",
-   "caption": "Reproduce good AI work with open models.",
-   "cmd": "curl -s https://api.github.com/repos/sybil-solutions/skill-distill | jq -r '\"stars: \\(.stargazers_count)  language: \\(.language)  license: \\(.license.spdx_id)\"'",
+   "say": "Faster pure-Rust headless Blender rewrite.",
+   "caption": "Faster pure-Rust headless Blender rewrite.",
+   "cmd": "curl -s https://api.github.com/repos/wrong-nebula/forma | jq -r '\"stars: \\(.stargazers_count)  language: \\(.language)  license: \\(.license.spdx_id)\"'",
    "label": "the repository",
    "dwell": 0.6,
    "image": "/home/runner/work/build-in-public/build-in-public/episodes/ep02/repo.png"
   },
   {
-   "say": "It distills Claude Code sessions into an operator skill.",
-   "caption": "It distills Claude Code sessions into an operator skill.",
-   "cmd": "curl -s https://api.github.com/repos/sybil-solutions/skill-distill/readme | jq -r .content | base64 -d | head -14",
+   "say": "Forma is a 3D polyhedral modeling engine for AI agents.",
+   "caption": "Forma is a 3D polyhedral modeling engine for AI agents.",
+   "cmd": "curl -s https://api.github.com/repos/wrong-nebula/forma/readme | jq -r .content | base64 -d | head -14",
    "label": "what it does",
    "dwell": 0.5
   },
   {
-   "say": "Clone the sybil-solutions/skill-distill repo.",
-   "caption": "Clone the sybil-solutions/skill-distill repo.",
-   "cmd": "curl -s https://api.github.com/repos/sybil-solutions/skill-distill/topics | jq -r '.names | join(\", \")'",
+   "say": "Review the wrong-nebula/forma repo",
+   "caption": "Review the wrong-nebula/forma repo",
+   "cmd": "curl -s https://api.github.com/repos/wrong-nebula/forma/topics | jq -r '.names | join(\", \")'",
    "label": "what you can do",
    "dwell": 0.4
   },
   {
-   "say": "Run the distillation teacher loop.",
-   "caption": "Run the distillation teacher loop.",
-   "cmd": "curl -s https://api.github.com/repos/sybil-solutions/skill-distill/readme | jq -r .content | base64 -d | grep -m3 -iE 'install|usage|example'",
+   "say": "Explore the 3d and ai-agents topics",
+   "caption": "Explore the 3d and ai-agents topics",
+   "cmd": "curl -s https://api.github.com/repos/wrong-nebula/forma/readme | jq -r .content | base64 -d | grep -m3 -iE 'install|usage|example'",
    "label": "what you can do",
    "dwell": 0.4
   },
   {
-   "say": "Review and accept the final skill.",
-   "caption": "Review and accept the final skill.",
-   "cmd": "curl -s https://api.github.com/repos/sybil-solutions/skill-distill/releases | jq -r '.[0].tag_name // \"no release yet\"'",
+   "say": "See the 7537 stars",
+   "caption": "See the 7537 stars",
+   "cmd": "curl -s https://api.github.com/repos/wrong-nebula/forma/releases | jq -r '.[0].tag_name // \"no release yet\"'",
    "label": "what you can do",
    "dwell": 0.4
   },
   {
-   "say": "Python 3.10+ and a student harness.",
-   "caption": "Python 3.10+ and a student harness.",
-   "cmd": "curl -s https://api.github.com/repos/sybil-solutions/skill-distill | jq -r '\"license: \\(.license.spdx_id)  pushed: \\(.pushed_at)\"'",
+   "say": "You need Rust knowledge to use it.",
+   "caption": "You need Rust knowledge to use it.",
+   "cmd": "curl -s https://api.github.com/repos/wrong-nebula/forma | jq -r '\"license: \\(.license.spdx_id)  pushed: \\(.pushed_at)\"'",
    "label": "what it needs",
    "dwell": 0.5
   },
   {
-   "say": "View",
-   "caption": "View",
+   "say": "Comment \"SKILL\" if you want more like this.",
+   "caption": "Comment \"SKILL\" if you want more like this.",
    "dwell": 0.6
   }
  ]

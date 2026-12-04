@@ -45,8 +45,10 @@ jobs:
           EP="${{ inputs.episode || 'ep02' }}"
           RUN="${{ inputs.run }}"
           if [ -z "$RUN" ]; then
-            RUN=$(gh run list --limit 20 --json databaseId,displayTitle \
-              --jq "[.[] | select(.displayTitle | test(\"$EP\"))][0].databaseId" || true)
+            # the artifact is named after the episode, so ask for the artifact
+            # rather than guessing which run made it
+            RUN=$(gh api "repos/${{ github.repository }}/actions/artifacts?name=episode-$EP" \
+              --jq '.artifacts | map(select(.expired == false)) | sort_by(.created_at) | last | .workflow_run.id' || true)
           fi
           echo "run=$RUN" >> "$GITHUB_OUTPUT"
           echo "episode=$EP" >> "$GITHUB_OUTPUT"

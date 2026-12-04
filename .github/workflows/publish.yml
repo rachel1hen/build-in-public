@@ -18,6 +18,8 @@ on:
 
 permissions:
   contents: write
+  # the job reads the artifact of the run that built the episode
+  actions: read
 
 jobs:
   publish:

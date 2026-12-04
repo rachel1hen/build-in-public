@@ -20,7 +20,7 @@ behind them, not an opinion about a tool.
 | Shape | vertical 1080x1920, 30 fps |
 | Length | 15-30 s. Under 30 s is a project rule, not a style choice |
 | Codec | H.264 video, AAC stereo audio |
-| Voice | one Edge TTS voice, `en-US-GuyNeural` by default |
+| Voice | the cloned voice: Chatterbox on the cpu, from a reference clip held in the repo secrets. Edge TTS (`en-US-GuyNeural`) is the fallback when the clone cannot run |
 | Captions | burned in, one line per spoken sentence, at the bottom |
 | Visuals | the terminal, one small character, a caption band. Nothing else |
 | Music | one bed under the voice at low volume, or none |
@@ -182,7 +182,35 @@ The first ten episodes, their target phrases and the real session each comes fro
 
 ---
 
-## 7. A worked example
+## 7. This channel is its own island
+
+The channel shares nothing with any other channel. Not the account, not the cloud
+project, not the quota, not the credentials, not the playlist, not the pipeline.
+
+| | build-in-public | the gaming channel |
+|---|---|---|
+| YouTube channel | its own | its own |
+| Google account | its own | its own |
+| Cloud project | 588865980482 | 396880979339 |
+| Daily API quota | 10,000 units, this project alone | 10,000 units, that project alone |
+| OAuth client | `scripts/youtube_client_secret_v2.json` | its own |
+| Token | `scripts/youtube_token_bip.json` | its own |
+| Playlist | `PLYdGEbyQrVfM` | its own |
+| Repository | `github.com/rachel1hen/build-in-public` | its own |
+| Workspace | `Downloads/build-in-public` | `Downloads/gta6-tips` |
+
+Two different clients in two different projects means two different quota pools, so
+an upload on one channel can never eat the other's daily units, and a token that
+expires on one leaves the other working.
+
+**Why.** They are different channels for different audiences: this one posts
+developer work, the other one gaming tips. Sharing a token would mean one channel's
+upload schedule could starve the other's, and the two would drift into looking like
+the same operation.
+
+---
+
+## 8. A worked example
 
 `episodes/ep01/spec.json` is the whole episode, including the words.
 

@@ -21,6 +21,7 @@ from pathlib import Path
 from google.auth.transport.requests import Request
 from google.oauth2.credentials import Credentials
 from googleapiclient.discovery import build
+from googleapiclient.http import MediaFileUpload
 
 ROOT = Path(__file__).resolve().parent.parent
 
@@ -97,7 +98,7 @@ def main() -> int:
                 "selfDeclaredMadeForKids": False,
             },
         },
-        media_body=video.open("rb"),
+        media_body=MediaFileUpload(str(video), mimetype="video/mp4", resumable=True),
     ).execute()
 
     playlist = os.environ.get("YT_PLAYLIST_ID", "").strip()

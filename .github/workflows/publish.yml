@@ -38,29 +38,24 @@ jobs:
           python -m pip install --upgrade pip
           pip install google-auth google-api-python-client
 
-      - name: Find the episode run
+      - name: Find the episode artifact
         id: find
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           set -euo pipefail
           EP="${{ inputs.episode || 'ep02' }}"
-          RUN="${{ inputs.run }}"
-          if [ -z "$RUN" ]; then
-            # the artifact is named after the episode, so ask for the artifact
-            # rather than guessing which run made it
-            RESP=$(curl -sS -H "Authorization: Bearer $GH_TOKEN" \
-              -H "Accept: application/vnd.github+json" \
-              "https://api.github.com/repos/${{ github.repository }}/actions/artifacts?name=episode-$EP")
-            echo "artifacts: $(echo "$RESP" | jq -c '.total_count')"
-            RUN=$(echo "$RESP" | jq -r \
-              '.artifacts | map(select(.expired == false)) | sort_by(.created_at) | last | .workflow_run.id // empty')
-          fi
-          if [ -z "$RUN" ]; then
-            echo "::error::no run found for episode $EP"
+          RESP=$(curl -sS -H "Authorization: Bearer $GH_TOKEN" \
+            -H "Accept: application/vnd.github+json" \
+            "https://api.github.com/repos/${{ github.repository }}/actions/artifacts?name=episode-$EP")
+          echo "artifacts: $(echo "$RESP" | jq -c '.total_count')"
+          ART=$(echo "$RESP" | jq -r \
+            '.artifacts | map(select(.expired == false)) | sort_by(.created_at) | last | .id // empty')
+          if [ -z "$ART" ]; then
+            echo "::error::no artifact found for episode $EP"
             exit 1
           fi
-          echo "run=$RUN" >> "$GITHUB_OUTPUT"
+          echo "artifact=$ART" >> "$GITHUB_OUTPUT"
           echo "episode=$EP" >> "$GITHUB_OUTPUT"
 
       - name: Download the finished episode
@@ -68,13 +63,13 @@ jobs:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           set -euo pipefail
-          RUN="${{ steps.find.outputs.run }}"
+          ART="${{ steps.find.outputs.artifact }}"
           EP="${{ steps.find.outputs.episode }}"
-          if [ -z "$RUN" ] || [ "$RUN" = "null" ]; then
-            echo "::error::no run found for episode $EP"
-            exit 1
-          fi
-          gh run download "$RUN" --name "episode-$EP" --dir "out/$EP" || exit 1
+          curl -sSL -H "Authorization: Bearer $GH_TOKEN" \
+            "https://api.github.com/repos/${{ github.repository }}/actions/artifacts/$ART/zip" \
+            -o "episode-$EP.zip"
+          mkdir -p "out/$EP"
+          unzip -o -q "episode-$EP.zip" -d "out/$EP"
           ls -la "out/$EP"
 
       - name: Publish

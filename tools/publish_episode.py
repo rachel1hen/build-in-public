@@ -104,7 +104,8 @@ def main() -> int:
     if playlist:
         youtube.playlistItems().insert(
             part="snippet",
-            body={"snippet": {"playlistId": playlist, "resourceId": request["id"]}},
+            body={"snippet": {"playlistId": playlist,
+                              "resourceId": {"kind": "youtube#video", "videoId": request["id"]}}},
         ).execute()
 
     print(json.dumps({

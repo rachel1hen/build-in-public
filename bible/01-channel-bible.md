@@ -208,6 +208,11 @@ developer work, the other one gaming tips. Sharing a token would mean one channe
 upload schedule could starve the other's, and the two would drift into looking like
 the same operation.
 
+**The voice is different on purpose.** This channel speaks in the cloned voice
+(Chatterbox, on the cpu, from a reference clip in the repo secrets). The gaming
+channel keeps the stock Edge TTS voice it has shipped a hundred videos with. A
+cloned voice is not a shared asset either - it lives here and nowhere else.
+
 ---
 
 ## 8. A worked example

@@ -1,0 +1,239 @@
+{
+ "date": "2026-12-04",
+ "since": "2026-11-27",
+ "counts": {
+  "github_candidates": 93,
+  "github_compatible": 24,
+  "news_and_papers": 125
+ },
+ "shortlist": [
+  {
+   "source": "github",
+   "repo": "wrong-nebula/forma",
+   "url": "https://github.com/wrong-nebula/forma",
+   "stars": 6827,
+   "description": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
+   "language": "Rust",
+   "pushed_at": "2026-12-04T12:39:15Z",
+   "compat": "SKILL.md",
+   "why": "holds SKILL.md"
+  },
+  {
+   "source": "github",
+   "repo": "wespreadjam/openaeo",
+   "url": "https://github.com/wespreadjam/openaeo",
+   "stars": 888,
+   "description": "",
+   "language": "Python",
+   "pushed_at": "2026-12-01T08:18:23Z",
+   "compat": "skills/openaeo/SKILL.md",
+   "why": "holds skills/openaeo/SKILL.md"
+  },
+  {
+   "source": "github",
+   "repo": "mocasus/unprompted",
+   "url": "https://github.com/mocasus/unprompted",
+   "stars": 631,
+   "description": "Art-directed web design engine & anti-slop filter for AI coding agents: 6 WCAG archetypes, Tailwind v4 & shadcn exporters, 25-rule CLI gate + auto-fixer, and 5-tool MCP server.",
+   "language": "JavaScript",
+   "pushed_at": "2026-12-04T13:12:09Z",
+   "compat": "skills/unprompted-a11y/SKILL.md",
+   "why": "holds skills/unprompted-a11y/SKILL.md"
+  },
+  {
+   "source": "github",
+   "repo": "Danil0v3s/ui-catalogue",
+   "url": "https://github.com/Danil0v3s/ui-catalogue",
+   "stars": 611,
+   "description": "",
+   "language": "HTML",
+   "pushed_at": "2026-12-01T13:47:32Z",
+   "compat": ".claude/",
+   "why": "holds .claude/"
+  },
+  {
+   "source": "github",
+   "repo": "JamesDimachkie/make-the-film",
+   "url": "https://github.com/JamesDimachkie/make-the-film",
+   "stars": 449,
+   "description": "Agent skill for coding agents making short films and motion pieces with synced picture and sound from an open brief",
+   "language": "",
+   "pushed_at": "2026-11-30T05:22:03Z",
+   "compat": "skills/make-the-film/SKILL.md",
+   "why": "holds skills/make-the-film/SKILL.md"
+  },
+  {
+   "source": "github",
+   "repo": "itsthecsguy/ratchet",
+   "url": "https://github.com/itsthecsguy/ratchet",
+   "stars": 391,
+   "description": "Typecheck your skills. Turn CLAUDE.md, AGENTS.md, and SKILL.md guardrails into deterministic rules across coding-agent harnesses.",
+   "language": "Rust",
+   "pushed_at": "2026-12-02T23:56:32Z",
+   "compat": "examples/orders-service/.claude/skills/repo-conventions/SKILL.md",
+   "why": "holds examples/orders-service/.claude/skills/repo-conventions/SKILL.md"
+  },
+  {
+   "source": "github",
+   "repo": "andylizf/open-daytona",
+   "url": "https://github.com/andylizf/open-daytona",
+   "stars": 257,
+   "description": "Self-hosted sandboxes for agent RL on Slurm clusters: rootless gVisor, no Docker, no root, driven by the unmodified Daytona Python SDK.",
+   "language": "Python",
+   "pushed_at": "2026-12-03T06:46:47Z",
+   "compat": "skills/connect-sdk/SKILL.md",
+   "why": "holds skills/connect-sdk/SKILL.md"
+  },
+  {
+   "source": "github",
+   "repo": "RinNguyens/vnlogos",
+   "url": "https://github.com/RinNguyens/vnlogos",
+   "stars": 249,
+   "description": "Logos of Vietnamese banks and merchant brands, with colours, statement spellings and MCCs. npx CLI, npm package, React components and a shadcn registry.",
+   "language": "TypeScript",
+   "pushed_at": "2026-12-04T07:58:45Z",
+   "compat": "skills/vnlogos/SKILL.md",
+   "why": "holds skills/vnlogos/SKILL.md"
+  },
+  {
+   "source": "github",
+   "repo": "maam00/fujikit",
+   "url": "https://github.com/maam00/fujikit",
+   "stars": 236,
+   "description": "Unofficial, open-source Swift SDK, macOS CLI, and wire protocol spec for Fujifilm X-series cameras (USB C1-C7 slots, BLE backup, Wi-Fi import, in-camera RAW conversion). Not affiliated with FUJIFILM.",
+   "language": "Swift",
+   "pushed_at": "2026-12-03T21:40:56Z",
+   "compat": "docs/CLAUDE-SKILL.md",
+   "why": "holds docs/CLAUDE-SKILL.md"
+  },
+  {
+   "source": "github",
+   "repo": "MitchStares/drawio-design",
+   "url": "https://github.com/MitchStares/drawio-design",
+   "stars": 191,
+   "description": "Agent skill that draws editorial diagrams as native, editable draw.io files: 52 types, brand profiles, a checker and CLI export.",
+   "language": "Python",
+   "pushed_at": "2026-11-29T23:00:34Z",
+   "compat": "skills/drawio-design/SKILL.md",
+   "why": "holds skills/drawio-design/SKILL.md"
+  },
+  {
+   "source": "github",
+   "repo": "GordenSun/marble-drop-mv",
+   "url": "https://github.com/GordenSun/marble-drop-mv",
+   "stars": 163,
+   "description": "小球坠落视频通用版：一条命令把一首歌做成小球沿墙弹跳下落的卡点 MV（人声逐字卡点、真实歌词上墙、按歌词配道具和贴纸、首尾无缝循环）。不需要语音识别和图片模型。",
+   "language": "JavaScript",
+   "pushed_at": "2026-12-03T09:15:10Z",
+   "compat": "SKILL.md",
+   "why": "holds SKILL.md"
+  },
+  {
+   "source": "github",
+   "repo": "shifulegend/claude-ready",
+   "url": "https://github.com/shifulegend/claude-ready",
+   "stars": 155,
+   "description": "One-command /claude-ready skill that audits any repo and scaffolds lean CLAUDE.md, scoped rules, permissions, and hooks.",
+   "language": "Shell",
+   "pushed_at": "2026-11-29T19:41:03Z",
+   "compat": "skills/claude-ready/SKILL.md",
+   "why": "holds skills/claude-ready/SKILL.md"
+  },
+  {
+   "source": "hackernews",
+   "title": "Personal Finance in Claude",
+   "url": "https://claude.com/resources/articles/introducing-personal-finance-in-claude",
+   "points": 187,
+   "discussion": "https://news.ycombinator.com/item?id=50754549",
+   "stars": 187
+  },
+  {
+   "source": "hackernews",
+   "title": "Why Aren't We Working Less?",
+   "url": "https://teodordermendzhiev.com/writing/why-arent-we-working-less/",
+   "points": 42,
+   "discussion": "https://news.ycombinator.com/item?id=50760374",
+   "stars": 42
+  },
+  {
+   "source": "hackernews",
+   "title": "Stanford Lecture: Dr. Don Knuth – Claude and the Art of Computer Programming",
+   "url": "https://www.youtube.com/watch?v=-1AajkwngqM",
+   "points": 23,
+   "discussion": "https://news.ycombinator.com/item?id=50755200",
+   "stars": 23
+  },
+  {
+   "source": "hackernews",
+   "title": "Show HN: Even More Gestures – Mac trackpad gestures with presets for 60 apps",
+   "url": "https://github.com/parterburn/even-more-gestures",
+   "points": 23,
+   "discussion": "https://news.ycombinator.com/item?id=50747906",
+   "stars": 23
+  },
+  {
+   "source": "hackernews",
+   "title": "Business Owners Are Making No Attempt to Hide Claudism",
+   "url": "https://ajaychavda.com/blog/business-owners-are-making-no-attempt-to-hide-claudism",
+   "points": 6,
+   "discussion": "https://news.ycombinator.com/item?id=50755606",
+   "stars": 6
+  },
+  {
+   "source": "hackernews",
+   "title": "GTA 6 PC port hits a snag after dev admits \"burned\" their company's AI limit",
+   "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-pc-port-hits-a-snag-after-dev-admits-theyve-burned-their-companys-weekly-ai-limit-your-organization-has-disabled-claude-subscription-access/",
+   "points": 6,
+   "discussion": "https://news.ycombinator.com/item?id=50753736",
+   "stars": 6
+  },
+  {
+   "source": "hackernews",
+   "title": "GTA VI PC port efforts are hitting a wall: Claude token costs",
+   "url": "https://www.techspot.com/news/114815-gta-vi-pc-port-efforts-hitting-wall-claude.html",
+   "points": 4,
+   "discussion": "https://news.ycombinator.com/item?id=50756370",
+   "stars": 4
+  },
+  {
+   "source": "hackernews",
+   "title": "Claude refuses to rebrand Cursor to Grok Build",
+   "url": "https://twitter.com/paul_asjes/status/2128526538316591293",
+   "points": 3,
+   "discussion": "https://news.ycombinator.com/item?id=50759006",
+   "stars": 3
+  },
+  {
+   "source": "hackernews",
+   "title": "MFK Fisher's clandestine campaign to spread Japanese cuisine",
+   "url": "https://longreads.com/2026/11/24/mfk-fisher-influencer-japanese-food-america/",
+   "points": 3,
+   "discussion": "https://news.ycombinator.com/item?id=50756684",
+   "stars": 3
+  },
+  {
+   "source": "hackernews",
+   "title": "Show HN: Flash your Philips Hue lights when Claude Code finishes or needs input",
+   "url": "https://github.com/michaeldmueller/hue-claude",
+   "points": 3,
+   "discussion": "https://news.ycombinator.com/item?id=50752786",
+   "stars": 3
+  },
+  {
+   "source": "hackernews",
+   "title": "Show HN: Flash your Philips Hue lights when Claude Code finishes or needs input",
+   "url": "https://github.com/michaeldmueller/hue-claude",
+   "points": 3,
+   "discussion": "https://news.ycombinator.com/item?id=50752786",
+   "stars": 3
+  },
+  {
+   "source": "hackernews",
+   "title": "Show HN: RawTrail, what Claude Code ran on my Mac, as seen by OS",
+   "url": "https://github.com/RawTrail/RawTrail",
+   "points": 3,
+   "discussion": "https://news.ycombinator.com/item?id=50746166",
+   "stars": 3
+  }
+ ]
+}

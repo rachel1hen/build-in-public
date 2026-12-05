@@ -1,0 +1,239 @@
+{
+ "date": "2026-12-05",
+ "since": "2026-11-28",
+ "counts": {
+  "github_candidates": 93,
+  "github_compatible": 24,
+  "news_and_papers": 125
+ },
+ "shortlist": [
+  {
+   "source": "github",
+   "repo": "wrong-nebula/forma",
+   "url": "https://github.com/wrong-nebula/forma",
+   "stars": 8752,
+   "description": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
+   "language": "Rust",
+   "pushed_at": "2026-12-05T13:19:49Z",
+   "compat": "SKILL.md",
+   "why": "holds SKILL.md"
+  },
+  {
+   "source": "github",
+   "repo": "wespreadjam/openaeo",
+   "url": "https://github.com/wespreadjam/openaeo",
+   "stars": 930,
+   "description": "",
+   "language": "Python",
+   "pushed_at": "2026-12-01T08:18:23Z",
+   "compat": "skills/openaeo/SKILL.md",
+   "why": "holds skills/openaeo/SKILL.md"
+  },
+  {
+   "source": "github",
+   "repo": "mocasus/unprompted",
+   "url": "https://github.com/mocasus/unprompted",
+   "stars": 669,
+   "description": "Art-directed web design engine & anti-slop filter for AI coding agents: 6 WCAG archetypes, Tailwind v4 & shadcn exporters, 25-rule CLI gate + auto-fixer, and 5-tool MCP server.",
+   "language": "JavaScript",
+   "pushed_at": "2026-12-05T13:13:42Z",
+   "compat": "skills/unprompted-a11y/SKILL.md",
+   "why": "holds skills/unprompted-a11y/SKILL.md"
+  },
+  {
+   "source": "github",
+   "repo": "Danil0v3s/ui-catalogue",
+   "url": "https://github.com/Danil0v3s/ui-catalogue",
+   "stars": 648,
+   "description": "",
+   "language": "HTML",
+   "pushed_at": "2026-12-01T13:47:32Z",
+   "compat": ".claude/",
+   "why": "holds .claude/"
+  },
+  {
+   "source": "github",
+   "repo": "JamesDimachkie/make-the-film",
+   "url": "https://github.com/JamesDimachkie/make-the-film",
+   "stars": 553,
+   "description": "Agent skill for coding agents making short films and motion pieces with synced picture and sound from an open brief",
+   "language": "",
+   "pushed_at": "2026-12-05T02:26:46Z",
+   "compat": "skills/make-the-film/SKILL.md",
+   "why": "holds skills/make-the-film/SKILL.md"
+  },
+  {
+   "source": "github",
+   "repo": "xikhar/pixelcore",
+   "url": "https://github.com/xikhar/pixelcore",
+   "stars": 355,
+   "description": "An Agent Skill for making pixel art games and animations",
+   "language": "JavaScript",
+   "pushed_at": "2026-12-04T01:06:22Z",
+   "compat": "skills/pixelcore/SKILL.md",
+   "why": "holds skills/pixelcore/SKILL.md"
+  },
+  {
+   "source": "github",
+   "repo": "andylizf/open-daytona",
+   "url": "https://github.com/andylizf/open-daytona",
+   "stars": 273,
+   "description": "Self-hosted sandboxes for agent RL on Slurm clusters: rootless gVisor, no Docker, no root, driven by the unmodified Daytona Python SDK.",
+   "language": "Python",
+   "pushed_at": "2026-12-03T06:46:47Z",
+   "compat": "skills/connect-sdk/SKILL.md",
+   "why": "holds skills/connect-sdk/SKILL.md"
+  },
+  {
+   "source": "github",
+   "repo": "maam00/fujikit",
+   "url": "https://github.com/maam00/fujikit",
+   "stars": 238,
+   "description": "Unofficial, open-source Swift SDK, macOS CLI, and wire protocol spec for Fujifilm X-series cameras (USB C1-C7 slots, BLE backup, Wi-Fi import, in-camera RAW conversion). Not affiliated with FUJIFILM.",
+   "language": "Swift",
+   "pushed_at": "2026-12-04T15:29:15Z",
+   "compat": "docs/CLAUDE-SKILL.md",
+   "why": "holds docs/CLAUDE-SKILL.md"
+  },
+  {
+   "source": "github",
+   "repo": "MitchStares/drawio-design",
+   "url": "https://github.com/MitchStares/drawio-design",
+   "stars": 218,
+   "description": "Agent skill that draws editorial diagrams as native, editable draw.io files: 52 types, brand profiles, a checker and CLI export.",
+   "language": "Python",
+   "pushed_at": "2026-11-29T23:00:34Z",
+   "compat": "skills/drawio-design/SKILL.md",
+   "why": "holds skills/drawio-design/SKILL.md"
+  },
+  {
+   "source": "github",
+   "repo": "Mingo07-dev/Clean_your_phone",
+   "url": "https://github.com/Mingo07-dev/Clean_your_phone",
+   "stars": 179,
+   "description": "🧹📱 Your AI phone technician: a Claude Code skill that safely debloats any Android phone (no root, fully reversible) and reviews iPhone privacy. Asks first, explains every app, removes only what you approve.",
+   "language": "Shell",
+   "pushed_at": "2026-12-03T20:57:19Z",
+   "compat": "skills/clean-your-phone/SKILL.md",
+   "why": "holds skills/clean-your-phone/SKILL.md"
+  },
+  {
+   "source": "github",
+   "repo": "GordenSun/marble-drop-mv",
+   "url": "https://github.com/GordenSun/marble-drop-mv",
+   "stars": 171,
+   "description": "小球坠落视频通用版：一条命令把一首歌做成小球沿墙弹跳下落的卡点 MV（人声逐字卡点、真实歌词上墙、按歌词配道具和贴纸、首尾无缝循环）。不需要语音识别和图片模型。",
+   "language": "JavaScript",
+   "pushed_at": "2026-12-03T09:15:10Z",
+   "compat": "SKILL.md",
+   "why": "holds SKILL.md"
+  },
+  {
+   "source": "github",
+   "repo": "nateherkai/claude-wrapped",
+   "url": "https://github.com/nateherkai/claude-wrapped",
+   "stars": 150,
+   "description": "Your year with Claude, told like Spotify Wrapped. One command in Claude Code. Presented by AIS.",
+   "language": "HTML",
+   "pushed_at": "2026-12-01T15:46:29Z",
+   "compat": "SKILL.md",
+   "why": "holds SKILL.md"
+  },
+  {
+   "source": "hackernews",
+   "title": "The Woman Who \"Debunked\" the Claude-Alpöge Riemann Proof",
+   "url": "https://jessesingal.substack.com/p/the-strange-dark-tale-of-the-woman",
+   "points": 38,
+   "discussion": "https://news.ycombinator.com/item?id=50769329",
+   "stars": 38
+  },
+  {
+   "source": "hackernews",
+   "title": "Cannabis smoking probably causes cancer, WHO research agency says",
+   "url": "https://www.reuters.com/business/healthcare-pharmaceuticals/who-research-agency-says-cannabis-smoking-probably-causes-cancer-2026-12-04/",
+   "points": 22,
+   "discussion": "https://news.ycombinator.com/item?id=50769777",
+   "stars": 22
+  },
+  {
+   "source": "hackernews",
+   "title": "Claude Coke: Would AI agents buy cocaine from the dark web?",
+   "url": "https://x.com/gaborhollbeck/status/2128920442702590252?a=VTPRSBuTs1AXvj9RhPQ&s=20",
+   "points": 6,
+   "discussion": "https://news.ycombinator.com/item?id=50766825",
+   "stars": 6
+  },
+  {
+   "source": "hackernews",
+   "title": "Show HN: GitVolt 2.0, rewritten using GPUI for massive performance improvements",
+   "url": "https://gitvolt.com/",
+   "points": 5,
+   "discussion": "https://news.ycombinator.com/item?id=50771404",
+   "stars": 5
+  },
+  {
+   "source": "hackernews",
+   "title": "Show HN: GitVolt 2.0, rewritten using GPUI for massive performance improvements",
+   "url": "https://gitvolt.com/",
+   "points": 5,
+   "discussion": "https://news.ycombinator.com/item?id=50771404",
+   "stars": 5
+  },
+  {
+   "source": "hackernews",
+   "title": "Show HN: Uikits.tech – 84 open-source UI Skill Packs for AI coding agents",
+   "url": "https://uikits.tech",
+   "points": 5,
+   "discussion": "https://news.ycombinator.com/item?id=50770664",
+   "stars": 5
+  },
+  {
+   "source": "hackernews",
+   "title": "Your Ambition is your Agent's Bottleneck",
+   "url": "https://twitter.com/addyosmani/status/2128026328871952420",
+   "points": 5,
+   "discussion": "https://news.ycombinator.com/item?id=50770180",
+   "stars": 5
+  },
+  {
+   "source": "hackernews",
+   "title": "Show HN: Lord of the Maps",
+   "url": "https://alanvillalobos.github.io/lord-of-the-maps/",
+   "points": 4,
+   "discussion": "https://news.ycombinator.com/item?id=50770324",
+   "stars": 4
+  },
+  {
+   "source": "hackernews",
+   "title": "I Gave Claude Fable Access to My Pen Plotter",
+   "url": "https://harmonique.one/posts/i-gave-claude-fable-access-to-my-pen-plotter",
+   "points": 4,
+   "discussion": "https://news.ycombinator.com/item?id=50765203",
+   "stars": 4
+  },
+  {
+   "source": "hackernews",
+   "title": "My friend built multiplayer board games in a weekend with Claude Opus 5.5",
+   "url": "https://playitall.vercel.app",
+   "points": 4,
+   "discussion": "https://news.ycombinator.com/item?id=50765148",
+   "stars": 4
+  },
+  {
+   "source": "hackernews",
+   "title": "Show HN: Lord of the Maps",
+   "url": "https://alanvillalobos.github.io/lord-of-the-maps/",
+   "points": 4,
+   "discussion": "https://news.ycombinator.com/item?id=50770324",
+   "stars": 4
+  },
+  {
+   "source": "hackernews",
+   "title": "An agent governance framework for enterprises",
+   "url": "https://luciobaiocchi.com/blog/agent-governance-security-framework",
+   "points": 4,
+   "discussion": "https://news.ycombinator.com/item?id=50771946",
+   "stars": 4
+  }
+ ]
+}

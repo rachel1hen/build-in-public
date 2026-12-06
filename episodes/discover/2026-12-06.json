@@ -1,0 +1,239 @@
+{
+ "date": "2026-12-06",
+ "since": "2026-11-29",
+ "counts": {
+  "github_candidates": 97,
+  "github_compatible": 24,
+  "news_and_papers": 125
+ },
+ "shortlist": [
+  {
+   "source": "github",
+   "repo": "wrong-nebula/forma",
+   "url": "https://github.com/wrong-nebula/forma",
+   "stars": 10725,
+   "description": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
+   "language": "Rust",
+   "pushed_at": "2026-12-05T18:21:20Z",
+   "compat": "SKILL.md",
+   "why": "holds SKILL.md"
+  },
+  {
+   "source": "github",
+   "repo": "xikhar/pixelcore",
+   "url": "https://github.com/xikhar/pixelcore",
+   "stars": 599,
+   "description": "An Agent Skill for making pixel art games and animations",
+   "language": "JavaScript",
+   "pushed_at": "2026-12-05T21:00:14Z",
+   "compat": "skills/pixelcore/SKILL.md",
+   "why": "holds skills/pixelcore/SKILL.md"
+  },
+  {
+   "source": "github",
+   "repo": "maam00/fujikit",
+   "url": "https://github.com/maam00/fujikit",
+   "stars": 239,
+   "description": "Unofficial, open-source Swift SDK, macOS CLI, and wire protocol spec for Fujifilm X-series cameras (USB C1-C7 slots, BLE backup, Wi-Fi import, in-camera RAW conversion). Not affiliated with FUJIFILM.",
+   "language": "Swift",
+   "pushed_at": "2026-12-04T15:29:15Z",
+   "compat": "docs/CLAUDE-SKILL.md",
+   "why": "holds docs/CLAUDE-SKILL.md"
+  },
+  {
+   "source": "github",
+   "repo": "sidharthrajaram/walle",
+   "url": "https://github.com/sidharthrajaram/walle",
+   "stars": 214,
+   "description": "Cleans up after your coding agents. Skill + local utility to reliably manage artifact exhaust and save storage space. ",
+   "language": "Swift",
+   "pushed_at": "2026-12-04T21:41:55Z",
+   "compat": "skills/walle/SKILL.md",
+   "why": "holds skills/walle/SKILL.md"
+  },
+  {
+   "source": "github",
+   "repo": "nateherkai/claude-wrapped",
+   "url": "https://github.com/nateherkai/claude-wrapped",
+   "stars": 180,
+   "description": "Your year with Claude, told like Spotify Wrapped. One command in Claude Code. Presented by AIS.",
+   "language": "HTML",
+   "pushed_at": "2026-12-01T15:46:29Z",
+   "compat": "SKILL.md",
+   "why": "holds SKILL.md"
+  },
+  {
+   "source": "github",
+   "repo": "GordenSun/marble-drop-mv",
+   "url": "https://github.com/GordenSun/marble-drop-mv",
+   "stars": 177,
+   "description": "小球坠落视频通用版：一条命令把一首歌做成小球沿墙弹跳下落的卡点 MV（人声逐字卡点、真实歌词上墙、按歌词配道具和贴纸、首尾无缝循环）。不需要语音识别和图片模型。",
+   "language": "JavaScript",
+   "pushed_at": "2026-12-03T09:15:10Z",
+   "compat": "SKILL.md",
+   "why": "holds SKILL.md"
+  },
+  {
+   "source": "github",
+   "repo": "willdphan/willphan-skills",
+   "url": "https://github.com/willdphan/willphan-skills",
+   "stars": 157,
+   "description": "Agent skills for making and showing interface work.",
+   "language": "JavaScript",
+   "pushed_at": "2026-12-03T07:00:57Z",
+   "compat": "skills/ui-wireframe-reveal/SKILL.md",
+   "why": "holds skills/ui-wireframe-reveal/SKILL.md"
+  },
+  {
+   "source": "github",
+   "repo": "aels/redcat",
+   "url": "https://github.com/aels/redcat",
+   "stars": 146,
+   "description": "Hypothesis-driven red-team plugin for AI agents, with deterministic routing, evidence gates, and a curated security-skill library. For authorized security testing only.",
+   "language": "Python",
+   "pushed_at": "2026-12-04T01:44:29Z",
+   "compat": "library/ad-attacks/account-persistence--t1136.002_domain-account/SKILL.md",
+   "why": "holds library/ad-attacks/account-persistence--t1136.002_domain-account/SKILL.md"
+  },
+  {
+   "source": "github",
+   "repo": "alchaincyf/huashu-douyin-kit",
+   "url": "https://github.com/alchaincyf/huashu-douyin-kit",
+   "stars": 133,
+   "description": "抖音百宝箱：基于抖音开放CLI的Agent Skill。照妖镜、拆爆款、对标账号、热点、复盘、发布、AI分身。",
+   "language": "Python",
+   "pushed_at": "2026-12-05T08:59:50Z",
+   "compat": "SKILL.md",
+   "why": "holds SKILL.md"
+  },
+  {
+   "source": "github",
+   "repo": "bmz404/ReelCue",
+   "url": "https://github.com/bmz404/ReelCue",
+   "stars": 132,
+   "description": "An AI agent skill for reference-guided video scoring, synchronized sound effects and dialogue-aware mixing.",
+   "language": "Python",
+   "pushed_at": "2026-12-03T15:17:26Z",
+   "compat": "SKILL.md",
+   "why": "holds SKILL.md"
+  },
+  {
+   "source": "github",
+   "repo": "AlanUncommon/anormal-vfx-pix",
+   "url": "https://github.com/AlanUncommon/anormal-vfx-pix",
+   "stars": 126,
+   "description": "this is vfx studio for pix-vfx,it provider a methond to combine vfx,then you can make a nice pix_vfx so fast",
+   "language": "JavaScript",
+   "pushed_at": "2026-12-05T12:20:49Z",
+   "compat": ".agents/skills/craft-pixel-vfx-composable/SKILL.md",
+   "why": "holds .agents/skills/craft-pixel-vfx-composable/SKILL.md"
+  },
+  {
+   "source": "github",
+   "repo": "criptogus/juridico-open",
+   "url": "https://github.com/criptogus/juridico-open",
+   "stars": 124,
+   "description": "Legislação brasileira versionada e skills abertas para agentes e bots jurídicos com fontes verificáveis",
+   "language": "Python",
+   "pushed_at": "2026-12-01T12:49:00Z",
+   "compat": "skills/administrativo/SKILL.md",
+   "why": "holds skills/administrativo/SKILL.md"
+  },
+  {
+   "source": "hackernews",
+   "title": "I gave Claude a $100 drone and some instructions",
+   "url": "https://oleksgorpynich.com/blog/claude-drone",
+   "points": 238,
+   "discussion": "https://news.ycombinator.com/item?id=50778976",
+   "stars": 238
+  },
+  {
+   "source": "hackernews",
+   "title": "Claude Coke: Would Al agents buy cocaine from the dark web?",
+   "url": "https://ghollbeck.github.io/claude-coke-blog/",
+   "points": 99,
+   "discussion": "https://news.ycombinator.com/item?id=50779417",
+   "stars": 99
+  },
+  {
+   "source": "hackernews",
+   "title": "Show HN: GitVolt 2.0, rewritten using GPUI for massive performance improvements",
+   "url": "https://gitvolt.com/",
+   "points": 17,
+   "discussion": "https://news.ycombinator.com/item?id=50771404",
+   "stars": 17
+  },
+  {
+   "source": "hackernews",
+   "title": "Show HN: Lord of the Maps",
+   "url": "https://alanvillalobos.github.io/lord-of-the-maps/",
+   "points": 6,
+   "discussion": "https://news.ycombinator.com/item?id=50770324",
+   "stars": 6
+  },
+  {
+   "source": "hackernews",
+   "title": "Claude Learns to Paint",
+   "url": "https://claude-learns-to-paint.pages.dev/",
+   "points": 5,
+   "discussion": "https://news.ycombinator.com/item?id=50778595",
+   "stars": 5
+  },
+  {
+   "source": "hackernews",
+   "title": "Show HN: Kapelle – Terminal chat room for your agents",
+   "url": "https://github.com/EdwardLiuyc/kapelle",
+   "points": 5,
+   "discussion": "https://news.ycombinator.com/item?id=50778093",
+   "stars": 5
+  },
+  {
+   "source": "hackernews",
+   "title": "Show HN: Kapelle – Terminal chat room for your agents",
+   "url": "https://github.com/EdwardLiuyc/kapelle",
+   "points": 5,
+   "discussion": "https://news.ycombinator.com/item?id=50778093",
+   "stars": 5
+  },
+  {
+   "source": "hackernews",
+   "title": "Show HN: A simple arcade front-end for MAME with an MCP server",
+   "url": "https://github.com/jystervinou/insert-pizza",
+   "points": 4,
+   "discussion": "https://news.ycombinator.com/item?id=50773904",
+   "stars": 4
+  },
+  {
+   "source": "hackernews",
+   "title": "Show HN: A simple arcade front-end for MAME with an MCP server",
+   "url": "https://github.com/jystervinou/insert-pizza",
+   "points": 4,
+   "discussion": "https://news.ycombinator.com/item?id=50773904",
+   "stars": 4
+  },
+  {
+   "source": "hackernews",
+   "title": "I let an AI agent organise my life and it became weirdly protective of me",
+   "url": "https://www.bbc.co.uk/news/articles/cxvg21mzypyyo",
+   "points": 4,
+   "discussion": "https://news.ycombinator.com/item?id=50780961",
+   "stars": 4
+  },
+  {
+   "source": "hackernews",
+   "title": "Show HN: I have $200 Claude API credits",
+   "url": "https://www.5year.art/wall/",
+   "points": 3,
+   "discussion": "https://news.ycombinator.com/item?id=50782041",
+   "stars": 3
+  },
+  {
+   "source": "hackernews",
+   "title": "Show HN: Fewer AI tokens. Better context. No silent information loss",
+   "url": "https://github.com/allenjoseph05/pithio",
+   "points": 3,
+   "discussion": "https://news.ycombinator.com/item?id=50776066",
+   "stars": 3
+  }
+ ]
+}

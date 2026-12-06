@@ -1,40 +1,40 @@
 {
  "id": "ep02",
- "title": "wrong-nebula/forma | Pure-Rust headless 3D for AI agents",
+ "title": "wrong-nebula/forma | Faster pure-Rust headless Blender rewrite",
  "mascot": "portrait",
  "beats": [
   {
-   "say": "Pure-Rust headless 3D for AI agents.",
-   "caption": "Pure-Rust headless 3D for AI agents.",
+   "say": "Faster pure-Rust headless Blender rewrite.",
+   "caption": "Faster pure-Rust headless Blender rewrite.",
    "cmd": "curl -s https://api.github.com/repos/wrong-nebula/forma | jq -r '\"stars: \\(.stargazers_count)  language: \\(.language)  license: \\(.license.spdx_id)\"'",
    "label": "the repository",
    "dwell": 0.6,
    "image": "/home/runner/work/build-in-public/build-in-public/episodes/ep02/repo.png"
   },
   {
-   "say": "Forma is a compact 3D modeling engine for AI agents.",
-   "caption": "Forma is a compact 3D modeling engine for AI agents.",
+   "say": "It is a 3D B-rep modeling engine for AI agents.",
+   "caption": "It is a 3D B-rep modeling engine for AI agents.",
    "cmd": "curl -s https://api.github.com/repos/wrong-nebula/forma/readme | jq -r .content | base64 -d | head -14",
    "label": "what it does",
    "dwell": 0.5
   },
   {
-   "say": "Review the 9535 stars",
-   "caption": "Review the 9535 stars",
+   "say": "Review the wrong-nebula/forma repo",
+   "caption": "Review the wrong-nebula/forma repo",
    "cmd": "curl -s https://api.github.com/repos/wrong-nebula/forma/topics | jq -r '.names | join(\", \")'",
    "label": "what you can do",
    "dwell": 0.4
   },
   {
-   "say": "Explore the rust language",
-   "caption": "Explore the rust language",
+   "say": "Explore the pure-Rust kernel",
+   "caption": "Explore the pure-Rust kernel",
    "cmd": "curl -s https://api.github.com/repos/wrong-nebula/forma/readme | jq -r .content | base64 -d | grep -m3 -iE 'install|usage|example'",
    "label": "what you can do",
    "dwell": 0.4
   },
   {
-   "say": "Read the GPL-3.0 license",
-   "caption": "Read the GPL-3.0 license",
+   "say": "Use the Forma-Pipe language",
+   "caption": "Use the Forma-Pipe language",
    "cmd": "curl -s https://api.github.com/repos/wrong-nebula/forma/releases | jq -r '.[0].tag_name // \"no release yet\"'",
    "label": "what you can do",
    "dwell": 0.4

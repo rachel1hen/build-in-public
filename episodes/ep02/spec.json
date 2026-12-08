@@ -1,48 +1,48 @@
 {
  "id": "ep02",
- "title": "wrong-nebula/forma | Faster pure-Rust headless Blender rewrite",
+ "title": "wrong-nebula/sculta | Pure-Rust headless 3D for AI agents",
  "mascot": "portrait",
  "beats": [
   {
-   "say": "Faster pure-Rust headless Blender rewrite.",
-   "caption": "Faster pure-Rust headless Blender rewrite.",
-   "cmd": "curl -s https://api.github.com/repos/wrong-nebula/forma | jq -r '\"stars: \\(.stargazers_count)  language: \\(.language)  license: \\(.license.spdx_id)\"'",
+   "say": "Pure-Rust headless 3D for AI agents.",
+   "caption": "Pure-Rust headless 3D for AI agents.",
+   "cmd": "curl -s https://api.github.com/repos/wrong-nebula/sculta | jq -r '\"stars: \\(.stargazers_count)  language: \\(.language)  license: \\(.license.spdx_id)\"'",
    "label": "the repository",
    "dwell": 0.6,
    "image": "/home/runner/work/build-in-public/build-in-public/episodes/ep02/repo.png"
   },
   {
-   "say": "It is a 3D B-rep modeling engine for AI agents.",
-   "caption": "It is a 3D B-rep modeling engine for AI agents.",
-   "cmd": "curl -s https://api.github.com/repos/wrong-nebula/forma/readme | jq -r .content | base64 -d | head -14",
+   "say": "Sculta is a compact 3D modeling engine for AI agents.",
+   "caption": "Sculta is a compact 3D modeling engine for AI agents.",
+   "cmd": "curl -s https://api.github.com/repos/wrong-nebula/sculta/readme | jq -r .content | base64 -d | head -14",
    "label": "what it does",
    "dwell": 0.5
   },
   {
-   "say": "Review the wrong-nebula/forma repo",
-   "caption": "Review the wrong-nebula/forma repo",
-   "cmd": "curl -s https://api.github.com/repos/wrong-nebula/forma/topics | jq -r '.names | join(\", \")'",
+   "say": "Review the wrong-nebula/sculta repo",
+   "caption": "Review the wrong-nebula/sculta repo",
+   "cmd": "curl -s https://api.github.com/repos/wrong-nebula/sculta/topics | jq -r '.names | join(\", \")'",
    "label": "what you can do",
    "dwell": 0.4
   },
   {
-   "say": "Explore the pure-Rust kernel",
-   "caption": "Explore the pure-Rust kernel",
-   "cmd": "curl -s https://api.github.com/repos/wrong-nebula/forma/readme | jq -r .content | base64 -d | grep -m3 -iE 'install|usage|example'",
+   "say": "Explore the pure-Rust features",
+   "caption": "Explore the pure-Rust features",
+   "cmd": "curl -s https://api.github.com/repos/wrong-nebula/sculta/readme | jq -r .content | base64 -d | grep -m3 -iE 'install|usage|example'",
    "label": "what you can do",
    "dwell": 0.4
   },
   {
-   "say": "Use the Forma-Pipe language",
-   "caption": "Use the Forma-Pipe language",
-   "cmd": "curl -s https://api.github.com/repos/wrong-nebula/forma/releases | jq -r '.[0].tag_name // \"no release yet\"'",
+   "say": "Use the GPL-3.0 license",
+   "caption": "Use the GPL-3.0 license",
+   "cmd": "curl -s https://api.github.com/repos/wrong-nebula/sculta/releases | jq -r '.[0].tag_name // \"no release yet\"'",
    "label": "what you can do",
    "dwell": 0.4
   },
   {
    "say": "You need Rust knowledge to use it.",
    "caption": "You need Rust knowledge to use it.",
-   "cmd": "curl -s https://api.github.com/repos/wrong-nebula/forma | jq -r '\"license: \\(.license.spdx_id)  pushed: \\(.pushed_at)\"'",
+   "cmd": "curl -s https://api.github.com/repos/wrong-nebula/sculta | jq -r '\"license: \\(.license.spdx_id)  pushed: \\(.pushed_at)\"'",
    "label": "what it needs",
    "dwell": 0.5
   },

@@ -1,0 +1,239 @@
+{
+ "date": "2026-12-08",
+ "since": "2026-12-01",
+ "counts": {
+  "github_candidates": 80,
+  "github_compatible": 24,
+  "news_and_papers": 125
+ },
+ "shortlist": [
+  {
+   "source": "github",
+   "repo": "wrong-nebula/sculta",
+   "url": "https://github.com/wrong-nebula/sculta",
+   "stars": 13581,
+   "description": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
+   "language": "Rust",
+   "pushed_at": "2026-12-08T14:26:31Z",
+   "compat": "SKILL.md",
+   "why": "holds SKILL.md"
+  },
+  {
+   "source": "github",
+   "repo": "HKUDS/Game-Anything",
+   "url": "https://github.com/HKUDS/Game-Anything",
+   "stars": 3374,
+   "description": "Game-Anything: Play Games. Learn Anything",
+   "language": "JavaScript",
+   "pushed_at": "2026-12-08T14:36:42Z",
+   "compat": "harness/skills/ga-accessibility/SKILL.md",
+   "why": "holds harness/skills/ga-accessibility/SKILL.md"
+  },
+  {
+   "source": "github",
+   "repo": "xikhar/pixelcore",
+   "url": "https://github.com/xikhar/pixelcore",
+   "stars": 1839,
+   "description": "An Agent Skill for making pixel art games and animations",
+   "language": "JavaScript",
+   "pushed_at": "2026-12-05T21:00:14Z",
+   "compat": "skills/pixelcore/SKILL.md",
+   "why": "holds skills/pixelcore/SKILL.md"
+  },
+  {
+   "source": "github",
+   "repo": "sakuraoxo-clio/weiyu-vibevideo-skills",
+   "url": "https://github.com/sakuraoxo-clio/weiyu-vibevideo-skills",
+   "stars": 403,
+   "description": "喂鱼的 AI 剪辑 Skills，单月涨粉6w：人后大字 + 圆窗关系图（Claude Code / Codex），个人免费，禁止商用 CC BY-NC-SA 4.0",
+   "language": "TypeScript",
+   "pushed_at": "2026-12-05T20:53:20Z",
+   "compat": "skills/behind-word-viz/SKILL.md",
+   "why": "holds skills/behind-word-viz/SKILL.md"
+  },
+  {
+   "source": "github",
+   "repo": "VoiceStudio-Labs/VoiceStudio",
+   "url": "https://github.com/VoiceStudio-Labs/VoiceStudio",
+   "stars": 399,
+   "description": "VoiceStudio Official Mirror. Until @debpalash/VoiceStudio back  >>>>      AI voice studio. On your device. Clone, design, dub, dictate, transcribe and narrate in 646 languages. Runs on your laptop, desktop, servers, phone, tablets and more",
+   "language": "Python",
+   "pushed_at": "2026-12-07T19:43:46Z",
+   "compat": ".agents/skills/fastapi-python/SKILL.md",
+   "why": "holds .agents/skills/fastapi-python/SKILL.md"
+  },
+  {
+   "source": "github",
+   "repo": "NVlabs/nanolize",
+   "url": "https://github.com/NVlabs/nanolize",
+   "stars": 364,
+   "description": "Nanolize any repository into a nano one. Half the code, and preserve all (selected) behaviors.     Discord: https://discord.com/invite/dfVuTAB4GD",
+   "language": "Python",
+   "pushed_at": "2026-12-08T05:12:18Z",
+   "compat": "skills/nanolize-run/SKILL.md",
+   "why": "holds skills/nanolize-run/SKILL.md"
+  },
+  {
+   "source": "github",
+   "repo": "agnogad/ohmyrust",
+   "url": "https://github.com/agnogad/ohmyrust",
+   "stars": 287,
+   "description": "AI coding agent skill & zero-dep CLI toolkit for Rust build caching, fast iteration, strict Clippy lints, GPU GUI (rune), and verified porting.",
+   "language": "Rust",
+   "pushed_at": "2026-12-08T13:05:51Z",
+   "compat": "skills/ohmyrust/SKILL.md",
+   "why": "holds skills/ohmyrust/SKILL.md"
+  },
+  {
+   "source": "github",
+   "repo": "boracomet/go-anything",
+   "url": "https://github.com/boracomet/go-anything",
+   "stars": 286,
+   "description": "Rewrite your app in Go, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Rust, Ruby, Java, C, PHP, C#, Kotlin, PowerShell and Swift.",
+   "language": "Go",
+   "pushed_at": "2026-12-07T20:56:37Z",
+   "compat": "plugin/skills/go-anything/SKILL.md",
+   "why": "holds plugin/skills/go-anything/SKILL.md"
+  },
+  {
+   "source": "github",
+   "repo": "DrCintas/quantum-safe",
+   "url": "https://github.com/DrCintas/quantum-safe",
+   "stars": 270,
+   "description": "Agent skill that migrates any codebase to post-quantum cryptography (hybrid ML-KEM, ML-DSA, SLH-DSA) without breaking it. Finds weak crypto, fixes it, verifies with tests and TLS checks.",
+   "language": "Python",
+   "pushed_at": "2026-12-07T16:57:19Z",
+   "compat": "skills/quantum-safe/SKILL.md",
+   "why": "holds skills/quantum-safe/SKILL.md"
+  },
+  {
+   "source": "github",
+   "repo": "sarwarner/dark-social-attribution",
+   "url": "https://github.com/sarwarner/dark-social-attribution",
+   "stars": 251,
+   "description": "A Claude Code Skill that reconstructs unattributed (\"dark social\") traffic, branded-search lift, and conversion spikes from indirect time-series signals when UTM tracking under-reports.",
+   "language": "Python",
+   "pushed_at": "2026-12-05T23:06:19Z",
+   "compat": "SKILL.md",
+   "why": "holds SKILL.md"
+  },
+  {
+   "source": "github",
+   "repo": "ethanplusai/designtaste",
+   "url": "https://github.com/ethanplusai/designtaste",
+   "stars": 238,
+   "description": "Agent design skill, website design inspiration gallery, open zero-auth MCP server for AI agents, and shareable moodboard lists.",
+   "language": "JavaScript",
+   "pushed_at": "2026-12-08T08:36:29Z",
+   "compat": "skills/design-taste/SKILL.md",
+   "why": "holds skills/design-taste/SKILL.md"
+  },
+  {
+   "source": "github",
+   "repo": "synvia-corp/Open-Higgsfield",
+   "url": "https://github.com/synvia-corp/Open-Higgsfield",
+   "stars": 198,
+   "description": "Free, open-source alternative to Higgsfield: AI image, video and audio studio with 240+ models (Seedance, Kling, Veo, FLUX, Wan, MiniMax), AI agent, Ads/Shorts studios, CLI + MCP. Self-host or run on your own GPU. MIT.",
+   "language": "JavaScript",
+   "pushed_at": "2026-12-06T21:34:41Z",
+   "compat": "studios/skills/edit-image/SKILL.md",
+   "why": "holds studios/skills/edit-image/SKILL.md"
+  },
+  {
+   "source": "hackernews",
+   "title": "Show HN: Frostbyte – A lightweight Linear alternative for you and Claude Code",
+   "url": "https://getfrostbyte.dev/?via=hn",
+   "points": 48,
+   "discussion": "https://news.ycombinator.com/item?id=50802246",
+   "stars": 48
+  },
+  {
+   "source": "hackernews",
+   "title": "Alpöge Claims Claude Helped Prove the Abc Conjecture: Claimed vs. Verified",
+   "url": "https://explainx.ai/blog/levent-alpoge-abc-conjecture-vojta-claude-lean-statements-only-claimed-vs-verified-december-2026",
+   "points": 15,
+   "discussion": "https://news.ycombinator.com/item?id=50804112",
+   "stars": 15
+  },
+  {
+   "source": "hackernews",
+   "title": "Show HN: Verre, a 14MB Rust UI for Claude Code, Codex, and ACP CLIs",
+   "url": "https://github.com/EveningStudy/verre",
+   "points": 7,
+   "discussion": "https://news.ycombinator.com/item?id=50801595",
+   "stars": 7
+  },
+  {
+   "source": "hackernews",
+   "title": "Ask HN: I'm Burned Out",
+   "url": "https://news.ycombinator.com/item?id=50808749",
+   "points": 7,
+   "discussion": "https://news.ycombinator.com/item?id=50808749",
+   "stars": 7
+  },
+  {
+   "source": "hackernews",
+   "title": "Show HN: Mouthfle – Guess the spelling of AI-pronounced nonsense words",
+   "url": "https://mouthfle.hahamoment.dev/",
+   "points": 5,
+   "discussion": "https://news.ycombinator.com/item?id=50802843",
+   "stars": 5
+  },
+  {
+   "source": "hackernews",
+   "title": "Show HN: I've built a shared startup context for all Agents",
+   "url": "https://www.atomailab.com",
+   "points": 4,
+   "discussion": "https://news.ycombinator.com/item?id=50807615",
+   "stars": 4
+  },
+  {
+   "source": "hackernews",
+   "title": "Show HN: I've built a shared startup context for all Agents",
+   "url": "https://www.atomailab.com",
+   "points": 4,
+   "discussion": "https://news.ycombinator.com/item?id=50807615",
+   "stars": 4
+  },
+  {
+   "source": "hackernews",
+   "title": "Show HN: OpenMachine – Markdown memory for coding agents, synced across machines",
+   "url": "https://github.com/OpenMachineLabs/openmachine",
+   "points": 4,
+   "discussion": "https://news.ycombinator.com/item?id=50808332",
+   "stars": 4
+  },
+  {
+   "source": "hackernews",
+   "title": "Ask HN: Feeling stuck as a senior dev in the AI era",
+   "url": "https://news.ycombinator.com/item?id=50808488",
+   "points": 3,
+   "discussion": "https://news.ycombinator.com/item?id=50808488",
+   "stars": 3
+  },
+  {
+   "source": "hackernews",
+   "title": "Show HN: Klarish – Normalized and Simplified English",
+   "url": "https://github.com/hp6/klarish",
+   "points": 3,
+   "discussion": "https://news.ycombinator.com/item?id=50808384",
+   "stars": 3
+  },
+  {
+   "source": "hackernews",
+   "title": "Ask HN: Have you had your Antigravity suspended?",
+   "url": "https://news.ycombinator.com/item?id=50806286",
+   "points": 2,
+   "discussion": "https://news.ycombinator.com/item?id=50806286",
+   "stars": 2
+  },
+  {
+   "source": "hackernews",
+   "title": "Show HN: Self-Hosted Claude Artifacts Alternative",
+   "url": "https://github.com/plannotator/artifact-server",
+   "points": 2,
+   "discussion": "https://news.ycombinator.com/item?id=50803533",
+   "stars": 2
+  }
+ ]
+}

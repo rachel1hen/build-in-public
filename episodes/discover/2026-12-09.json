@@ -1,0 +1,239 @@
+{
+ "date": "2026-12-09",
+ "since": "2026-12-02",
+ "counts": {
+  "github_candidates": 84,
+  "github_compatible": 24,
+  "news_and_papers": 125
+ },
+ "shortlist": [
+  {
+   "source": "github",
+   "repo": "HKUDS/Game-Anything",
+   "url": "https://github.com/HKUDS/Game-Anything",
+   "stars": 4414,
+   "description": "Game-Anything: Play Games. Learn Anything",
+   "language": "JavaScript",
+   "pushed_at": "2026-12-09T06:41:24Z",
+   "compat": "harness/skills/ga-accessibility/SKILL.md",
+   "why": "holds harness/skills/ga-accessibility/SKILL.md"
+  },
+  {
+   "source": "github",
+   "repo": "RitOnchain/awesome-claude-trading",
+   "url": "https://github.com/RitOnchain/awesome-claude-trading",
+   "stars": 3135,
+   "description": "Curated list of awesome Claude trading resources.",
+   "language": "Python",
+   "pushed_at": "2026-12-09T10:21:23Z",
+   "compat": ".claude/",
+   "why": "holds .claude/"
+  },
+  {
+   "source": "github",
+   "repo": "xikhar/pixelcore",
+   "url": "https://github.com/xikhar/pixelcore",
+   "stars": 2224,
+   "description": "An Agent Skill for making pixel art games and animations",
+   "language": "JavaScript",
+   "pushed_at": "2026-12-05T21:00:14Z",
+   "compat": "skills/pixelcore/SKILL.md",
+   "why": "holds skills/pixelcore/SKILL.md"
+  },
+  {
+   "source": "github",
+   "repo": "NVlabs/nanolize",
+   "url": "https://github.com/NVlabs/nanolize",
+   "stars": 670,
+   "description": "Nanolize any repository into a nano one. Half the code, and preserve all (selected) behaviors.     Discord: https://discord.com/invite/dfVuTAB4GD",
+   "language": "Python",
+   "pushed_at": "2026-12-08T17:49:59Z",
+   "compat": "skills/nanolize-run/SKILL.md",
+   "why": "holds skills/nanolize-run/SKILL.md"
+  },
+  {
+   "source": "github",
+   "repo": "sakuraoxo-clio/weiyu-vibevideo-skills",
+   "url": "https://github.com/sakuraoxo-clio/weiyu-vibevideo-skills",
+   "stars": 447,
+   "description": "喂鱼的 AI 剪辑 Skills，单月涨粉6w：人后大字 + 圆窗关系图（Claude Code / Codex），个人免费，禁止商用 CC BY-NC-SA 4.0",
+   "language": "TypeScript",
+   "pushed_at": "2026-12-05T20:53:20Z",
+   "compat": "skills/behind-word-viz/SKILL.md",
+   "why": "holds skills/behind-word-viz/SKILL.md"
+  },
+  {
+   "source": "github",
+   "repo": "VoiceStudio-Labs/VoiceStudio",
+   "url": "https://github.com/VoiceStudio-Labs/VoiceStudio",
+   "stars": 432,
+   "description": "VoiceStudio development has moved back to github.com/debpalash/VoiceStudio. Use the original repository for issues, pull requests, and current development. Historical downloads remain available here.",
+   "language": "Python",
+   "pushed_at": "2026-12-08T16:41:57Z",
+   "compat": ".agents/skills/fastapi-python/SKILL.md",
+   "why": "holds .agents/skills/fastapi-python/SKILL.md"
+  },
+  {
+   "source": "github",
+   "repo": "DrCintas/quantum-safe",
+   "url": "https://github.com/DrCintas/quantum-safe",
+   "stars": 306,
+   "description": "Agent skill that migrates any codebase to post-quantum cryptography (hybrid ML-KEM, ML-DSA, SLH-DSA) without breaking it. Finds weak crypto, fixes it, verifies with tests and TLS checks.",
+   "language": "Python",
+   "pushed_at": "2026-12-07T16:57:19Z",
+   "compat": "skills/quantum-safe/SKILL.md",
+   "why": "holds skills/quantum-safe/SKILL.md"
+  },
+  {
+   "source": "github",
+   "repo": "agnogad/ohmyrust",
+   "url": "https://github.com/agnogad/ohmyrust",
+   "stars": 303,
+   "description": "AI coding agent skill & zero-dep CLI toolkit for Rust build caching, fast iteration, strict Clippy lints, GPU GUI (rune), and verified porting.",
+   "language": "Rust",
+   "pushed_at": "2026-12-09T15:49:09Z",
+   "compat": "skills/ohmyrust/SKILL.md",
+   "why": "holds skills/ohmyrust/SKILL.md"
+  },
+  {
+   "source": "github",
+   "repo": "ethanplusai/designtaste",
+   "url": "https://github.com/ethanplusai/designtaste",
+   "stars": 297,
+   "description": "Agent design skill, website design inspiration gallery, open zero-auth MCP server for AI agents, and shareable moodboard lists.",
+   "language": "JavaScript",
+   "pushed_at": "2026-12-09T07:08:19Z",
+   "compat": "skills/design-taste/SKILL.md",
+   "why": "holds skills/design-taste/SKILL.md"
+  },
+  {
+   "source": "github",
+   "repo": "sarwarner/dark-social-attribution",
+   "url": "https://github.com/sarwarner/dark-social-attribution",
+   "stars": 251,
+   "description": "A Claude Code Skill that reconstructs unattributed (\"dark social\") traffic, branded-search lift, and conversion spikes from indirect time-series signals when UTM tracking under-reports.",
+   "language": "Python",
+   "pushed_at": "2026-12-05T23:06:19Z",
+   "compat": "SKILL.md",
+   "why": "holds SKILL.md"
+  },
+  {
+   "source": "github",
+   "repo": "synvia-corp/Open-Higgsfield",
+   "url": "https://github.com/synvia-corp/Open-Higgsfield",
+   "stars": 227,
+   "description": "Free, open-source alternative to Higgsfield: AI image, video and audio studio with 240+ models (Seedance, Kling, Veo, FLUX, Wan, MiniMax), AI agent, Ads/Shorts studios, CLI + MCP. Self-host or run on your own GPU. MIT.",
+   "language": "JavaScript",
+   "pushed_at": "2026-12-09T07:09:07Z",
+   "compat": "studios/skills/edit-image/SKILL.md",
+   "why": "holds studios/skills/edit-image/SKILL.md"
+  },
+  {
+   "source": "github",
+   "repo": "machina-exm/machinas-ugc-studio",
+   "url": "https://github.com/machina-exm/machinas-ugc-studio",
+   "stars": 222,
+   "description": "Machina's UGC Studio — open-source local AI UGC production studio + 4 agent skills (teardown, ref-to-prompt, scriptwriter, montage)",
+   "language": "TypeScript",
+   "pushed_at": "2026-12-07T16:15:25Z",
+   "compat": "skills/ugc-montage/SKILL.md",
+   "why": "holds skills/ugc-montage/SKILL.md"
+  },
+  {
+   "source": "hackernews",
+   "title": "Ask HN: What are the best resources/examples for writing well",
+   "url": "https://news.ycombinator.com/item?id=50820868",
+   "points": 67,
+   "discussion": "https://news.ycombinator.com/item?id=50820868",
+   "stars": 67
+  },
+  {
+   "source": "hackernews",
+   "title": "Our policy now prohibits using Claude to research ways to break cryptography",
+   "url": "https://www.anthropic.com/legal/aup",
+   "points": 55,
+   "discussion": "https://news.ycombinator.com/item?id=50819079",
+   "stars": 55
+  },
+  {
+   "source": "hackernews",
+   "title": "Anthropic tries to block Claude from being used to crack security systems",
+   "url": "https://www.bbc.com/news/articles/cmg46px4gee7o",
+   "points": 47,
+   "discussion": "https://news.ycombinator.com/item?id=50825328",
+   "stars": 47
+  },
+  {
+   "source": "hackernews",
+   "title": "Anthropic bans using Claude chatbot to crack encryption systems",
+   "url": "https://www.theguardian.com/technology/2026/dec/08/anthropic-claude-ai-encryption",
+   "points": 17,
+   "discussion": "https://news.ycombinator.com/item?id=50819721",
+   "stars": 17
+  },
+  {
+   "source": "hackernews",
+   "title": "Show HN: Celesketch – Have your agent draw your app's architecture in 3D",
+   "url": "https://www.celesketch.com/",
+   "points": 8,
+   "discussion": "https://news.ycombinator.com/item?id=50824736",
+   "stars": 8
+  },
+  {
+   "source": "hackernews",
+   "title": "Show HN: Hotline – Text or call local Claude Code and Codex from your phone",
+   "url": "https://github.com/1broseidon/hotline",
+   "points": 7,
+   "discussion": "https://news.ycombinator.com/item?id=50813415",
+   "stars": 7
+  },
+  {
+   "source": "hackernews",
+   "title": "Show HN: Claude and I rewired a 20 year old amp, to make the best AirPlay amp",
+   "url": "https://github.com/scosman/resistance-is-futile",
+   "points": 6,
+   "discussion": "https://news.ycombinator.com/item?id=50812787",
+   "stars": 6
+  },
+  {
+   "source": "hackernews",
+   "title": "Show HN: CoMemor- Stop coding agents from re-debugging the same repo errors",
+   "url": "https://comemor.tech/",
+   "points": 4,
+   "discussion": "https://news.ycombinator.com/item?id=50818566",
+   "stars": 4
+  },
+  {
+   "source": "hackernews",
+   "title": "Show HN: Partite Mesh – a managed agent platform written in Go",
+   "url": "https://github.com/partite-ai/mesh",
+   "points": 3,
+   "discussion": "https://news.ycombinator.com/item?id=50824680",
+   "stars": 3
+  },
+  {
+   "source": "hackernews",
+   "title": "Unhobbling agent harnesses – Common anti-patterns to avoid",
+   "url": "https://claude.dev/blog/unhobbling-agent-harnesses/",
+   "points": 3,
+   "discussion": "https://news.ycombinator.com/item?id=50821686",
+   "stars": 3
+  },
+  {
+   "source": "hackernews",
+   "title": "Show HN: Partite Mesh – a managed agent platform written in Go",
+   "url": "https://github.com/partite-ai/mesh",
+   "points": 3,
+   "discussion": "https://news.ycombinator.com/item?id=50824680",
+   "stars": 3
+  },
+  {
+   "source": "hackernews",
+   "title": "Show HN: I let Claude, GPT and Gemini build 36 games – playtime decides who wins",
+   "url": "https://arcay.ai",
+   "points": 3,
+   "discussion": "https://news.ycombinator.com/item?id=50812703",
+   "stars": 3
+  }
+ ]
+}

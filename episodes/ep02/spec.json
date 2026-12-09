@@ -1,11 +1,11 @@
 {
  "id": "ep02",
- "title": "wrong-nebula/sculta | Pure-Rust headless 3D for AI agents",
+ "title": "wrong-nebula/sculta | Pure-Rust 3D engine for AI agents",
  "mascot": "portrait",
  "beats": [
   {
-   "say": "Pure-Rust headless 3D for AI agents.",
-   "caption": "Pure-Rust headless 3D for AI agents.",
+   "say": "Pure-Rust 3D engine for AI agents.",
+   "caption": "Pure-Rust 3D engine for AI agents.",
    "cmd": "curl -s https://api.github.com/repos/wrong-nebula/sculta | jq -r '\"stars: \\(.stargazers_count)  language: \\(.language)  license: \\(.license.spdx_id)\"'",
    "label": "the repository",
    "dwell": 0.6,
@@ -33,8 +33,8 @@
    "dwell": 0.4
   },
   {
-   "say": "Use the GPL-3.0 license",
-   "caption": "Use the GPL-3.0 license",
+   "say": "See the 15.3 ms evaluation speed",
+   "caption": "See the 15.3 ms evaluation speed",
    "cmd": "curl -s https://api.github.com/repos/wrong-nebula/sculta/releases | jq -r '.[0].tag_name // \"no release yet\"'",
    "label": "what you can do",
    "dwell": 0.4

@@ -1,48 +1,48 @@
 {
  "id": "ep02",
- "title": "wrong-nebula/sculta | Pure-Rust 3D engine for AI agents",
+ "title": "HKUDS/Game-Anything | Turn learning into an interactive game now",
  "mascot": "portrait",
  "beats": [
   {
-   "say": "Pure-Rust 3D engine for AI agents.",
-   "caption": "Pure-Rust 3D engine for AI agents.",
-   "cmd": "curl -s https://api.github.com/repos/wrong-nebula/sculta | jq -r '\"stars: \\(.stargazers_count)  language: \\(.language)  license: \\(.license.spdx_id)\"'",
+   "say": "Turn learning into an interactive game now.",
+   "caption": "Turn learning into an interactive game now.",
+   "cmd": "curl -s https://api.github.com/repos/HKUDS/Game-Anything | jq -r '\"stars: \\(.stargazers_count)  language: \\(.language)  license: \\(.license.spdx_id)\"'",
    "label": "the repository",
    "dwell": 0.6,
    "image": "/home/runner/work/build-in-public/build-in-public/episodes/ep02/repo.png"
   },
   {
-   "say": "Sculta is a compact 3D modeling engine for AI agents.",
-   "caption": "Sculta is a compact 3D modeling engine for AI agents.",
-   "cmd": "curl -s https://api.github.com/repos/wrong-nebula/sculta/readme | jq -r .content | base64 -d | head -14",
+   "say": "Play Games. Learn Anything with AI.",
+   "caption": "Play Games. Learn Anything with AI.",
+   "cmd": "curl -s https://api.github.com/repos/HKUDS/Game-Anything/readme | jq -r .content | base64 -d | head -14",
    "label": "what it does",
    "dwell": 0.5
   },
   {
-   "say": "Review the wrong-nebula/sculta repo",
-   "caption": "Review the wrong-nebula/sculta repo",
-   "cmd": "curl -s https://api.github.com/repos/wrong-nebula/sculta/topics | jq -r '.names | join(\", \")'",
+   "say": "Play games on GameHub",
+   "caption": "Play games on GameHub",
+   "cmd": "curl -s https://api.github.com/repos/HKUDS/Game-Anything/topics | jq -r '.names | join(\", \")'",
    "label": "what you can do",
    "dwell": 0.4
   },
   {
-   "say": "Explore the pure-Rust features",
-   "caption": "Explore the pure-Rust features",
-   "cmd": "curl -s https://api.github.com/repos/wrong-nebula/sculta/readme | jq -r .content | base64 -d | grep -m3 -iE 'install|usage|example'",
+   "say": "Build your own game",
+   "caption": "Build your own game",
+   "cmd": "curl -s https://api.github.com/repos/HKUDS/Game-Anything/readme | jq -r .content | base64 -d | grep -m3 -iE 'install|usage|example'",
    "label": "what you can do",
    "dwell": 0.4
   },
   {
-   "say": "See the 15.3 ms evaluation speed",
-   "caption": "See the 15.3 ms evaluation speed",
-   "cmd": "curl -s https://api.github.com/repos/wrong-nebula/sculta/releases | jq -r '.[0].tag_name // \"no release yet\"'",
+   "say": "Explore the repository",
+   "caption": "Explore the repository",
+   "cmd": "curl -s https://api.github.com/repos/HKUDS/Game-Anything/releases | jq -r '.[0].tag_name // \"no release yet\"'",
    "label": "what you can do",
    "dwell": 0.4
   },
   {
-   "say": "You need Rust knowledge to use it.",
-   "caption": "You need Rust knowledge to use it.",
-   "cmd": "curl -s https://api.github.com/repos/wrong-nebula/sculta | jq -r '\"license: \\(.license.spdx_id)  pushed: \\(.pushed_at)\"'",
+   "say": "You need Node.js 20.10 or later.",
+   "caption": "You need Node.js 20.10 or later.",
+   "cmd": "curl -s https://api.github.com/repos/HKUDS/Game-Anything | jq -r '\"license: \\(.license.spdx_id)  pushed: \\(.pushed_at)\"'",
    "label": "what it needs",
    "dwell": 0.5
   },

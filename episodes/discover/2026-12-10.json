@@ -1,0 +1,239 @@
+{
+ "date": "2026-12-10",
+ "since": "2026-12-03",
+ "counts": {
+  "github_candidates": 79,
+  "github_compatible": 24,
+  "news_and_papers": 125
+ },
+ "shortlist": [
+  {
+   "source": "github",
+   "repo": "HKUDS/Game-Anything",
+   "url": "https://github.com/HKUDS/Game-Anything",
+   "stars": 5717,
+   "description": "Game-Anything: Play Games. Learn Anything",
+   "language": "JavaScript",
+   "pushed_at": "2026-12-10T12:08:04Z",
+   "compat": "harness/skills/ga-accessibility/SKILL.md",
+   "why": "holds harness/skills/ga-accessibility/SKILL.md"
+  },
+  {
+   "source": "github",
+   "repo": "RitOnchain/awesome-claude-trading",
+   "url": "https://github.com/RitOnchain/awesome-claude-trading",
+   "stars": 4176,
+   "description": "Curated list of awesome Claude trading resources.",
+   "language": "Python",
+   "pushed_at": "2026-12-09T10:21:23Z",
+   "compat": ".claude/",
+   "why": "holds .claude/"
+  },
+  {
+   "source": "github",
+   "repo": "51bodila/quant-trading-math",
+   "url": "https://github.com/51bodila/quant-trading-math",
+   "stars": 2883,
+   "description": "The math behind quant trading bots: 10 levels, 50 formulas, 148 tested Python functions for any trading system. Interview questions included.",
+   "language": "Python",
+   "pushed_at": "2026-12-10T17:31:23Z",
+   "compat": "skills/quant-trading-math/SKILL.md",
+   "why": "holds skills/quant-trading-math/SKILL.md"
+  },
+  {
+   "source": "github",
+   "repo": "xikhar/pixelcore",
+   "url": "https://github.com/xikhar/pixelcore",
+   "stars": 2384,
+   "description": "An Agent Skill for making pixel art games and animations",
+   "language": "JavaScript",
+   "pushed_at": "2026-12-05T21:00:14Z",
+   "compat": "skills/pixelcore/SKILL.md",
+   "why": "holds skills/pixelcore/SKILL.md"
+  },
+  {
+   "source": "github",
+   "repo": "Misakago/langcore-live2d-studio",
+   "url": "https://github.com/Misakago/langcore-live2d-studio",
+   "stars": 1519,
+   "description": "Zero-SDK WebGL2 Live2D Studio for LangCore (47-part Nano Banana 3 rig, Physics3, local ARKit 52 privacy face tracking, 5-language desktop & mobile UI + Agent Skill)",
+   "language": "TypeScript",
+   "pushed_at": "2026-12-10T16:50:05Z",
+   "compat": ".agents/skills/nb3-live2d-studio/SKILL.md",
+   "why": "holds .agents/skills/nb3-live2d-studio/SKILL.md"
+  },
+  {
+   "source": "github",
+   "repo": "NVlabs/nanolize",
+   "url": "https://github.com/NVlabs/nanolize",
+   "stars": 839,
+   "description": "Nanolize any repository into a nano one. Half the code, and preserve all (selected) behaviors.     Discord: https://discord.com/invite/dfVuTAB4GD",
+   "language": "Python",
+   "pushed_at": "2026-12-10T08:54:28Z",
+   "compat": "skills/nanolize-run/SKILL.md",
+   "why": "holds skills/nanolize-run/SKILL.md"
+  },
+  {
+   "source": "github",
+   "repo": "sakuraoxo-clio/weiyu-vibevideo-skills",
+   "url": "https://github.com/sakuraoxo-clio/weiyu-vibevideo-skills",
+   "stars": 473,
+   "description": "喂鱼的 AI 剪辑 Skills，单月涨粉6w：人后大字 + 圆窗关系图（Claude Code / Codex），个人免费，禁止商用 CC BY-NC-SA 4.0",
+   "language": "TypeScript",
+   "pushed_at": "2026-12-05T20:53:20Z",
+   "compat": "skills/behind-word-viz/SKILL.md",
+   "why": "holds skills/behind-word-viz/SKILL.md"
+  },
+  {
+   "source": "github",
+   "repo": "VoiceStudio-Labs/VoiceStudio",
+   "url": "https://github.com/VoiceStudio-Labs/VoiceStudio",
+   "stars": 449,
+   "description": "VoiceStudio development has moved back to github.com/debpalash/VoiceStudio. Use the original repository for issues, pull requests, and current development. Historical downloads remain available here.",
+   "language": "Python",
+   "pushed_at": "2026-12-08T16:41:57Z",
+   "compat": ".agents/skills/fastapi-python/SKILL.md",
+   "why": "holds .agents/skills/fastapi-python/SKILL.md"
+  },
+  {
+   "source": "github",
+   "repo": "agnogad/ohmyrust",
+   "url": "https://github.com/agnogad/ohmyrust",
+   "stars": 424,
+   "description": "AI coding agent skill & zero-dep CLI toolkit for Rust build caching, fast iteration, strict Clippy lints, GPU GUI (rune), and verified porting.",
+   "language": "Rust",
+   "pushed_at": "2026-12-10T17:40:50Z",
+   "compat": "skills/ohmyrust/SKILL.md",
+   "why": "holds skills/ohmyrust/SKILL.md"
+  },
+  {
+   "source": "github",
+   "repo": "anomalyco/tear",
+   "url": "https://github.com/anomalyco/tear",
+   "stars": 378,
+   "description": "Deterministic simulation and model-based testing. Verify your code.",
+   "language": "TypeScript",
+   "pushed_at": "2026-12-10T18:51:57Z",
+   "compat": "skills/tear/SKILL.md",
+   "why": "holds skills/tear/SKILL.md"
+  },
+  {
+   "source": "github",
+   "repo": "DrCintas/quantum-safe",
+   "url": "https://github.com/DrCintas/quantum-safe",
+   "stars": 313,
+   "description": "Agent skill that migrates any codebase to post-quantum cryptography (hybrid ML-KEM, ML-DSA, SLH-DSA) without breaking it. Finds weak crypto, fixes it, verifies with tests and TLS checks.",
+   "language": "Python",
+   "pushed_at": "2026-12-07T16:57:19Z",
+   "compat": "skills/quantum-safe/SKILL.md",
+   "why": "holds skills/quantum-safe/SKILL.md"
+  },
+  {
+   "source": "github",
+   "repo": "synvia-corp/Open-Higgsfield",
+   "url": "https://github.com/synvia-corp/Open-Higgsfield",
+   "stars": 254,
+   "description": "Free, open-source alternative to Higgsfield: AI image, video and audio studio with 240+ models (Seedance, Kling, Veo, FLUX, Wan, MiniMax), AI agent, Ads/Shorts studios, CLI + MCP. Self-host or run on your own GPU. MIT.",
+   "language": "JavaScript",
+   "pushed_at": "2026-12-09T07:09:07Z",
+   "compat": "studios/skills/edit-image/SKILL.md",
+   "why": "holds studios/skills/edit-image/SKILL.md"
+  },
+  {
+   "source": "hackernews",
+   "title": "Unbricking six Google WiFi pucks for $7, by rubberducking Claude past every wall",
+   "url": "https://ollyconn.com/2026/05/27/unbricking-six-google-wifi-pucks/",
+   "points": 179,
+   "discussion": "https://news.ycombinator.com/item?id=50835309",
+   "stars": 179
+  },
+  {
+   "source": "hackernews",
+   "title": "Claude likes to silently change your contracts",
+   "url": "https://www.theregister.com/ai-and-ml/2026/12/07/claude-likes-to-silently-change-your-contracts/5315165",
+   "points": 27,
+   "discussion": "https://news.ycombinator.com/item?id=50842439",
+   "stars": 27
+  },
+  {
+   "source": "hackernews",
+   "title": "Agents write code faster than we can review it",
+   "url": "https://extra.dev/blog/agents-write-code-faster-than-we-can-review-it",
+   "points": 12,
+   "discussion": "https://news.ycombinator.com/item?id=50841647",
+   "stars": 12
+  },
+  {
+   "source": "hackernews",
+   "title": "Show HN: Merrai – A General Interface for AI with Interoperable Context",
+   "url": "https://merrai.co/",
+   "points": 7,
+   "discussion": "https://news.ycombinator.com/item?id=50842487",
+   "stars": 7
+  },
+  {
+   "source": "hackernews",
+   "title": "Show HN: Tutki – LaTeX editor with sub-second compile and agentic support",
+   "url": "https://tutki.app/",
+   "points": 5,
+   "discussion": "https://news.ycombinator.com/item?id=50830378",
+   "stars": 5
+  },
+  {
+   "source": "hackernews",
+   "title": "Muxlio: Build a workflow. Let your agents run it",
+   "url": "https://github.com/Muxlio/muxlio",
+   "points": 5,
+   "discussion": "https://news.ycombinator.com/item?id=50843112",
+   "stars": 5
+  },
+  {
+   "source": "hackernews",
+   "title": "Dogbase: A high performance database for agents",
+   "url": "https://www.datadoghq.com/blog/introducing-dogbase/",
+   "points": 5,
+   "discussion": "https://news.ycombinator.com/item?id=50841930",
+   "stars": 5
+  },
+  {
+   "source": "hackernews",
+   "title": "Does your agent need RL?",
+   "url": "https://www.withbeaker.ai/blog/do-you-really-need-rl",
+   "points": 5,
+   "discussion": "https://news.ycombinator.com/item?id=50841566",
+   "stars": 5
+  },
+  {
+   "source": "hackernews",
+   "title": "Show HN: Simple materialization over sessions beats complicate memory for agents",
+   "url": "https://github.com/cocoindex-io/cocomem",
+   "points": 4,
+   "discussion": "https://news.ycombinator.com/item?id=50842501",
+   "stars": 4
+  },
+  {
+   "source": "hackernews",
+   "title": "Show HN: Simple materialization over sessions beats complicate memory for agents",
+   "url": "https://github.com/cocoindex-io/cocomem",
+   "points": 4,
+   "discussion": "https://news.ycombinator.com/item?id=50842501",
+   "stars": 4
+  },
+  {
+   "source": "hackernews",
+   "title": "Show HN: Simple materialization over sessions beats complicate memory for agents",
+   "url": "https://github.com/cocoindex-io/cocomem",
+   "points": 4,
+   "discussion": "https://news.ycombinator.com/item?id=50842501",
+   "stars": 4
+  },
+  {
+   "source": "hackernews",
+   "title": "Broke Claude with Beyoncé Lyrics",
+   "url": "https://www.theatlantic.com/technology/2026/12/jailbreaker-ai-copyright-beyonce-lyrics/689677/",
+   "points": 3,
+   "discussion": "https://news.ycombinator.com/item?id=50841634",
+   "stars": 3
+  }
+ ]
+}

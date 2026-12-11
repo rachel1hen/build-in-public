@@ -1,0 +1,239 @@
+{
+ "date": "2026-12-11",
+ "since": "2026-12-04",
+ "counts": {
+  "github_candidates": 78,
+  "github_compatible": 24,
+  "news_and_papers": 125
+ },
+ "shortlist": [
+  {
+   "source": "github",
+   "repo": "HKUDS/Game-Anything",
+   "url": "https://github.com/HKUDS/Game-Anything",
+   "stars": 6197,
+   "description": "Game-Anything: Play Games. Learn Anything",
+   "language": "JavaScript",
+   "pushed_at": "2026-12-11T18:09:00Z",
+   "compat": "harness/skills/ga-accessibility/SKILL.md",
+   "why": "holds harness/skills/ga-accessibility/SKILL.md"
+  },
+  {
+   "source": "github",
+   "repo": "RitOnchain/awesome-claude-trading",
+   "url": "https://github.com/RitOnchain/awesome-claude-trading",
+   "stars": 4340,
+   "description": "Curated list of awesome Claude trading resources.",
+   "language": "Python",
+   "pushed_at": "2026-12-09T10:21:23Z",
+   "compat": ".claude/",
+   "why": "holds .claude/"
+  },
+  {
+   "source": "github",
+   "repo": "51bodila/quant-trading-math",
+   "url": "https://github.com/51bodila/quant-trading-math",
+   "stars": 3390,
+   "description": "The math behind quant trading bots: 10 levels, 50 formulas, 148 tested Python functions for any trading system. Interview questions included.",
+   "language": "Python",
+   "pushed_at": "2026-12-10T17:31:23Z",
+   "compat": "skills/quant-trading-math/SKILL.md",
+   "why": "holds skills/quant-trading-math/SKILL.md"
+  },
+  {
+   "source": "github",
+   "repo": "Misakago/langcore-live2d-studio",
+   "url": "https://github.com/Misakago/langcore-live2d-studio",
+   "stars": 2590,
+   "description": "Zero-SDK WebGL2 Live2D Studio for LangCore (47-part Nano Banana 3 rig, Physics3, local ARKit 52 privacy face tracking, 5-language desktop & mobile UI + Agent Skill)",
+   "language": "TypeScript",
+   "pushed_at": "2026-12-11T09:28:44Z",
+   "compat": ".agents/skills/nb3-live2d-studio/SKILL.md",
+   "why": "holds .agents/skills/nb3-live2d-studio/SKILL.md"
+  },
+  {
+   "source": "github",
+   "repo": "RitOnchain/awesome-free-ai-apis",
+   "url": "https://github.com/RitOnchain/awesome-free-ai-apis",
+   "stars": 1830,
+   "description": "Curated factory of every free AI API : 89 verified providers, 458 free models & upto 200,000 free requests a month.",
+   "language": "Python",
+   "pushed_at": "2026-12-10T21:54:21Z",
+   "compat": ".claude/",
+   "why": "holds .claude/"
+  },
+  {
+   "source": "github",
+   "repo": "anomalyco/tear",
+   "url": "https://github.com/anomalyco/tear",
+   "stars": 1457,
+   "description": "Deterministic simulation and model-based testing. Verify your code.",
+   "language": "TypeScript",
+   "pushed_at": "2026-12-10T23:13:54Z",
+   "compat": "skills/tear/SKILL.md",
+   "why": "holds skills/tear/SKILL.md"
+  },
+  {
+   "source": "github",
+   "repo": "papapitufo/atlas",
+   "url": "https://github.com/papapitufo/atlas",
+   "stars": 546,
+   "description": "Claude Code plugin: see a codebase as nested boxes, and what changed",
+   "language": "JavaScript",
+   "pushed_at": "2026-12-11T20:43:26Z",
+   "compat": "skills/atlas/SKILL.md",
+   "why": "holds skills/atlas/SKILL.md"
+  },
+  {
+   "source": "github",
+   "repo": "sakuraoxo-clio/weiyu-vibevideo-skills",
+   "url": "https://github.com/sakuraoxo-clio/weiyu-vibevideo-skills",
+   "stars": 503,
+   "description": "喂鱼的 AI 剪辑 Skills，单月涨粉6w：人后大字 + 圆窗关系图（Claude Code / Codex），个人免费，禁止商用 CC BY-NC-SA 4.0",
+   "language": "TypeScript",
+   "pushed_at": "2026-12-05T20:53:20Z",
+   "compat": "skills/behind-word-viz/SKILL.md",
+   "why": "holds skills/behind-word-viz/SKILL.md"
+  },
+  {
+   "source": "github",
+   "repo": "agnogad/ohmyrust",
+   "url": "https://github.com/agnogad/ohmyrust",
+   "stars": 488,
+   "description": "AI coding agent skill & zero-dep CLI toolkit for Rust build caching, fast iteration, strict Clippy lints, GPU GUI (rune), and verified porting.",
+   "language": "Rust",
+   "pushed_at": "2026-12-11T09:16:00Z",
+   "compat": "skills/ohmyrust/SKILL.md",
+   "why": "holds skills/ohmyrust/SKILL.md"
+  },
+  {
+   "source": "github",
+   "repo": "VoiceStudio-Labs/VoiceStudio",
+   "url": "https://github.com/VoiceStudio-Labs/VoiceStudio",
+   "stars": 463,
+   "description": "VoiceStudio development has moved back to github.com/debpalash/VoiceStudio. Use the original repository for issues, pull requests, and current development. Historical downloads remain available here.",
+   "language": "Python",
+   "pushed_at": "2026-12-08T16:41:57Z",
+   "compat": ".agents/skills/fastapi-python/SKILL.md",
+   "why": "holds .agents/skills/fastapi-python/SKILL.md"
+  },
+  {
+   "source": "github",
+   "repo": "Jaksenc/icon-design",
+   "url": "https://github.com/Jaksenc/icon-design",
+   "stars": 416,
+   "description": "One icon skill for Claude Code, Codex, and Cursor. Match your app's icons or draw crisp custom sets from scratch.",
+   "language": "Python",
+   "pushed_at": "2026-12-09T23:07:57Z",
+   "compat": "skills/icon-design/SKILL.md",
+   "why": "holds skills/icon-design/SKILL.md"
+  },
+  {
+   "source": "github",
+   "repo": "sarwarner/dark-social-attribution",
+   "url": "https://github.com/sarwarner/dark-social-attribution",
+   "stars": 353,
+   "description": "A Claude Code Skill that reconstructs unattributed (\"dark social\") traffic, branded-search lift, and conversion spikes from indirect time-series signals when UTM tracking under-reports.",
+   "language": "Python",
+   "pushed_at": "2026-12-05T23:06:19Z",
+   "compat": "SKILL.md",
+   "why": "holds SKILL.md"
+  },
+  {
+   "source": "hackernews",
+   "title": "Claude suspected I was removing DRM from Kindle books (I own) & shut itself down",
+   "url": "https://twitter.com/jcenters/status/2131159012800626885",
+   "points": 263,
+   "discussion": "https://news.ycombinator.com/item?id=50855390",
+   "stars": 263
+  },
+  {
+   "source": "hackernews",
+   "title": "I asked my agent for a Kubernetes cluster. It built me Buubernetes",
+   "url": "https://blog.nginx.org/blog/i-asked-my-agent-for-a-kubernetes-cluster-it-built-me-buubernetes-complete-with-nginx-gateway-fabric-your-agent-can-do-it-to",
+   "points": 47,
+   "discussion": "https://news.ycombinator.com/item?id=50855832",
+   "stars": 47
+  },
+  {
+   "source": "hackernews",
+   "title": "Show HN: Local agent memory that learns from agent trajectories, in Rust",
+   "url": "https://github.com/A79-ai/ampup-memory",
+   "points": 9,
+   "discussion": "https://news.ycombinator.com/item?id=50856791",
+   "stars": 9
+  },
+  {
+   "source": "hackernews",
+   "title": "Show HN: Local agent memory that learns from agent trajectories, in Rust",
+   "url": "https://github.com/A79-ai/ampup-memory",
+   "points": 9,
+   "discussion": "https://news.ycombinator.com/item?id=50856791",
+   "stars": 9
+  },
+  {
+   "source": "hackernews",
+   "title": "Show HN: Local agent memory that learns from agent trajectories, in Rust",
+   "url": "https://github.com/A79-ai/ampup-memory",
+   "points": 9,
+   "discussion": "https://news.ycombinator.com/item?id=50856791",
+   "stars": 9
+  },
+  {
+   "source": "hackernews",
+   "title": "Show HN: Fardesk – WhatsApp Style Chat for Local Claude Code Sessions",
+   "url": "https://fardesk.franzai.com/",
+   "points": 6,
+   "discussion": "https://news.ycombinator.com/item?id=50852137",
+   "stars": 6
+  },
+  {
+   "source": "hackernews",
+   "title": "Show HN: Fardesk – WhatsApp Style Chat for Local Claude Code Sessions",
+   "url": "https://fardesk.franzai.com/",
+   "points": 6,
+   "discussion": "https://news.ycombinator.com/item?id=50852137",
+   "stars": 6
+  },
+  {
+   "source": "hackernews",
+   "title": "We take apart a Geran-5 K5-K drone and show which parts in it aren't Russian",
+   "url": "https://twitter.com/vladvlas/status/2131364412241879234",
+   "points": 5,
+   "discussion": "https://news.ycombinator.com/item?id=50858662",
+   "stars": 5
+  },
+  {
+   "source": "hackernews",
+   "title": "Show HN: OpenBotPolice – Make sure your agents stay aligned",
+   "url": "https://github.com/stoyan-stoyanov/openbotpolice",
+   "points": 4,
+   "discussion": "https://news.ycombinator.com/item?id=50855787",
+   "stars": 4
+  },
+  {
+   "source": "hackernews",
+   "title": "Show HN: OpenBotPolice – Make sure your agents stay aligned",
+   "url": "https://github.com/stoyan-stoyanov/openbotpolice",
+   "points": 4,
+   "discussion": "https://news.ycombinator.com/item?id=50855787",
+   "stars": 4
+  },
+  {
+   "source": "hackernews",
+   "title": "Show HN: Simple materialization over sessions beats complicate memory for agents",
+   "url": "https://github.com/cocoindex-io/cocomem",
+   "points": 4,
+   "discussion": "https://news.ycombinator.com/item?id=50842501",
+   "stars": 4
+  },
+  {
+   "source": "hackernews",
+   "title": "Show HN: OpenBotPolice – Make sure your agents stay aligned",
+   "url": "https://github.com/stoyan-stoyanov/openbotpolice",
+   "points": 4,
+   "discussion": "https://news.ycombinator.com/item?id=50855787",
+   "stars": 4
+  }
+ ]
+}

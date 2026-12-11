@@ -12,8 +12,8 @@
    "image": "/home/runner/work/build-in-public/build-in-public/episodes/ep02/repo.png"
   },
   {
-   "say": "Play Games. Learn Anything with AI.",
-   "caption": "Play Games. Learn Anything with AI.",
+   "say": "Play games and learn anything with AI.",
+   "caption": "Play games and learn anything with AI.",
    "cmd": "curl -s https://api.github.com/repos/HKUDS/Game-Anything/readme | jq -r .content | base64 -d | head -14",
    "label": "what it does",
    "dwell": 0.5

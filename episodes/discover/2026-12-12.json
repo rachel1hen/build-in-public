@@ -1,0 +1,239 @@
+{
+ "date": "2026-12-12",
+ "since": "2026-12-05",
+ "counts": {
+  "github_candidates": 78,
+  "github_compatible": 24,
+  "news_and_papers": 125
+ },
+ "shortlist": [
+  {
+   "source": "github",
+   "repo": "HKUDS/Game-Anything",
+   "url": "https://github.com/HKUDS/Game-Anything",
+   "stars": 6455,
+   "description": "Game-Anything: Play Games. Learn Anything",
+   "language": "JavaScript",
+   "pushed_at": "2026-12-12T16:12:21Z",
+   "compat": "harness/skills/ga-accessibility/SKILL.md",
+   "why": "holds harness/skills/ga-accessibility/SKILL.md"
+  },
+  {
+   "source": "github",
+   "repo": "RitOnchain/awesome-claude-trading",
+   "url": "https://github.com/RitOnchain/awesome-claude-trading",
+   "stars": 4415,
+   "description": "Curated list of awesome Claude trading resources.",
+   "language": "Python",
+   "pushed_at": "2026-12-09T10:21:23Z",
+   "compat": ".claude/",
+   "why": "holds .claude/"
+  },
+  {
+   "source": "github",
+   "repo": "51bodila/quant-trading-math",
+   "url": "https://github.com/51bodila/quant-trading-math",
+   "stars": 3647,
+   "description": "The math behind quant trading bots: 10 levels, 50 formulas, 148 tested Python functions for any trading system. Interview questions included.",
+   "language": "Python",
+   "pushed_at": "2026-12-10T17:31:23Z",
+   "compat": "skills/quant-trading-math/SKILL.md",
+   "why": "holds skills/quant-trading-math/SKILL.md"
+  },
+  {
+   "source": "github",
+   "repo": "Misakago/langcore-live2d-studio",
+   "url": "https://github.com/Misakago/langcore-live2d-studio",
+   "stars": 2877,
+   "description": "Zero-SDK WebGL2 Live2D Studio for LangCore (47-part Nano Banana 3 rig, Physics3, local ARKit 52 privacy face tracking, 5-language desktop & mobile UI + Agent Skill)",
+   "language": "TypeScript",
+   "pushed_at": "2026-12-12T16:20:28Z",
+   "compat": ".agents/skills/nb3-live2d-studio/SKILL.md",
+   "why": "holds .agents/skills/nb3-live2d-studio/SKILL.md"
+  },
+  {
+   "source": "github",
+   "repo": "RitOnchain/awesome-free-ai-apis",
+   "url": "https://github.com/RitOnchain/awesome-free-ai-apis",
+   "stars": 2523,
+   "description": "Curated factory of every free AI API : 89 verified providers, 458 free models & upto 200,000 free requests a month.",
+   "language": "Python",
+   "pushed_at": "2026-12-10T21:54:21Z",
+   "compat": ".claude/",
+   "why": "holds .claude/"
+  },
+  {
+   "source": "github",
+   "repo": "anomalyco/tear",
+   "url": "https://github.com/anomalyco/tear",
+   "stars": 1635,
+   "description": "Deterministic simulation and model-based testing. Verify your code.",
+   "language": "TypeScript",
+   "pushed_at": "2026-12-12T19:43:35Z",
+   "compat": "skills/tear/SKILL.md",
+   "why": "holds skills/tear/SKILL.md"
+  },
+  {
+   "source": "github",
+   "repo": "ACE-Music/ACE-Music-V1-Flash",
+   "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
+   "stars": 1154,
+   "description": "ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++.",
+   "language": "Python",
+   "pushed_at": "2026-12-12T12:07:49Z",
+   "compat": "skills/acemusic/SKILL.md",
+   "why": "holds skills/acemusic/SKILL.md"
+  },
+  {
+   "source": "github",
+   "repo": "papapitufo/atlas",
+   "url": "https://github.com/papapitufo/atlas",
+   "stars": 678,
+   "description": "Claude Code plugin: see a codebase as nested boxes, and what changed",
+   "language": "JavaScript",
+   "pushed_at": "2026-12-12T03:12:51Z",
+   "compat": "skills/atlas/SKILL.md",
+   "why": "holds skills/atlas/SKILL.md"
+  },
+  {
+   "source": "github",
+   "repo": "Jaksenc/icon-design",
+   "url": "https://github.com/Jaksenc/icon-design",
+   "stars": 611,
+   "description": "One icon skill for Claude Code, Codex, and Cursor. Match your app's icons or draw crisp custom sets from scratch.",
+   "language": "Python",
+   "pushed_at": "2026-12-09T23:07:57Z",
+   "compat": "skills/icon-design/SKILL.md",
+   "why": "holds skills/icon-design/SKILL.md"
+  },
+  {
+   "source": "github",
+   "repo": "VoiceStudio-Labs/VoiceStudio",
+   "url": "https://github.com/VoiceStudio-Labs/VoiceStudio",
+   "stars": 470,
+   "description": "VoiceStudio development has moved back to github.com/debpalash/VoiceStudio. Use the original repository for issues, pull requests, and current development. Historical downloads remain available here.",
+   "language": "Python",
+   "pushed_at": "2026-12-08T16:41:57Z",
+   "compat": ".agents/skills/fastapi-python/SKILL.md",
+   "why": "holds .agents/skills/fastapi-python/SKILL.md"
+  },
+  {
+   "source": "github",
+   "repo": "hejingzhouai/geminidock",
+   "url": "https://github.com/hejingzhouai/geminidock",
+   "stars": 380,
+   "description": "GeminiDock：把 macOS 本机 Gemini.app（任务模式）变成纯后台、零弹窗的 CLI 与 MCP 子代理，供 Antigravity / Codex / Claude Code / Cursor 直接调用 | Turn macOS Gemini.app into a zero-popup background subagent via MCP & CLI",
+   "language": "Python",
+   "pushed_at": "2026-12-12T15:23:18Z",
+   "compat": "skills/gemini-app/SKILL.md",
+   "why": "holds skills/gemini-app/SKILL.md"
+  },
+  {
+   "source": "github",
+   "repo": "gogoymh/ontology-anything",
+   "url": "https://github.com/gogoymh/ontology-anything",
+   "stars": 327,
+   "description": "Turn any data (text, PDF, Office, HWP, images, audio, video) into a verified, schema-grounded ontology with provenance — stateless Rust CLI, HTTP & gRPC engine.",
+   "language": "Rust",
+   "pushed_at": "2026-12-12T13:47:52Z",
+   "compat": ".claude/skills/polish/SKILL.md",
+   "why": "holds .claude/skills/polish/SKILL.md"
+  },
+  {
+   "source": "hackernews",
+   "title": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
+   "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
+   "points": 484,
+   "discussion": "https://news.ycombinator.com/item?id=50859326",
+   "stars": 484
+  },
+  {
+   "source": "hackernews",
+   "title": "Ask HN: Why doesn't Anthropic ship a software factory?",
+   "url": "https://news.ycombinator.com/item?id=50859956",
+   "points": 29,
+   "discussion": "https://news.ycombinator.com/item?id=50859956",
+   "stars": 29
+  },
+  {
+   "source": "hackernews",
+   "title": "Hello, I am Dario Amodei's horse",
+   "url": "https://twitter.com/claudeligula/status/2131458547317604808",
+   "points": 23,
+   "discussion": "https://news.ycombinator.com/item?id=50861246",
+   "stars": 23
+  },
+  {
+   "source": "hackernews",
+   "title": "Show HN: RDUI – Reaction Diffusion Sandbox (WebGPU)",
+   "url": "https://rdui.app",
+   "points": 21,
+   "discussion": "https://news.ycombinator.com/item?id=50862399",
+   "stars": 21
+  },
+  {
+   "source": "hackernews",
+   "title": "Show HN: RDUI – Reaction Diffusion Sandbox (WebGPU)",
+   "url": "https://rdui.app",
+   "points": 21,
+   "discussion": "https://news.ycombinator.com/item?id=50862399",
+   "stars": 21
+  },
+  {
+   "source": "hackernews",
+   "title": "Show HN: Local agent memory that learns from agent trajectories, in Rust",
+   "url": "https://github.com/A79-ai/ampup-memory",
+   "points": 12,
+   "discussion": "https://news.ycombinator.com/item?id=50856791",
+   "stars": 12
+  },
+  {
+   "source": "hackernews",
+   "title": "Show HN: Loop, a Kubernetes-native agentic offensive framework",
+   "url": "https://github.com/r3drun3/loop",
+   "points": 11,
+   "discussion": "https://news.ycombinator.com/item?id=50867299",
+   "stars": 11
+  },
+  {
+   "source": "hackernews",
+   "title": "Show HN: Box2D v3 fluids via liquidfun in WASM SIMD and workers",
+   "url": "https://birchlabs.co.uk/mizuha-cosmos/",
+   "points": 9,
+   "discussion": "https://news.ycombinator.com/item?id=50859513",
+   "stars": 9
+  },
+  {
+   "source": "hackernews",
+   "title": "Show HN: Box2D v3 fluids via liquidfun in WASM SIMD and workers",
+   "url": "https://birchlabs.co.uk/mizuha-cosmos/",
+   "points": 9,
+   "discussion": "https://news.ycombinator.com/item?id=50859513",
+   "stars": 9
+  },
+  {
+   "source": "hackernews",
+   "title": "Ask HN: I've noticed a sudden uptick in change in privacy policies",
+   "url": "https://news.ycombinator.com/item?id=50861423",
+   "points": 7,
+   "discussion": "https://news.ycombinator.com/item?id=50861423",
+   "stars": 7
+  },
+  {
+   "source": "hackernews",
+   "title": "Show HN: Fardesk – WhatsApp Style Chat for Local Claude Code Sessions",
+   "url": "https://fardesk.franzai.com/",
+   "points": 7,
+   "discussion": "https://news.ycombinator.com/item?id=50852137",
+   "stars": 7
+  },
+  {
+   "source": "hackernews",
+   "title": "Anthropic upgrades 'catastrophic risk' assessment for AI",
+   "url": "https://www.the-independent.com/tech/anthropic-ai-risk-claude-rsi-amodei-b3100876.html",
+   "points": 6,
+   "discussion": "https://news.ycombinator.com/item?id=50865083",
+   "stars": 6
+  }
+ ]
+}

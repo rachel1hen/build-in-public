@@ -1,0 +1,239 @@
+{
+ "date": "2026-12-13",
+ "since": "2026-12-06",
+ "counts": {
+  "github_candidates": 81,
+  "github_compatible": 24,
+  "news_and_papers": 125
+ },
+ "shortlist": [
+  {
+   "source": "github",
+   "repo": "RitOnchain/awesome-claude-trading",
+   "url": "https://github.com/RitOnchain/awesome-claude-trading",
+   "stars": 4505,
+   "description": "Curated list of awesome Claude trading resources.",
+   "language": "Python",
+   "pushed_at": "2026-12-09T10:21:23Z",
+   "compat": ".claude/",
+   "why": "holds .claude/"
+  },
+  {
+   "source": "github",
+   "repo": "51bodila/quant-trading-math",
+   "url": "https://github.com/51bodila/quant-trading-math",
+   "stars": 3758,
+   "description": "The math behind quant trading bots: 10 levels, 50 formulas, 148 tested Python functions for any trading system. Interview questions included.",
+   "language": "Python",
+   "pushed_at": "2026-12-10T17:31:23Z",
+   "compat": "skills/quant-trading-math/SKILL.md",
+   "why": "holds skills/quant-trading-math/SKILL.md"
+  },
+  {
+   "source": "github",
+   "repo": "Misakago/langcore-live2d-studio",
+   "url": "https://github.com/Misakago/langcore-live2d-studio",
+   "stars": 3069,
+   "description": "Zero-SDK WebGL2 Live2D Studio for LangCore (47-part Nano Banana 3 rig, Physics3, local ARKit 52 privacy face tracking, 5-language desktop & mobile UI + Agent Skill)",
+   "language": "TypeScript",
+   "pushed_at": "2026-12-13T15:17:14Z",
+   "compat": ".agents/skills/nb3-live2d-studio/SKILL.md",
+   "why": "holds .agents/skills/nb3-live2d-studio/SKILL.md"
+  },
+  {
+   "source": "github",
+   "repo": "RitOnchain/awesome-free-ai-apis",
+   "url": "https://github.com/RitOnchain/awesome-free-ai-apis",
+   "stars": 2706,
+   "description": "Curated factory of every free AI API : 89 verified providers, 458 free models & upto 200,000 free requests a month.",
+   "language": "Python",
+   "pushed_at": "2026-12-10T21:54:21Z",
+   "compat": ".claude/",
+   "why": "holds .claude/"
+  },
+  {
+   "source": "github",
+   "repo": "ACE-Music/ACE-Music-V1-Flash",
+   "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
+   "stars": 1880,
+   "description": "ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++.",
+   "language": "Python",
+   "pushed_at": "2026-12-13T17:09:06Z",
+   "compat": "skills/acemusic/SKILL.md",
+   "why": "holds skills/acemusic/SKILL.md"
+  },
+  {
+   "source": "github",
+   "repo": "anomalyco/tear",
+   "url": "https://github.com/anomalyco/tear",
+   "stars": 1730,
+   "description": "Deterministic simulation and model-based testing. Verify your code.",
+   "language": "TypeScript",
+   "pushed_at": "2026-12-13T17:40:09Z",
+   "compat": "skills/tear/SKILL.md",
+   "why": "holds skills/tear/SKILL.md"
+  },
+  {
+   "source": "github",
+   "repo": "papapitufo/atlas",
+   "url": "https://github.com/papapitufo/atlas",
+   "stars": 736,
+   "description": "Claude Code plugin: see a codebase as nested boxes, and what changed",
+   "language": "JavaScript",
+   "pushed_at": "2026-12-12T03:12:51Z",
+   "compat": "skills/atlas/SKILL.md",
+   "why": "holds skills/atlas/SKILL.md"
+  },
+  {
+   "source": "github",
+   "repo": "Jaksenc/icon-design",
+   "url": "https://github.com/Jaksenc/icon-design",
+   "stars": 734,
+   "description": "One icon skill for Claude Code, Codex, and Cursor. Match your app's icons or draw crisp custom sets from scratch.",
+   "language": "Python",
+   "pushed_at": "2026-12-09T23:07:57Z",
+   "compat": "skills/icon-design/SKILL.md",
+   "why": "holds skills/icon-design/SKILL.md"
+  },
+  {
+   "source": "github",
+   "repo": "hejingzhouai/geminidock",
+   "url": "https://github.com/hejingzhouai/geminidock",
+   "stars": 674,
+   "description": "GeminiDock：把 macOS 本机 Gemini.app（任务模式）变成纯后台、零弹窗的 CLI 与 MCP 子代理，供 Antigravity / Codex / Claude Code / Cursor 直接调用 | Turn macOS Gemini.app into a zero-popup background subagent via MCP & CLI",
+   "language": "Python",
+   "pushed_at": "2026-12-13T10:12:03Z",
+   "compat": "skills/gemini-app/SKILL.md",
+   "why": "holds skills/gemini-app/SKILL.md"
+  },
+  {
+   "source": "github",
+   "repo": "mikutyan4/P-Accept",
+   "url": "https://github.com/mikutyan4/P-Accept",
+   "stars": 587,
+   "description": "Calibrated paper acceptance probability & positioning for top AI conferences (ICLR, NeurIPS, ICML) with zero-shot transfer to architecture venues — blind peer-anchored ranking, local Web GUI, and Codex/Claude/Gemini Agent Skill.",
+   "language": "Python",
+   "pushed_at": "2026-12-13T14:30:21Z",
+   "compat": ".agents/skills/p-accept/SKILL.md",
+   "why": "holds .agents/skills/p-accept/SKILL.md"
+  },
+  {
+   "source": "github",
+   "repo": "VoiceStudio-Labs/VoiceStudio",
+   "url": "https://github.com/VoiceStudio-Labs/VoiceStudio",
+   "stars": 478,
+   "description": "VoiceStudio development has moved back to github.com/debpalash/VoiceStudio. Use the original repository for issues, pull requests, and current development. Historical downloads remain available here.",
+   "language": "Python",
+   "pushed_at": "2026-12-08T16:41:57Z",
+   "compat": ".agents/skills/fastapi-python/SKILL.md",
+   "why": "holds .agents/skills/fastapi-python/SKILL.md"
+  },
+  {
+   "source": "github",
+   "repo": "zhenbai123/GPT-code-video-skills",
+   "url": "https://github.com/zhenbai123/GPT-code-video-skills",
+   "stars": 419,
+   "description": "GPT代码生成视频技能包（GPT、Claude、Gemini、Muse、豆包、千问、MiniMax 都适用）— 支持反推视频提示词与逆向拆解（融合 rea-video 源码），全量整合 662 个开源 AI 纯代码视频技能、10 大分类手册与零依赖本地脚本",
+   "language": "Python",
+   "pushed_at": "2026-12-12T10:33:25Z",
+   "compat": "SKILL.md",
+   "why": "holds SKILL.md"
+  },
+  {
+   "source": "hackernews",
+   "title": "Claude Ultra Plan now only 10x Pro",
+   "url": "https://claude.com/pricing",
+   "points": 68,
+   "discussion": "https://news.ycombinator.com/item?id=50869666",
+   "stars": 68
+  },
+  {
+   "source": "hackernews",
+   "title": "Ask HN: Has anyone written a complex software system with Claude?",
+   "url": "https://news.ycombinator.com/item?id=50876719",
+   "points": 35,
+   "discussion": "https://news.ycombinator.com/item?id=50876719",
+   "stars": 35
+  },
+  {
+   "source": "hackernews",
+   "title": "Show HN: RDUI – Reaction Diffusion Sandbox (WebGPU)",
+   "url": "https://rdui.app",
+   "points": 24,
+   "discussion": "https://news.ycombinator.com/item?id=50862399",
+   "stars": 24
+  },
+  {
+   "source": "hackernews",
+   "title": "SciFi Book Awards Browser",
+   "url": "https://claude.ai/artifact/LFheRdvYsk5K48BocLPCSb#grid",
+   "points": 22,
+   "discussion": "https://news.ycombinator.com/item?id=50872955",
+   "stars": 22
+  },
+  {
+   "source": "hackernews",
+   "title": "AI Hulud: A Live Malicious Campaign Targeting AI Agents Is Spreading",
+   "url": "https://www.air.security/blog-posts/ai-hulud",
+   "points": 15,
+   "discussion": "https://news.ycombinator.com/item?id=50879674",
+   "stars": 15
+  },
+  {
+   "source": "hackernews",
+   "title": "Show HN: Local agent memory that learns from agent trajectories, in Rust",
+   "url": "https://github.com/A79-ai/ampup-memory",
+   "points": 13,
+   "discussion": "https://news.ycombinator.com/item?id=50856791",
+   "stars": 13
+  },
+  {
+   "source": "hackernews",
+   "title": "Show HN: Kennelbench – Which language is the most token-efficient for CRUD apps?",
+   "url": "https://www.kennelbench.pet/",
+   "points": 9,
+   "discussion": "https://news.ycombinator.com/item?id=50868825",
+   "stars": 9
+  },
+  {
+   "source": "hackernews",
+   "title": "Show HN: Kennelbench – Which language is the most token-efficient for CRUD apps?",
+   "url": "https://www.kennelbench.pet/",
+   "points": 9,
+   "discussion": "https://news.ycombinator.com/item?id=50868825",
+   "stars": 9
+  },
+  {
+   "source": "hackernews",
+   "title": "Show HN: Box2D v3 fluids via liquidfun in WASM SIMD and workers",
+   "url": "https://birchlabs.co.uk/mizuha-cosmos/",
+   "points": 9,
+   "discussion": "https://news.ycombinator.com/item?id=50859513",
+   "stars": 9
+  },
+  {
+   "source": "hackernews",
+   "title": "I'm ten years old and made this cool game with Claude Code",
+   "url": "https://redline-valley.onrender.com/",
+   "points": 8,
+   "discussion": "https://news.ycombinator.com/item?id=50870633",
+   "stars": 8
+  },
+  {
+   "source": "hackernews",
+   "title": "Maryland becomes first state to declare emergency over cyberattacks",
+   "url": "https://abcnews.com/Health/wireStory/maryland-state-declare-emergency-cyberattacks-targeting-government-agencies-138862488",
+   "points": 5,
+   "discussion": "https://news.ycombinator.com/item?id=50879191",
+   "stars": 5
+  },
+  {
+   "source": "hackernews",
+   "title": "Show HN: Owl my fork of Proton's Lumo Code",
+   "url": "https://github.com/NemesisHubris/owl",
+   "points": 4,
+   "discussion": "https://news.ycombinator.com/item?id=50871130",
+   "stars": 4
+  }
+ ]
+}

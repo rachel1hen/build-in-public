@@ -1,0 +1,239 @@
+{
+ "date": "2026-12-14",
+ "since": "2026-12-07",
+ "counts": {
+  "github_candidates": 76,
+  "github_compatible": 24,
+  "news_and_papers": 125
+ },
+ "shortlist": [
+  {
+   "source": "github",
+   "repo": "RitOnchain/awesome-claude-trading",
+   "url": "https://github.com/RitOnchain/awesome-claude-trading",
+   "stars": 4579,
+   "description": "Curated list of awesome Claude trading resources.",
+   "language": "Python",
+   "pushed_at": "2026-12-09T10:21:23Z",
+   "compat": ".claude/",
+   "why": "holds .claude/"
+  },
+  {
+   "source": "github",
+   "repo": "51bodila/quant-trading-math",
+   "url": "https://github.com/51bodila/quant-trading-math",
+   "stars": 3886,
+   "description": "The math behind quant trading bots: 10 levels, 50 formulas, 148 tested Python functions for any trading system. Interview questions included.",
+   "language": "Python",
+   "pushed_at": "2026-12-10T17:31:23Z",
+   "compat": "skills/quant-trading-math/SKILL.md",
+   "why": "holds skills/quant-trading-math/SKILL.md"
+  },
+  {
+   "source": "github",
+   "repo": "Misakago/langcore-live2d-studio",
+   "url": "https://github.com/Misakago/langcore-live2d-studio",
+   "stars": 3298,
+   "description": "LangCore Live2D Studio · 语核酱公益站 · 开源 WebGL2 动画与本地面捕工作台",
+   "language": "TypeScript",
+   "pushed_at": "2026-12-14T14:30:48Z",
+   "compat": ".agents/skills/nb3-live2d-studio/SKILL.md",
+   "why": "holds .agents/skills/nb3-live2d-studio/SKILL.md"
+  },
+  {
+   "source": "github",
+   "repo": "RitOnchain/awesome-free-ai-apis",
+   "url": "https://github.com/RitOnchain/awesome-free-ai-apis",
+   "stars": 2839,
+   "description": "Curated factory of every free AI API : 89 verified providers, 458 free models & upto 200,000 free requests a month.",
+   "language": "Python",
+   "pushed_at": "2026-12-10T21:54:21Z",
+   "compat": ".claude/",
+   "why": "holds .claude/"
+  },
+  {
+   "source": "github",
+   "repo": "ACE-Music/ACE-Music-V1-Flash",
+   "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
+   "stars": 2383,
+   "description": "ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++.",
+   "language": "Python",
+   "pushed_at": "2026-12-14T13:21:22Z",
+   "compat": "skills/acemusic/SKILL.md",
+   "why": "holds skills/acemusic/SKILL.md"
+  },
+  {
+   "source": "github",
+   "repo": "anomalyco/tear",
+   "url": "https://github.com/anomalyco/tear",
+   "stars": 1790,
+   "description": "Deterministic simulation and model-based testing. Verify your code.",
+   "language": "TypeScript",
+   "pushed_at": "2026-12-14T15:55:06Z",
+   "compat": "skills/tear/SKILL.md",
+   "why": "holds skills/tear/SKILL.md"
+  },
+  {
+   "source": "github",
+   "repo": "mikutyan4/P-Accept",
+   "url": "https://github.com/mikutyan4/P-Accept",
+   "stars": 1074,
+   "description": "Calibrated paper acceptance probability & positioning for top AI conferences (ICLR, NeurIPS, ICML) with zero-shot transfer to architecture venues — blind peer-anchored ranking, local Web GUI, and Codex/Claude/Gemini Agent Skill.",
+   "language": "Python",
+   "pushed_at": "2026-12-14T14:50:03Z",
+   "compat": ".agents/skills/p-accept/SKILL.md",
+   "why": "holds .agents/skills/p-accept/SKILL.md"
+  },
+  {
+   "source": "github",
+   "repo": "Jaksenc/icon-design",
+   "url": "https://github.com/Jaksenc/icon-design",
+   "stars": 784,
+   "description": "One icon skill for Claude Code, Codex, and Cursor. Match your app's icons or draw crisp custom sets from scratch.",
+   "language": "Python",
+   "pushed_at": "2026-12-09T23:07:57Z",
+   "compat": "skills/icon-design/SKILL.md",
+   "why": "holds skills/icon-design/SKILL.md"
+  },
+  {
+   "source": "github",
+   "repo": "hejingzhouai/geminidock",
+   "url": "https://github.com/hejingzhouai/geminidock",
+   "stars": 770,
+   "description": "GeminiDock：把 macOS 本机 Gemini.app（任务模式）变成纯后台、零弹窗的 CLI 与 MCP 子代理，供 Antigravity / Codex / Claude Code / Cursor 直接调用 | Turn macOS Gemini.app into a zero-popup background subagent via MCP & CLI",
+   "language": "Python",
+   "pushed_at": "2026-12-14T14:25:12Z",
+   "compat": "skills/colab-gpu/SKILL.md",
+   "why": "holds skills/colab-gpu/SKILL.md"
+  },
+  {
+   "source": "github",
+   "repo": "zhenbai123/GPT-code-video-skills",
+   "url": "https://github.com/zhenbai123/GPT-code-video-skills",
+   "stars": 689,
+   "description": "GPT代码生成视频技能包（GPT、Claude、Gemini、Muse、豆包、千问、MiniMax 都适用）— 支持反推视频提示词与逆向拆解（融合 rea-video 源码），全量整合 662 个开源 AI 纯代码视频技能、10 大分类手册与零依赖本地脚本",
+   "language": "Python",
+   "pushed_at": "2026-12-12T10:33:25Z",
+   "compat": "SKILL.md",
+   "why": "holds SKILL.md"
+  },
+  {
+   "source": "github",
+   "repo": "cayden970207/nb3-pixel-character-craft",
+   "url": "https://github.com/cayden970207/nb3-pixel-character-craft",
+   "stars": 608,
+   "description": "Open-source Nano Banana 3 Agent Skill for true-pixel 2D game character sprites: 12 studio Style Starters + 100% CC0 2-Bone IK 8-dir Isometric & 4-dir Top-Down mannequins + lossless grid extractor & auto-mirror sheet assembler.",
+   "language": "Python",
+   "pushed_at": "2026-12-14T17:39:00Z",
+   "compat": "SKILL.md",
+   "why": "holds SKILL.md"
+  },
+  {
+   "source": "github",
+   "repo": "Intelfy-Co/virality-skills",
+   "url": "https://github.com/Intelfy-Co/virality-skills",
+   "stars": 432,
+   "description": "Agent skills for making games people click on, built on Intelfy's free game data API. First up: Roblox thumbnails and icons from what the top games in your niche do.",
+   "language": "Python",
+   "pushed_at": "2026-12-14T04:13:10Z",
+   "compat": "skills/roblox-thumbnails/SKILL.md",
+   "why": "holds skills/roblox-thumbnails/SKILL.md"
+  },
+  {
+   "source": "hackernews",
+   "title": "Launch HN: AgentJam (YC W25) – Allow your agent to speak to any agent on the web",
+   "url": "https://agentjam.com",
+   "points": 44,
+   "discussion": "https://news.ycombinator.com/item?id=50891739",
+   "stars": 44
+  },
+  {
+   "source": "hackernews",
+   "title": "Show HN: TabRetake – Re-record app demos from JSON using Playwright and FFmpeg",
+   "url": "https://github.com/gnawbit/tabretake",
+   "points": 33,
+   "discussion": "https://news.ycombinator.com/item?id=50890206",
+   "stars": 33
+  },
+  {
+   "source": "hackernews",
+   "title": "Show HN: TabRetake – Re-record app demos from JSON using Playwright and FFmpeg",
+   "url": "https://github.com/gnawbit/tabretake",
+   "points": 33,
+   "discussion": "https://news.ycombinator.com/item?id=50890206",
+   "stars": 33
+  },
+  {
+   "source": "hackernews",
+   "title": "Show HN: An open-source linter for SKILL.md where every rule quotes the docs",
+   "url": "https://github.com/skillland-io/skill-validator",
+   "points": 24,
+   "discussion": "https://news.ycombinator.com/item?id=50889337",
+   "stars": 24
+  },
+  {
+   "source": "hackernews",
+   "title": "Show HN: An open-source linter for SKILL.md where every rule quotes the docs",
+   "url": "https://github.com/skillland-io/skill-validator",
+   "points": 24,
+   "discussion": "https://news.ycombinator.com/item?id=50889337",
+   "stars": 24
+  },
+  {
+   "source": "hackernews",
+   "title": "Show HN: Kennelbench – Which language is the most token-efficient for CRUD apps?",
+   "url": "https://www.kennelbench.pet/",
+   "points": 10,
+   "discussion": "https://news.ycombinator.com/item?id=50868825",
+   "stars": 10
+  },
+  {
+   "source": "hackernews",
+   "title": "Show HN: Claude Code that calls you, with local speech and no API key",
+   "url": "https://github.com/Aayush-683/yap-fc",
+   "points": 7,
+   "discussion": "https://news.ycombinator.com/item?id=50888478",
+   "stars": 7
+  },
+  {
+   "source": "hackernews",
+   "title": "Show HN: Claude Code that calls you, with local speech and no API key",
+   "url": "https://github.com/Aayush-683/yap-fc",
+   "points": 7,
+   "discussion": "https://news.ycombinator.com/item?id=50888478",
+   "stars": 7
+  },
+  {
+   "source": "hackernews",
+   "title": "Show HN: Penultimate, a FOSS note-taking app",
+   "url": "https://github.com/Mischou01/penultimate",
+   "points": 6,
+   "discussion": "https://news.ycombinator.com/item?id=50891276",
+   "stars": 6
+  },
+  {
+   "source": "hackernews",
+   "title": "Show HN: Penultimate, a FOSS note-taking app",
+   "url": "https://github.com/Mischou01/penultimate",
+   "points": 6,
+   "discussion": "https://news.ycombinator.com/item?id=50891276",
+   "stars": 6
+  },
+  {
+   "source": "hackernews",
+   "title": "Show HN: Compiled – Cute 2026 Recap for Claude Code",
+   "url": "https://sukipark.com/compiled/",
+   "points": 5,
+   "discussion": "https://news.ycombinator.com/item?id=50883144",
+   "stars": 5
+  },
+  {
+   "source": "hackernews",
+   "title": "Show HN: Superglass – 2D/3D Agent Friendly Diagramming for Software Factories",
+   "url": "https://superglass.dev/",
+   "points": 5,
+   "discussion": "https://news.ycombinator.com/item?id=50882732",
+   "stars": 5
+  }
+ ]
+}

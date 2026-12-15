@@ -1,54 +1,54 @@
 {
  "id": "ep02",
- "title": "HKUDS/Game-Anything | Learn anything by playing AI-built games",
+ "title": "RitOnchain/awesome-claude-trading | Learn quant trading from zero with Claude",
  "mascot": "portrait",
  "beats": [
   {
-   "say": "Learn anything by playing AI-built games.",
-   "caption": "Learn anything by playing AI-built games.",
-   "cmd": "curl -s https://api.github.com/repos/HKUDS/Game-Anything | jq -r '\"stars: \\(.stargazers_count)  language: \\(.language)  license: \\(.license.spdx_id)\"'",
+   "say": "Learn quant trading from zero with Claude.",
+   "caption": "Learn quant trading from zero with Claude.",
+   "cmd": "curl -s https://api.github.com/repos/RitOnchain/awesome-claude-trading | jq -r '\"stars: \\(.stargazers_count)  language: \\(.language)  license: \\(.license.spdx_id)\"'",
    "label": "the repository",
    "dwell": 0.6,
    "image": "/home/runner/work/build-in-public/build-in-public/episodes/ep02/repo.png"
   },
   {
-   "say": "Game-Anything turns any topic into a browser game.",
-   "caption": "Game-Anything turns any topic into a browser game.",
-   "cmd": "curl -s https://api.github.com/repos/HKUDS/Game-Anything/readme | jq -r .content | base64 -d | head -14",
+   "say": "A curated list of Claude trading resources.",
+   "caption": "A curated list of Claude trading resources.",
+   "cmd": "curl -s https://api.github.com/repos/RitOnchain/awesome-claude-trading/readme | jq -r .content | base64 -d | head -14",
    "label": "what it does",
    "dwell": 0.5
   },
   {
-   "say": "Type any topic you're learning.",
-   "caption": "Type any topic you're learning.",
-   "cmd": "curl -s https://api.github.com/repos/HKUDS/Game-Anything/topics | jq -r '.names | join(\", \")'",
+   "say": "Browse 44 strategies.",
+   "caption": "Browse 44 strategies.",
+   "cmd": "curl -s https://api.github.com/repos/RitOnchain/awesome-claude-trading/topics | jq -r '.names | join(\", \")'",
    "label": "what you can do",
    "dwell": 0.4
   },
   {
-   "say": "Generate the game with AI.",
-   "caption": "Generate the game with AI.",
-   "cmd": "curl -s https://api.github.com/repos/HKUDS/Game-Anything/readme | jq -r .content | base64 -d | grep -m3 -iE 'install|usage|example'",
+   "say": "Run 13 Python backtests.",
+   "caption": "Run 13 Python backtests.",
+   "cmd": "curl -s https://api.github.com/repos/RitOnchain/awesome-claude-trading/readme | jq -r .content | base64 -d | grep -m3 -iE 'install|usage|example'",
    "label": "what you can do",
    "dwell": 0.4
   },
   {
-   "say": "Play and replay to improve.",
-   "caption": "Play and replay to improve.",
-   "cmd": "curl -s https://api.github.com/repos/HKUDS/Game-Anything/releases | jq -r '.[0].tag_name // \"no release yet\"'",
+   "say": "Copy 100 Claude prompts.",
+   "caption": "Copy 100 Claude prompts.",
+   "cmd": "curl -s https://api.github.com/repos/RitOnchain/awesome-claude-trading/releases | jq -r '.[0].tag_name // \"no release yet\"'",
    "label": "what you can do",
    "dwell": 0.4
   },
   {
-   "say": "Just run npm install.",
-   "caption": "Just run npm install.",
-   "cmd": "curl -s https://api.github.com/repos/HKUDS/Game-Anything | jq -r '\"license: \\(.license.spdx_id)  pushed: \\(.pushed_at)\"'",
+   "say": "Python for the runnable backtests.",
+   "caption": "Python for the runnable backtests.",
+   "cmd": "curl -s https://api.github.com/repos/RitOnchain/awesome-claude-trading | jq -r '\"license: \\(.license.spdx_id)  pushed: \\(.pushed_at)\"'",
    "label": "what it needs",
    "dwell": 0.5
   },
   {
-   "say": "Comment 'play' with your topic.",
-   "caption": "Comment 'play' with your topic.",
+   "say": "Comment one word: which section first?",
+   "caption": "Comment one word: which section first?",
    "dwell": 0.6
   }
  ]

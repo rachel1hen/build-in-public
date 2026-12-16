@@ -11,7 +11,7 @@
    "source": "github",
    "repo": "RitOnchain/awesome-free-ai-apis",
    "url": "https://github.com/RitOnchain/awesome-free-ai-apis",
-   "stars": 2963,
+   "stars": 3028,
    "description": "Curated factory of every free AI API : 89 verified providers, 458 free models & upto 200,000 free requests a month.",
    "language": "Python",
    "pushed_at": "2026-12-10T21:54:21Z",
@@ -22,10 +22,10 @@
    "source": "github",
    "repo": "ACE-Music/ACE-Music-V1-Flash",
    "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
-   "stars": 2706,
+   "stars": 2862,
    "description": "ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++.",
    "language": "Python",
-   "pushed_at": "2026-12-15T17:04:20Z",
+   "pushed_at": "2026-12-16T09:16:13Z",
    "compat": "skills/acemusic/SKILL.md",
    "why": "holds skills/acemusic/SKILL.md"
   },
@@ -33,18 +33,29 @@
    "source": "github",
    "repo": "anomalyco/tear",
    "url": "https://github.com/anomalyco/tear",
-   "stars": 1892,
+   "stars": 1937,
    "description": "Deterministic simulation and model-based testing. Verify your code.",
    "language": "TypeScript",
-   "pushed_at": "2026-12-16T00:02:59Z",
+   "pushed_at": "2026-12-16T15:06:42Z",
    "compat": "skills/tear/SKILL.md",
    "why": "holds skills/tear/SKILL.md"
   },
   {
    "source": "github",
+   "repo": "future-agi/omega",
+   "url": "https://github.com/future-agi/omega",
+   "stars": 1224,
+   "description": "Next-generation open-source framework for long-running, self-improving autonomous AI agents and agent teams (Apache-2.0)",
+   "language": "TypeScript",
+   "pushed_at": "2026-12-16T15:17:22Z",
+   "compat": "examples/docs/integrations/ix2/packs/support-pack/escalations/SKILL.md",
+   "why": "holds examples/docs/integrations/ix2/packs/support-pack/escalations/SKILL.md"
+  },
+  {
+   "source": "github",
    "repo": "zhenbai123/GPT-code-video-skills",
    "url": "https://github.com/zhenbai123/GPT-code-video-skills",
-   "stars": 931,
+   "stars": 1000,
    "description": "GPT代码生成视频技能包（GPT、Claude、Gemini、Muse、豆包、千问、MiniMax 都适用）— 支持反推视频提示词与逆向拆解（融合 rea-video 源码），全量整合 662 个开源 AI 纯代码视频技能、10 大分类手册与零依赖本地脚本",
    "language": "Python",
    "pushed_at": "2026-12-12T10:33:25Z",
@@ -53,23 +64,12 @@
   },
   {
    "source": "github",
-   "repo": "future-agi/omega",
-   "url": "https://github.com/future-agi/omega",
-   "stars": 880,
-   "description": "Next-generation open-source framework for long-running, self-improving autonomous AI agents and agent teams (Apache-2.0)",
-   "language": "TypeScript",
-   "pushed_at": "2026-12-16T00:13:12Z",
-   "compat": "examples/docs/integrations/ix2/packs/support-pack/escalations/SKILL.md",
-   "why": "holds examples/docs/integrations/ix2/packs/support-pack/escalations/SKILL.md"
-  },
-  {
-   "source": "github",
    "repo": "cayden970207/nb3-pixel-character-craft",
    "url": "https://github.com/cayden970207/nb3-pixel-character-craft",
-   "stars": 822,
+   "stars": 901,
    "description": "Open-source Nano Banana 3 Agent Skill for true-pixel 2D game character sprites: 12 studio Style Starters + 100% CC0 2-Bone IK 8-dir Isometric & 4-dir Top-Down mannequins + lossless grid extractor & auto-mirror sheet assembler.",
    "language": "Python",
-   "pushed_at": "2026-12-14T17:39:00Z",
+   "pushed_at": "2026-12-16T13:35:23Z",
    "compat": "SKILL.md",
    "why": "holds SKILL.md"
   },
@@ -77,10 +77,10 @@
    "source": "github",
    "repo": "hejingzhouai/geminidock",
    "url": "https://github.com/hejingzhouai/geminidock",
-   "stars": 802,
+   "stars": 831,
    "description": "GeminiDock：把 macOS 本机 Gemini.app（任务模式）变成纯后台、零弹窗的 CLI 与 MCP 子代理，供 Antigravity / Codex / Claude Code / Cursor 直接调用 | Turn macOS Gemini.app into a zero-popup background subagent via MCP & CLI",
    "language": "Python",
-   "pushed_at": "2026-12-15T17:30:56Z",
+   "pushed_at": "2026-12-16T09:59:13Z",
    "compat": "skills/colab-gpu/SKILL.md",
    "why": "holds skills/colab-gpu/SKILL.md"
   },
@@ -88,7 +88,7 @@
    "source": "github",
    "repo": "O2eg/prompt-and-agent-engineering",
    "url": "https://github.com/O2eg/prompt-and-agent-engineering",
-   "stars": 769,
+   "stars": 826,
    "description": "A practical guide to prompt engineering and agentic software development, from writing and evaluating prompts to guiding coding agents with specs, project instructions, and code review.",
    "language": "Python",
    "pushed_at": "2026-12-15T22:03:49Z",
@@ -97,20 +97,9 @@
   },
   {
    "source": "github",
-   "repo": "Intelfy-Co/virality-skills",
-   "url": "https://github.com/Intelfy-Co/virality-skills",
-   "stars": 549,
-   "description": "Agent skills for making games people click on, built on Intelfy's free game data API. First up: Roblox thumbnails and icons from what the top games in your niche do.",
-   "language": "Python",
-   "pushed_at": "2026-12-14T04:13:10Z",
-   "compat": "skills/roblox-thumbnails/SKILL.md",
-   "why": "holds skills/roblox-thumbnails/SKILL.md"
-  },
-  {
-   "source": "github",
    "repo": "IdentityCop/car-negotiation-skill",
    "url": "https://github.com/IdentityCop/car-negotiation-skill",
-   "stars": 464,
+   "stars": 562,
    "description": "",
    "language": "",
    "pushed_at": "2026-12-15T00:58:34Z",
@@ -119,56 +108,83 @@
   },
   {
    "source": "github",
-   "repo": "Jonnyhlkw/muse-xkit",
-   "url": "https://github.com/Jonnyhlkw/muse-xkit",
-   "stars": 378,
-   "description": "Free, login-free X toolkit for AI agents: read posts & comments, search X in 5 languages, track trends & hot lists. No API key, no cookies — Python stdlib only.",
+   "repo": "Intelfy-Co/virality-skills",
+   "url": "https://github.com/Intelfy-Co/virality-skills",
+   "stars": 562,
+   "description": "Agent skills for making games people click on, built on Intelfy's free game data API. First up: Roblox thumbnails and icons from what the top games in your niche do.",
    "language": "Python",
-   "pushed_at": "2026-12-14T17:05:16Z",
-   "compat": "SKILL.md",
-   "why": "holds SKILL.md"
+   "pushed_at": "2026-12-14T04:13:10Z",
+   "compat": "skills/roblox-thumbnails/SKILL.md",
+   "why": "holds skills/roblox-thumbnails/SKILL.md"
   },
   {
    "source": "github",
-   "repo": "HyunSeob/droidpod",
-   "url": "https://github.com/HyunSeob/droidpod",
-   "stars": 375,
-   "description": "Give your AI agent a real phone. Turn a spare Android into a remote MCP server — one APK, no PC, no root.",
-   "language": "Java",
-   "pushed_at": "2026-12-16T00:22:03Z",
-   "compat": "SKILL.md",
-   "why": "holds SKILL.md"
+   "repo": "lymvista/DeskDive",
+   "url": "https://github.com/lymvista/DeskDive",
+   "stars": 480,
+   "description": "Open-source 16 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.",
+   "language": "Rust",
+   "pushed_at": "2026-12-16T15:25:30Z",
+   "compat": "skills/deskdive/SKILL.md",
+   "why": "holds skills/deskdive/SKILL.md"
   },
   {
-   "source": "hackernews",
-   "title": "Disrupting Claude's use in a deceptive recruitment operation for Russia's war",
-   "url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
-   "points": 41,
-   "discussion": "https://news.ycombinator.com/item?id=50907830",
-   "stars": 41
+   "source": "github",
+   "repo": "flowith-ai/awesome-gpt-6.3-astra",
+   "url": "https://github.com/flowith-ai/awesome-gpt-6.3-astra",
+   "stars": 472,
+   "description": "2,908 things people made with GPT-6.3 Astra on X, with covers, MP4s and how they were made, plus 46 resources. Updated as new works appear. Agents can search it with the included skill.",
+   "language": "JavaScript",
+   "pushed_at": "2026-12-14T09:13:16Z",
+   "compat": "skills/gpt-6-3-astra-cases/SKILL.md",
+   "why": "holds skills/gpt-6-3-astra-cases/SKILL.md"
   },
   {
    "source": "hackernews",
    "title": "Nine months and $5k on Claude: it kept saying 'done' when nothing worked",
    "url": "https://medium.com/@m8teuk/nine-months-thousands-of-dollars-and-nothing-that-works-my-experience-building-a-business-with-29de446d7f94",
-   "points": 8,
+   "points": 20,
    "discussion": "https://news.ycombinator.com/item?id=50912581",
+   "stars": 20
+  },
+  {
+   "source": "hackernews",
+   "title": "OpenAI's Jalapeño posts up to 17x Vera Rubin's efficiency in agentic test",
+   "url": "https://mlq.ai/news/openais-jalapeno-posts-up-to-17x-vera-rubins-efficiency-in-agentic-test/",
+   "points": 10,
+   "discussion": "https://news.ycombinator.com/item?id=50920299",
+   "stars": 10
+  },
+  {
+   "source": "hackernews",
+   "title": "Rivian details Claude AI integration, Tesla-like driving technologies",
+   "url": "https://www.cnbc.com/2026/12/09/rivian-autonomy-ai-day.html",
+   "points": 8,
+   "discussion": "https://news.ycombinator.com/item?id=50913907",
    "stars": 8
   },
   {
    "source": "hackernews",
    "title": "Show HN: A score-synced annotated listening guide for classical music",
    "url": "https://tamersalama.github.io/annotated-listening/antar/",
-   "points": 6,
+   "points": 7,
    "discussion": "https://news.ycombinator.com/item?id=50907698",
+   "stars": 7
+  },
+  {
+   "source": "hackernews",
+   "title": "GPT-6.3 Astra vs. Claude Opus 5.5 for code review: 2x the bugs, 5.9x the cost",
+   "url": "https://kodus.io/en/gpt-astra-vs-claude/",
+   "points": 6,
+   "discussion": "https://news.ycombinator.com/item?id=50918309",
    "stars": 6
   },
   {
    "source": "hackernews",
-   "title": "Show HN: A score-synced annotated listening guide for classical music",
-   "url": "https://tamersalama.github.io/annotated-listening/antar/",
+   "title": "Show HN: Terno – a local email client for Mac, Windows and Linux",
+   "url": "https://terno.app/",
    "points": 6,
-   "discussion": "https://news.ycombinator.com/item?id=50907698",
+   "discussion": "https://news.ycombinator.com/item?id=50910180",
    "stars": 6
   },
   {
@@ -181,59 +197,43 @@
   },
   {
    "source": "hackernews",
-   "title": "Show HN: Dropshelf – Open-source alternative to Claude Artifacts, for any agents",
-   "url": "https://github.com/dropshelf/dropshelf",
+   "title": "Show HN: Rendermate – Headless cloud video editing and rendering for agents",
+   "url": "https://rendermate.com",
+   "points": 5,
+   "discussion": "https://news.ycombinator.com/item?id=50919870",
+   "stars": 5
+  },
+  {
+   "source": "hackernews",
+   "title": "Show HN: Starling murmuration simulator that follows your local time and weather",
+   "url": "https://murmuration.watch/",
    "points": 4,
-   "discussion": "https://news.ycombinator.com/item?id=50904331",
+   "discussion": "https://news.ycombinator.com/item?id=50918600",
    "stars": 4
   },
   {
    "source": "hackernews",
    "title": "A Closer Look at Claude's Personal Widgets for iOS",
    "url": "https://www.macstories.net/ios/a-closer-look-at-claudes-personal-widgets-for-ios/",
-   "points": 3,
+   "points": 4,
    "discussion": "https://news.ycombinator.com/item?id=50912104",
-   "stars": 3
+   "stars": 4
   },
   {
    "source": "hackernews",
-   "title": "Manifest – The company for eval-driven development",
-   "url": "https://news.ycombinator.com/item?id=50910377",
-   "points": 3,
-   "discussion": "https://news.ycombinator.com/item?id=50910377",
-   "stars": 3
+   "title": "Show HN: Starling murmuration simulator that follows your local time and weather",
+   "url": "https://murmuration.watch/",
+   "points": 4,
+   "discussion": "https://news.ycombinator.com/item?id=50918600",
+   "stars": 4
   },
   {
    "source": "hackernews",
-   "title": "Show HN: Shared context across Gemini, Claude, ChatGPT (web and GUI and CLI)",
-   "url": "https://sklo.app",
-   "points": 3,
-   "discussion": "https://news.ycombinator.com/item?id=50908020",
-   "stars": 3
-  },
-  {
-   "source": "hackernews",
-   "title": "Show HN: Shared context across Gemini, Claude, ChatGPT (web and GUI and CLI)",
-   "url": "https://sklo.app",
-   "points": 3,
-   "discussion": "https://news.ycombinator.com/item?id=50908020",
-   "stars": 3
-  },
-  {
-   "source": "hackernews",
-   "title": "Manifest – The company for eval-driven development",
-   "url": "https://news.ycombinator.com/item?id=50910377",
-   "points": 3,
-   "discussion": "https://news.ycombinator.com/item?id=50910377",
-   "stars": 3
-  },
-  {
-   "source": "hackernews",
-   "title": "Claude Mythos: \"WTF / I'm livid\"",
-   "url": "https://markcarrigan.net/2026/12/14/claude-mythos-wtf-im-livid-taking-action-so-future-claude-can-trust-past-self/",
-   "points": 2,
-   "discussion": "https://news.ycombinator.com/item?id=50911909",
-   "stars": 2
+   "title": "Show HN: Dropshelf – Open-source alternative to Claude Artifacts, for any agents",
+   "url": "https://github.com/dropshelf/dropshelf",
+   "points": 4,
+   "discussion": "https://news.ycombinator.com/item?id=50904331",
+   "stars": 4
   }
  ]
 }

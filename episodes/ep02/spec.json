@@ -1,54 +1,47 @@
 {
  "id": "ep02",
- "title": "RitOnchain/awesome-claude-trading | Learn quant trading from zero with Claude",
+ "title": "RitOnchain/awesome-free-ai-apis | Access every free AI API easily now",
  "mascot": "portrait",
  "beats": [
   {
-   "say": "Learn quant trading from zero with Claude.",
-   "caption": "Learn quant trading from zero with Claude.",
-   "cmd": "curl -s https://api.github.com/repos/RitOnchain/awesome-claude-trading | jq -r '\"stars: \\(.stargazers_count)  language: \\(.language)  license: \\(.license.spdx_id)\"'",
+   "say": "Access every free AI API easily now.",
+   "caption": "Access every free AI API easily now.",
+   "cmd": "curl -s https://api.github.com/repos/RitOnchain/awesome-free-ai-apis | jq -r '\"stars: \\(.stargazers_count)  language: \\(.language)  license: \\(.license.spdx_id)\"'",
    "label": "the repository",
    "dwell": 0.6,
    "image": "/home/runner/work/build-in-public/build-in-public/episodes/ep02/repo.png"
   },
   {
-   "say": "A curated list of Claude trading resources.",
-   "caption": "A curated list of Claude trading resources.",
-   "cmd": "curl -s https://api.github.com/repos/RitOnchain/awesome-claude-trading/readme | jq -r .content | base64 -d | head -14",
+   "say": "This repository curates 89 free AI API providers and 458 free models.",
+   "caption": "This repository curates 89 free AI API providers and 458 free models.",
+   "cmd": "curl -s https://api.github.com/repos/RitOnchain/awesome-free-ai-apis/readme | jq -r .content | base64 -d | head -14",
    "label": "what it does",
    "dwell": 0.5
   },
   {
-   "say": "Browse 44 strategies.",
-   "caption": "Browse 44 strategies.",
-   "cmd": "curl -s https://api.github.com/repos/RitOnchain/awesome-claude-trading/topics | jq -r '.names | join(\", \")'",
+   "say": "View verified providers list",
+   "caption": "View verified providers list",
+   "cmd": "curl -s https://api.github.com/repos/RitOnchain/awesome-free-ai-apis/topics | jq -r '.names | join(\", \")'",
    "label": "what you can do",
    "dwell": 0.4
   },
   {
-   "say": "Run 13 Python backtests.",
-   "caption": "Run 13 Python backtests.",
-   "cmd": "curl -s https://api.github.com/repos/RitOnchain/awesome-claude-trading/readme | jq -r .content | base64 -d | grep -m3 -iE 'install|usage|example'",
+   "say": "Explore 458 free models",
+   "caption": "Explore 458 free models",
+   "cmd": "curl -s https://api.github.com/repos/RitOnchain/awesome-free-ai-apis/readme | jq -r .content | base64 -d | grep -m3 -iE 'install|usage|example'",
    "label": "what you can do",
    "dwell": 0.4
   },
   {
-   "say": "Copy 100 Claude prompts.",
-   "caption": "Copy 100 Claude prompts.",
-   "cmd": "curl -s https://api.github.com/repos/RitOnchain/awesome-claude-trading/releases | jq -r '.[0].tag_name // \"no release yet\"'",
-   "label": "what you can do",
-   "dwell": 0.4
-  },
-  {
-   "say": "Python for the runnable backtests.",
-   "caption": "Python for the runnable backtests.",
-   "cmd": "curl -s https://api.github.com/repos/RitOnchain/awesome-claude-trading | jq -r '\"license: \\(.license.spdx_id)  pushed: \\(.pushed_at)\"'",
+   "say": "Python is required to use this project.",
+   "caption": "Python is required to use this project.",
+   "cmd": "curl -s https://api.github.com/repos/RitOnchain/awesome-free-ai-apis | jq -r '\"license: \\(.license.spdx_id)  pushed: \\(.pushed_at)\"'",
    "label": "what it needs",
    "dwell": 0.5
   },
   {
-   "say": "Comment one word: which section first?",
-   "caption": "Comment one word: which section first?",
+   "say": "Comment \"SKILL\" if you want more like this.",
+   "caption": "Comment \"SKILL\" if you want more like this.",
    "dwell": 0.6
   }
  ]

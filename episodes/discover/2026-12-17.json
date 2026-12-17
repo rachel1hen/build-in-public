@@ -1,0 +1,239 @@
+{
+ "date": "2026-12-17",
+ "since": "2026-12-10",
+ "counts": {
+  "github_candidates": 82,
+  "github_compatible": 24,
+  "news_and_papers": 125
+ },
+ "shortlist": [
+  {
+   "source": "github",
+   "repo": "ACE-Music/ACE-Music-V1-Flash",
+   "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
+   "stars": 3666,
+   "description": "ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++.",
+   "language": "Python",
+   "pushed_at": "2026-12-17T08:59:57Z",
+   "compat": "skills/acemusic/SKILL.md",
+   "why": "holds skills/acemusic/SKILL.md"
+  },
+  {
+   "source": "github",
+   "repo": "lymvista/DeskDive",
+   "url": "https://github.com/lymvista/DeskDive",
+   "stars": 1746,
+   "description": "Open-source ~17 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.",
+   "language": "Rust",
+   "pushed_at": "2026-12-17T10:49:32Z",
+   "compat": "skills/deskdive/SKILL.md",
+   "why": "holds skills/deskdive/SKILL.md"
+  },
+  {
+   "source": "github",
+   "repo": "zhenbai123/GPT-code-video-skills",
+   "url": "https://github.com/zhenbai123/GPT-code-video-skills",
+   "stars": 1062,
+   "description": "GPT代码生成视频技能包（GPT、Claude、Gemini、Muse、豆包、千问、MiniMax 都适用）— 支持反推视频提示词与逆向拆解（融合 rea-video 源码），全量整合 662 个开源 AI 纯代码视频技能、10 大分类手册与零依赖本地脚本",
+   "language": "Python",
+   "pushed_at": "2026-12-12T10:33:25Z",
+   "compat": "SKILL.md",
+   "why": "holds SKILL.md"
+  },
+  {
+   "source": "github",
+   "repo": "cayden970207/nb3-pixel-character-craft",
+   "url": "https://github.com/cayden970207/nb3-pixel-character-craft",
+   "stars": 1013,
+   "description": "Open-source Nano Banana 3 Agent Skill for true-pixel 2D game character sprites: 12 studio Style Starters + 100% CC0 2-Bone IK 8-dir Isometric & 4-dir Top-Down mannequins + lossless grid extractor & auto-mirror sheet assembler.",
+   "language": "Python",
+   "pushed_at": "2026-12-17T08:21:27Z",
+   "compat": "SKILL.md",
+   "why": "holds SKILL.md"
+  },
+  {
+   "source": "github",
+   "repo": "hejingzhouai/geminidock",
+   "url": "https://github.com/hejingzhouai/geminidock",
+   "stars": 877,
+   "description": "GeminiDock：把 macOS 本机 Gemini.app（任务模式）变成纯后台、零弹窗的 CLI 与 MCP 子代理，供 Antigravity / Codex / Claude Code / Cursor 直接调用 | Turn macOS Gemini.app into a zero-popup background subagent via MCP & CLI",
+   "language": "Python",
+   "pushed_at": "2026-12-16T09:59:13Z",
+   "compat": "skills/colab-gpu/SKILL.md",
+   "why": "holds skills/colab-gpu/SKILL.md"
+  },
+  {
+   "source": "github",
+   "repo": "nexu-io/opentv",
+   "url": "https://github.com/nexu-io/opentv",
+   "stars": 786,
+   "description": "🎬 Open-source Higgsfield & LibTV alternative — 200+ viral short drama & motion comic templates with 1-click remixable workflows. 🤖 Built for 20+ coding agents (Claude Code, Codex, DeepSeek) with $0 local & 1/10-cost models. 🌍 Ship 1M-view & $100K dramas on ReelShort, DramaBox, ShortMax, PineDrama, 红果 & TikTok.",
+   "language": "TypeScript",
+   "pushed_at": "2026-12-17T10:59:14Z",
+   "compat": "skills/action-choreography-director/SKILL.md",
+   "why": "holds skills/action-choreography-director/SKILL.md"
+  },
+  {
+   "source": "github",
+   "repo": "IdentityCop/car-negotiation-skill",
+   "url": "https://github.com/IdentityCop/car-negotiation-skill",
+   "stars": 639,
+   "description": "",
+   "language": "",
+   "pushed_at": "2026-12-15T00:58:34Z",
+   "compat": "SKILL.md",
+   "why": "holds SKILL.md"
+  },
+  {
+   "source": "github",
+   "repo": "Intelfy-Co/virality-skills",
+   "url": "https://github.com/Intelfy-Co/virality-skills",
+   "stars": 585,
+   "description": "Agent skills for making games people click on, built on Intelfy's free game data API. First up: Roblox thumbnails and icons from what the top games in your niche do.",
+   "language": "Python",
+   "pushed_at": "2026-12-16T15:51:08Z",
+   "compat": "skills/roblox-gameplay/SKILL.md",
+   "why": "holds skills/roblox-gameplay/SKILL.md"
+  },
+  {
+   "source": "github",
+   "repo": "flowith-ai/awesome-gpt-6.3-astra",
+   "url": "https://github.com/flowith-ai/awesome-gpt-6.3-astra",
+   "stars": 565,
+   "description": "2,908 things people made with GPT-6.3 Astra on X, with covers, MP4s and how they were made, plus 46 resources. Updated as new works appear. Agents can search it with the included skill.",
+   "language": "JavaScript",
+   "pushed_at": "2026-12-14T09:13:16Z",
+   "compat": "skills/gpt-6-3-astra-cases/SKILL.md",
+   "why": "holds skills/gpt-6-3-astra-cases/SKILL.md"
+  },
+  {
+   "source": "github",
+   "repo": "TiElixir/blender-anything",
+   "url": "https://github.com/TiElixir/blender-anything",
+   "stars": 414,
+   "description": "Film a place on your phone, get it back in Blender at real size. An agent skill that measures first and labels its guesses.",
+   "language": "Python",
+   "pushed_at": "2026-12-16T20:46:05Z",
+   "compat": "skills/blender-anything/SKILL.md",
+   "why": "holds skills/blender-anything/SKILL.md"
+  },
+  {
+   "source": "github",
+   "repo": "xzx34/PaperDraw",
+   "url": "https://github.com/xzx34/PaperDraw",
+   "stars": 353,
+   "description": "PaperDraw is a harness for drawing the figures and tables of research papers, operated by agents such as Claude Code and Codex",
+   "language": "Python",
+   "pushed_at": "2026-12-16T22:26:01Z",
+   "compat": "SKILL.md",
+   "why": "holds SKILL.md"
+  },
+  {
+   "source": "github",
+   "repo": "crispens/fanqiecli",
+   "url": "https://github.com/crispens/fanqiecli",
+   "stars": 336,
+   "description": "🍅 番茄小说下载器 & 免费在线阅读器 · 单文件 CLI 与 AI Agent Skill | Fanqie Novel Downloader",
+   "language": "Shell",
+   "pushed_at": "2026-12-16T13:04:10Z",
+   "compat": "skills/fanqie-cli/SKILL.md",
+   "why": "holds skills/fanqie-cli/SKILL.md"
+  },
+  {
+   "source": "hackernews",
+   "title": "I don't want your goddamn Claude output",
+   "url": "https://news.ycombinator.com/item?id=50927814",
+   "points": 1576,
+   "discussion": "https://news.ycombinator.com/item?id=50927814",
+   "stars": 1576
+  },
+  {
+   "source": "hackernews",
+   "title": "Show HN: I'm 80 and built a wisdom playground with AI",
+   "url": "https://wisdomtable.ai/",
+   "points": 318,
+   "discussion": "https://news.ycombinator.com/item?id=50927560",
+   "stars": 318
+  },
+  {
+   "source": "hackernews",
+   "title": "Show HN: I'm 80 and built a wisdom playground with AI",
+   "url": "https://wisdomtable.ai/",
+   "points": 318,
+   "discussion": "https://news.ycombinator.com/item?id=50927560",
+   "stars": 318
+  },
+  {
+   "source": "hackernews",
+   "title": "Show HN: Arden, open-source, local-first personal agent for Mac",
+   "url": "https://github.com/arden-hq/arden",
+   "points": 12,
+   "discussion": "https://news.ycombinator.com/item?id=50927116",
+   "stars": 12
+  },
+  {
+   "source": "hackernews",
+   "title": "Show HN: Arden, open-source, local-first personal agent for Mac",
+   "url": "https://github.com/arden-hq/arden",
+   "points": 12,
+   "discussion": "https://news.ycombinator.com/item?id=50927116",
+   "stars": 12
+  },
+  {
+   "source": "hackernews",
+   "title": "Show HN: Relay – Open-source Postman/Bruno alternative for Mac written in Swift",
+   "url": "https://relayhttp.com",
+   "points": 6,
+   "discussion": "https://news.ycombinator.com/item?id=50921514",
+   "stars": 6
+  },
+  {
+   "source": "hackernews",
+   "title": "Show HN: Terno – a local email client for Mac, Windows and Linux",
+   "url": "https://terno.app/",
+   "points": 6,
+   "discussion": "https://news.ycombinator.com/item?id=50910180",
+   "stars": 6
+  },
+  {
+   "source": "hackernews",
+   "title": "Show HN: Agent Threads",
+   "url": "https://threads.swerdlow.dev/",
+   "points": 4,
+   "discussion": "https://news.ycombinator.com/item?id=50928016",
+   "stars": 4
+  },
+  {
+   "source": "hackernews",
+   "title": "Show HN: Agent Threads",
+   "url": "https://threads.swerdlow.dev/",
+   "points": 4,
+   "discussion": "https://news.ycombinator.com/item?id=50928016",
+   "stars": 4
+  },
+  {
+   "source": "hackernews",
+   "title": "Show HN: Starling murmuration simulator that follows your local time and weather",
+   "url": "https://murmuration.watch/",
+   "points": 4,
+   "discussion": "https://news.ycombinator.com/item?id=50918600",
+   "stars": 4
+  },
+  {
+   "source": "hackernews",
+   "title": "It's time for year end recaps (and sponsorships)",
+   "url": "https://news.ycombinator.com/item?id=50932138",
+   "points": 3,
+   "discussion": "https://news.ycombinator.com/item?id=50932138",
+   "stars": 3
+  },
+  {
+   "source": "hackernews",
+   "title": "Show HN: Track what all your AI agents did in one feed",
+   "url": "https://www.monologue.events/",
+   "points": 3,
+   "discussion": "https://news.ycombinator.com/item?id=50924067",
+   "stars": 3
+  }
+ ]
+}

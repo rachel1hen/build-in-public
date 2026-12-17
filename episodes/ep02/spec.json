@@ -1,41 +1,48 @@
 {
  "id": "ep02",
- "title": "RitOnchain/awesome-free-ai-apis | Access every free AI API easily now",
+ "title": "ACE-Music/ACE-Music-V1-Flash | Text to whole songs on your own computer",
  "mascot": "portrait",
  "beats": [
   {
-   "say": "Access every free AI API easily now.",
-   "caption": "Access every free AI API easily now.",
-   "cmd": "curl -s https://api.github.com/repos/RitOnchain/awesome-free-ai-apis | jq -r '\"stars: \\(.stargazers_count)  language: \\(.language)  license: \\(.license.spdx_id)\"'",
+   "say": "Text to whole songs on your own computer.",
+   "caption": "Text to whole songs on your own computer.",
+   "cmd": "curl -s https://api.github.com/repos/ACE-Music/ACE-Music-V1-Flash | jq -r '\"stars: \\(.stargazers_count)  language: \\(.language)  license: \\(.license.spdx_id)\"'",
    "label": "the repository",
    "dwell": 0.6,
    "image": "/home/runner/work/build-in-public/build-in-public/episodes/ep02/repo.png"
   },
   {
-   "say": "This repository curates 89 free AI API providers and 458 free models.",
-   "caption": "This repository curates 89 free AI API providers and 458 free models.",
-   "cmd": "curl -s https://api.github.com/repos/RitOnchain/awesome-free-ai-apis/readme | jq -r .content | base64 -d | head -14",
+   "say": "It generates whole songs using a looped 2B language model.",
+   "caption": "It generates whole songs using a looped 2B language model.",
+   "cmd": "curl -s https://api.github.com/repos/ACE-Music/ACE-Music-V1-Flash/readme | jq -r .content | base64 -d | head -14",
    "label": "what it does",
    "dwell": 0.5
   },
   {
-   "say": "View verified providers list",
-   "caption": "View verified providers list",
-   "cmd": "curl -s https://api.github.com/repos/RitOnchain/awesome-free-ai-apis/topics | jq -r '.names | join(\", \")'",
+   "say": "View ACE Music V1 Flash",
+   "caption": "View ACE Music V1 Flash",
+   "cmd": "curl -s https://api.github.com/repos/ACE-Music/ACE-Music-V1-Flash/topics | jq -r '.names | join(\", \")'",
    "label": "what you can do",
    "dwell": 0.4
   },
   {
-   "say": "Explore 458 free models",
-   "caption": "Explore 458 free models",
-   "cmd": "curl -s https://api.github.com/repos/RitOnchain/awesome-free-ai-apis/readme | jq -r .content | base64 -d | grep -m3 -iE 'install|usage|example'",
+   "say": "Explore the GitHub repository",
+   "caption": "Explore the GitHub repository",
+   "cmd": "curl -s https://api.github.com/repos/ACE-Music/ACE-Music-V1-Flash/readme | jq -r .content | base64 -d | grep -m3 -iE 'install|usage|example'",
    "label": "what you can do",
    "dwell": 0.4
   },
   {
-   "say": "Python is required to use this project.",
-   "caption": "Python is required to use this project.",
-   "cmd": "curl -s https://api.github.com/repos/RitOnchain/awesome-free-ai-apis | jq -r '\"license: \\(.license.spdx_id)  pushed: \\(.pushed_at)\"'",
+   "say": "Check the project page",
+   "caption": "Check the project page",
+   "cmd": "curl -s https://api.github.com/repos/ACE-Music/ACE-Music-V1-Flash/releases | jq -r '.[0].tag_name // \"no release yet\"'",
+   "label": "what you can do",
+   "dwell": 0.4
+  },
+  {
+   "say": "Python is required for local setup.",
+   "caption": "Python is required for local setup.",
+   "cmd": "curl -s https://api.github.com/repos/ACE-Music/ACE-Music-V1-Flash | jq -r '\"license: \\(.license.spdx_id)  pushed: \\(.pushed_at)\"'",
    "label": "what it needs",
    "dwell": 0.5
   },

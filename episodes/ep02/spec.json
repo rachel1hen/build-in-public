@@ -1,48 +1,48 @@
 {
  "id": "ep02",
- "title": "ACE-Music/ACE-Music-V1-Flash | Text to whole songs on your own computer",
+ "title": "lymvista/DeskDive | Rust alternative to OpenAI Skydive works",
  "mascot": "portrait",
  "beats": [
   {
-   "say": "Text to whole songs on your own computer.",
-   "caption": "Text to whole songs on your own computer.",
-   "cmd": "curl -s https://api.github.com/repos/ACE-Music/ACE-Music-V1-Flash | jq -r '\"stars: \\(.stargazers_count)  language: \\(.language)  license: \\(.license.spdx_id)\"'",
+   "say": "Rust alternative to OpenAI Skydive works.",
+   "caption": "Rust alternative to OpenAI Skydive works.",
+   "cmd": "curl -s https://api.github.com/repos/lymvista/DeskDive | jq -r '\"stars: \\(.stargazers_count)  language: \\(.language)  license: \\(.license.spdx_id)\"'",
    "label": "the repository",
    "dwell": 0.6,
    "image": "/home/runner/work/build-in-public/build-in-public/episodes/ep02/repo.png"
   },
   {
-   "say": "It generates whole songs using a looped 2B language model.",
-   "caption": "It generates whole songs using a looped 2B language model.",
-   "cmd": "curl -s https://api.github.com/repos/ACE-Music/ACE-Music-V1-Flash/readme | jq -r .content | base64 -d | head -14",
+   "say": "It is a ~17 MB Rust agent for desktop automation.",
+   "caption": "It is a ~17 MB Rust agent for desktop automation.",
+   "cmd": "curl -s https://api.github.com/repos/lymvista/DeskDive/readme | jq -r .content | base64 -d | head -14",
    "label": "what it does",
    "dwell": 0.5
   },
   {
-   "say": "View ACE Music V1 Flash",
-   "caption": "View ACE Music V1 Flash",
-   "cmd": "curl -s https://api.github.com/repos/ACE-Music/ACE-Music-V1-Flash/topics | jq -r '.names | join(\", \")'",
+   "say": "View the repository at lymvista/DeskDive",
+   "caption": "View the repository at lymvista/DeskDive",
+   "cmd": "curl -s https://api.github.com/repos/lymvista/DeskDive/topics | jq -r '.names | join(\", \")'",
    "label": "what you can do",
    "dwell": 0.4
   },
   {
-   "say": "Explore the GitHub repository",
-   "caption": "Explore the GitHub repository",
-   "cmd": "curl -s https://api.github.com/repos/ACE-Music/ACE-Music-V1-Flash/readme | jq -r .content | base64 -d | grep -m3 -iE 'install|usage|example'",
+   "say": "Review the Apache-2.0 license",
+   "caption": "Review the Apache-2.0 license",
+   "cmd": "curl -s https://api.github.com/repos/lymvista/DeskDive/readme | jq -r .content | base64 -d | grep -m3 -iE 'install|usage|example'",
    "label": "what you can do",
    "dwell": 0.4
   },
   {
-   "say": "Check the project page",
-   "caption": "Check the project page",
-   "cmd": "curl -s https://api.github.com/repos/ACE-Music/ACE-Music-V1-Flash/releases | jq -r '.[0].tag_name // \"no release yet\"'",
+   "say": "Check the 3072 stars",
+   "caption": "Check the 3072 stars",
+   "cmd": "curl -s https://api.github.com/repos/lymvista/DeskDive/releases | jq -r '.[0].tag_name // \"no release yet\"'",
    "label": "what you can do",
    "dwell": 0.4
   },
   {
-   "say": "Python is required for local setup.",
-   "caption": "Python is required for local setup.",
-   "cmd": "curl -s https://api.github.com/repos/ACE-Music/ACE-Music-V1-Flash | jq -r '\"license: \\(.license.spdx_id)  pushed: \\(.pushed_at)\"'",
+   "say": "You need a compatible OS.",
+   "caption": "You need a compatible OS.",
+   "cmd": "curl -s https://api.github.com/repos/lymvista/DeskDive | jq -r '\"license: \\(.license.spdx_id)  pushed: \\(.pushed_at)\"'",
    "label": "what it needs",
    "dwell": 0.5
   },

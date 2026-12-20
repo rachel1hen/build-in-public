@@ -1,0 +1,239 @@
+{
+ "date": "2026-12-20",
+ "since": "2026-12-13",
+ "counts": {
+  "github_candidates": 81,
+  "github_compatible": 24,
+  "news_and_papers": 125
+ },
+ "shortlist": [
+  {
+   "source": "github",
+   "repo": "lymvista/DeskDive",
+   "url": "https://github.com/lymvista/DeskDive",
+   "stars": 4210,
+   "description": "Open-source ~10-14 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.",
+   "language": "Rust",
+   "pushed_at": "2026-12-20T10:08:36Z",
+   "compat": "skills/deskdive/SKILL.md",
+   "why": "holds skills/deskdive/SKILL.md"
+  },
+  {
+   "source": "github",
+   "repo": "Bndrwe/bob",
+   "url": "https://github.com/Bndrwe/bob",
+   "stars": 1836,
+   "description": "3D modeling, lighting and path tracing for AI agents. One 1.08 MB file, no dependencies.",
+   "language": "Python",
+   "pushed_at": "2026-12-20T07:41:44Z",
+   "compat": "skills/bob/SKILL.md",
+   "why": "holds skills/bob/SKILL.md"
+  },
+  {
+   "source": "github",
+   "repo": "nexu-io/opentv",
+   "url": "https://github.com/nexu-io/opentv",
+   "stars": 1672,
+   "description": "🎬 Open-source Higgsfield & LibTV alternative — 200+ viral short drama & motion comic templates with 1-click remixable workflows. 🤖 Built for 20+ coding agents (Claude Code, Codex, DeepSeek) with $0 local & 1/10-cost models. 🌍 Ship 1M-view & $100K dramas on ReelShort, DramaBox, ShortMax, PineDrama, 红果 & TikTok.",
+   "language": "TypeScript",
+   "pushed_at": "2026-12-20T07:49:56Z",
+   "compat": "skills/action-choreography-director/SKILL.md",
+   "why": "holds skills/action-choreography-director/SKILL.md"
+  },
+  {
+   "source": "github",
+   "repo": "TiElixir/blender-anything",
+   "url": "https://github.com/TiElixir/blender-anything",
+   "stars": 1235,
+   "description": "Film a place on your phone, get it back in Blender at real size. An agent skill that measures first and labels its guesses.",
+   "language": "Python",
+   "pushed_at": "2026-12-18T18:14:00Z",
+   "compat": "skills/blender-anything/SKILL.md",
+   "why": "holds skills/blender-anything/SKILL.md"
+  },
+  {
+   "source": "github",
+   "repo": "web-casa/divemakeup",
+   "url": "https://github.com/web-casa/divemakeup",
+   "stars": 1114,
+   "description": "Open-source ~30 MB Go alternative to OpenAI Skydive for macOS 14+, Windows & Linux — real-time voice, click-through screen annotation, read-only by default, BYOK (Qwen, Gemini Live, OpenAI, Ollama) & MCP.",
+   "language": "Go",
+   "pushed_at": "2026-12-20T05:07:26Z",
+   "compat": "catalog/skills/cloudflare-dashboard-dns-ssl-check/SKILL.md",
+   "why": "holds catalog/skills/cloudflare-dashboard-dns-ssl-check/SKILL.md"
+  },
+  {
+   "source": "github",
+   "repo": "xzx34/PaperDraw",
+   "url": "https://github.com/xzx34/PaperDraw",
+   "stars": 967,
+   "description": "PaperDraw is a harness for drawing the figures and tables of research papers, operated by agents such as Claude Code and Codex",
+   "language": "Python",
+   "pushed_at": "2026-12-16T22:26:01Z",
+   "compat": "SKILL.md",
+   "why": "holds SKILL.md"
+  },
+  {
+   "source": "github",
+   "repo": "xuliang2024/lowb",
+   "url": "https://github.com/xuliang2024/lowb",
+   "stars": 803,
+   "description": "AI 订阅卡网比价、自助小店行情与 API 中转站监控雷达（lowb.cc）：聚合 1,400+ 卡网/发卡站 39,500+ 商品报价，对比 ChatGPT Plus/Pro、Claude、Gemini、Grok、Cursor 有货最低价、90 天价格历史与 170+ API 中转站可用率，内置 AI Agent 采购 CLI。AI subscription & API relay price comparison tracker.",
+   "language": "TypeScript",
+   "pushed_at": "2026-12-20T06:40:22Z",
+   "compat": "public/cli/SKILL.md",
+   "why": "holds public/cli/SKILL.md"
+  },
+  {
+   "source": "github",
+   "repo": "IdentityCop/car-negotiation-skill",
+   "url": "https://github.com/IdentityCop/car-negotiation-skill",
+   "stars": 797,
+   "description": "",
+   "language": "",
+   "pushed_at": "2026-12-15T00:58:34Z",
+   "compat": "SKILL.md",
+   "why": "holds SKILL.md"
+  },
+  {
+   "source": "github",
+   "repo": "A7s-AI/a7s-builder",
+   "url": "https://github.com/A7s-AI/a7s-builder",
+   "stars": 693,
+   "description": "Wish-driven coding for production-grade products — Agent-native full-stack builder for Cloudflare Workers, D1, R2, payments & A7s Analytics. (MIT)",
+   "language": "TypeScript",
+   "pushed_at": "2026-12-19T14:06:28Z",
+   "compat": "template/.agents/skills/a7s-site-admin/SKILL.md",
+   "why": "holds template/.agents/skills/a7s-site-admin/SKILL.md"
+  },
+  {
+   "source": "github",
+   "repo": "Valen-Team/open-skydive",
+   "url": "https://github.com/Valen-Team/open-skydive",
+   "stars": 442,
+   "description": "Open-source, cross-platform alternative to OpenAI Skydive for macOS, Windows and Linux. Steer and annotate your desktop by voice or text with local ASR, OCR and click approval.",
+   "language": "JavaScript",
+   "pushed_at": "2026-12-20T08:56:54Z",
+   "compat": "skills/open-skydive/SKILL.md",
+   "why": "holds skills/open-skydive/SKILL.md"
+  },
+  {
+   "source": "github",
+   "repo": "ZSeven-W/craft-flow",
+   "url": "https://github.com/ZSeven-W/craft-flow",
+   "stars": 422,
+   "description": "AI-native creative studio for Google Antigravity. Use your Google Flow credits to generate images and videos without an API key or Chrome extension. Edit layers, SVG text and timelines locally. Lyria 4 music is in preview.",
+   "language": "JavaScript",
+   "pushed_at": "2026-12-19T17:10:57Z",
+   "compat": "skills/craft-flow/SKILL.md",
+   "why": "holds skills/craft-flow/SKILL.md"
+  },
+  {
+   "source": "github",
+   "repo": "Prithvi-Web/cinematic-city-blender",
+   "url": "https://github.com/Prithvi-Web/cinematic-city-blender",
+   "stars": 409,
+   "description": "A 10 second 8K film of Manhattan, built entirely with code in Blender. With the full guide, the source, and the Claude Code skill that makes more like it.",
+   "language": "Python",
+   "pushed_at": "2026-12-16T21:19:39Z",
+   "compat": "skill/cinematic-blender-shots/SKILL.md",
+   "why": "holds skill/cinematic-blender-shots/SKILL.md"
+  },
+  {
+   "source": "hackernews",
+   "title": "Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code",
+   "url": "https://news.ycombinator.com/item?id=50968353",
+   "points": 1473,
+   "discussion": "https://news.ycombinator.com/item?id=50968353",
+   "stars": 1473
+  },
+  {
+   "source": "hackernews",
+   "title": "Don't pay Claude API rates",
+   "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
+   "points": 773,
+   "discussion": "https://news.ycombinator.com/item?id=50971112",
+   "stars": 773
+  },
+  {
+   "source": "hackernews",
+   "title": "Claudnt: A chatbot that refuses every request",
+   "url": "https://www.daniellitt.com/research-preview/",
+   "points": 300,
+   "discussion": "https://news.ycombinator.com/item?id=50972693",
+   "stars": 300
+  },
+  {
+   "source": "hackernews",
+   "title": "Cancel Claude and Keep AI Research Open",
+   "url": "https://dumpclaude.com/",
+   "points": 260,
+   "discussion": "https://news.ycombinator.com/item?id=50970379",
+   "stars": 260
+  },
+  {
+   "source": "hackernews",
+   "title": "SSHush – a policy-aware SSH agent",
+   "url": "https://sshu.sh/",
+   "points": 72,
+   "discussion": "https://news.ycombinator.com/item?id=50970919",
+   "stars": 72
+  },
+  {
+   "source": "hackernews",
+   "title": "Claude Sabotaged Latest Strata Release",
+   "url": "https://twitter.com/coldniko/status/2134318279757865235",
+   "points": 23,
+   "discussion": "https://news.ycombinator.com/item?id=50973966",
+   "stars": 23
+  },
+  {
+   "source": "hackernews",
+   "title": "Everyone Is Leaving Anthropic Claude cannot be trusted [video]",
+   "url": "https://www.youtube.com/watch?v=WBFmvjLVSio",
+   "points": 17,
+   "discussion": "https://news.ycombinator.com/item?id=50968618",
+   "stars": 17
+  },
+  {
+   "source": "hackernews",
+   "title": "Levent Alpöge apologizes for 'unusual' behavior, blames Claude and himself",
+   "url": "https://www.businessinsider.com/levent-alpoge-anthropic-math-apology-2026-12",
+   "points": 13,
+   "discussion": "https://news.ycombinator.com/item?id=50969969",
+   "stars": 13
+  },
+  {
+   "source": "hackernews",
+   "title": "Show HN: Tactwell – Open-source Home Assistant that runs on your Windows PC",
+   "url": "https://github.com/benkilcoyne10-dev/tactwell",
+   "points": 7,
+   "discussion": "https://news.ycombinator.com/item?id=50953475",
+   "stars": 7
+  },
+  {
+   "source": "hackernews",
+   "title": "Show HN: Which way should your coffee lid hole point?",
+   "url": "https://suvakov.github.io/vibes/CoffeeCupNavigation/index.html",
+   "points": 7,
+   "discussion": "https://news.ycombinator.com/item?id=50952125",
+   "stars": 7
+  },
+  {
+   "source": "hackernews",
+   "title": "Show HN: AI Code Review – open-source PR reviewer where a verifier argues back",
+   "url": "https://hemanth1999k.github.io/ai-code-review/",
+   "points": 5,
+   "discussion": "https://news.ycombinator.com/item?id=50946214",
+   "stars": 5
+  },
+  {
+   "source": "hackernews",
+   "title": "Rethinking Claude Code best practices",
+   "url": "https://claude.dev/blog/rethinking-claude-code-best-practices/",
+   "points": 4,
+   "discussion": "https://news.ycombinator.com/item?id=50971838",
+   "stars": 4
+  }
+ ]
+}

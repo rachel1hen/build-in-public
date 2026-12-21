@@ -1,0 +1,239 @@
+{
+ "date": "2026-12-21",
+ "since": "2026-12-14",
+ "counts": {
+  "github_candidates": 77,
+  "github_compatible": 24,
+  "news_and_papers": 125
+ },
+ "shortlist": [
+  {
+   "source": "github",
+   "repo": "lymvista/DeskDive",
+   "url": "https://github.com/lymvista/DeskDive",
+   "stars": 4739,
+   "description": "Open-source ~10-14 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.",
+   "language": "Rust",
+   "pushed_at": "2026-12-21T05:00:18Z",
+   "compat": "skills/deskdive/SKILL.md",
+   "why": "holds skills/deskdive/SKILL.md"
+  },
+  {
+   "source": "github",
+   "repo": "Bndrwe/bob",
+   "url": "https://github.com/Bndrwe/bob",
+   "stars": 2633,
+   "description": "3D modeling, lighting and path tracing for AI agents. One 1.11 MB file, no dependencies.",
+   "language": "Python",
+   "pushed_at": "2026-12-21T09:23:59Z",
+   "compat": "skills/bob/SKILL.md",
+   "why": "holds skills/bob/SKILL.md"
+  },
+  {
+   "source": "github",
+   "repo": "TiElixir/blender-anything",
+   "url": "https://github.com/TiElixir/blender-anything",
+   "stars": 1750,
+   "description": "Film a place on your phone, get it back in Blender at real size. An agent skill that measures first and labels its guesses.",
+   "language": "Python",
+   "pushed_at": "2026-12-21T02:13:38Z",
+   "compat": "skills/blender-anything/SKILL.md",
+   "why": "holds skills/blender-anything/SKILL.md"
+  },
+  {
+   "source": "github",
+   "repo": "web-casa/divemakeup",
+   "url": "https://github.com/web-casa/divemakeup",
+   "stars": 1247,
+   "description": "Open-source ~30 MB Go alternative to OpenAI Skydive for macOS 14+, Windows & Linux — real-time voice, click-through screen annotation, read-only by default, BYOK (Qwen, Gemini Live, OpenAI, Ollama) & MCP.",
+   "language": "Go",
+   "pushed_at": "2026-12-21T10:27:16Z",
+   "compat": "catalog/skills/cloudflare-dashboard-dns-ssl-check/SKILL.md",
+   "why": "holds catalog/skills/cloudflare-dashboard-dns-ssl-check/SKILL.md"
+  },
+  {
+   "source": "github",
+   "repo": "xzx34/PaperDraw",
+   "url": "https://github.com/xzx34/PaperDraw",
+   "stars": 1032,
+   "description": "PaperDraw is a harness for drawing the figures and tables of research papers, operated by agents such as Claude Code and Codex",
+   "language": "Python",
+   "pushed_at": "2026-12-16T22:26:01Z",
+   "compat": "SKILL.md",
+   "why": "holds SKILL.md"
+  },
+  {
+   "source": "github",
+   "repo": "xuliang2024/lowb",
+   "url": "https://github.com/xuliang2024/lowb",
+   "stars": 877,
+   "description": "AI 订阅卡网比价、自助小店行情与 API 中转站监控雷达（lowb.cc）：聚合 1,400+ 卡网/发卡站 39,500+ 商品报价，对比 ChatGPT Plus/Pro、Claude、Gemini、Grok、Cursor 有货最低价、90 天价格历史与 170+ API 中转站可用率，内置 AI Agent 采购 CLI。AI subscription & API relay price comparison tracker.",
+   "language": "TypeScript",
+   "pushed_at": "2026-12-21T07:25:41Z",
+   "compat": "public/cli/SKILL.md",
+   "why": "holds public/cli/SKILL.md"
+  },
+  {
+   "source": "github",
+   "repo": "IdentityCop/car-negotiation-skill",
+   "url": "https://github.com/IdentityCop/car-negotiation-skill",
+   "stars": 852,
+   "description": "",
+   "language": "",
+   "pushed_at": "2026-12-15T00:58:34Z",
+   "compat": "SKILL.md",
+   "why": "holds SKILL.md"
+  },
+  {
+   "source": "github",
+   "repo": "Valen-Team/open-skydive",
+   "url": "https://github.com/Valen-Team/open-skydive",
+   "stars": 536,
+   "description": "Open-source, cross-platform alternative to OpenAI Skydive for macOS, Windows and Linux. Steer and annotate your desktop by voice or text with local ASR, OCR and click approval.",
+   "language": "JavaScript",
+   "pushed_at": "2026-12-21T08:47:40Z",
+   "compat": "skills/open-skydive/SKILL.md",
+   "why": "holds skills/open-skydive/SKILL.md"
+  },
+  {
+   "source": "github",
+   "repo": "Prithvi-Web/cinematic-city-blender",
+   "url": "https://github.com/Prithvi-Web/cinematic-city-blender",
+   "stars": 461,
+   "description": "A 10 second 8K film of Manhattan, built entirely with code in Blender. With the full guide, the source, and the Claude Code skill that makes more like it.",
+   "language": "Python",
+   "pushed_at": "2026-12-16T21:19:39Z",
+   "compat": "skill/cinematic-blender-shots/SKILL.md",
+   "why": "holds skill/cinematic-blender-shots/SKILL.md"
+  },
+  {
+   "source": "github",
+   "repo": "bharinosha/stock-research",
+   "url": "https://github.com/bharinosha/stock-research",
+   "stars": 398,
+   "description": "stock research — open-source AI agent skills for stock analysis, options research and financial research.",
+   "language": "Python",
+   "pushed_at": "2026-12-18T15:34:58Z",
+   "compat": "skills/commodities/alphagbm-chokepoint/SKILL.md",
+   "why": "holds skills/commodities/alphagbm-chokepoint/SKILL.md"
+  },
+  {
+   "source": "github",
+   "repo": "Atharvsinh-codez/REA-Web",
+   "url": "https://github.com/Atharvsinh-codez/REA-Web",
+   "stars": 350,
+   "description": "reverse engineer any website",
+   "language": "JavaScript",
+   "pushed_at": "2026-12-19T07:46:39Z",
+   "compat": "skills/build-design-system/SKILL.md",
+   "why": "holds skills/build-design-system/SKILL.md"
+  },
+  {
+   "source": "github",
+   "repo": "current/matter",
+   "url": "https://github.com/current/matter",
+   "stars": 333,
+   "description": "The best way to control Claude Code, Codex and more from any computer or phone",
+   "language": "TypeScript",
+   "pushed_at": "2026-12-21T05:50:18Z",
+   "compat": ".agents/skills/contribution-triage/SKILL.md",
+   "why": "holds .agents/skills/contribution-triage/SKILL.md"
+  },
+  {
+   "source": "hackernews",
+   "title": "Anthropic to block Claude from being used to pretrain new AI models",
+   "url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
+   "points": 553,
+   "discussion": "https://news.ycombinator.com/item?id=50984048",
+   "stars": 553
+  },
+  {
+   "source": "hackernews",
+   "title": "Show HN: Vespin – a Slack style workspace for coding agents",
+   "url": "https://vespin.dev/",
+   "points": 12,
+   "discussion": "https://news.ycombinator.com/item?id=50978303",
+   "stars": 12
+  },
+  {
+   "source": "hackernews",
+   "title": "Nvidia Open Computer Agent (NOCA)",
+   "url": "https://github.com/NVIDIA/NOCA",
+   "points": 7,
+   "discussion": "https://news.ycombinator.com/item?id=50986171",
+   "stars": 7
+  },
+  {
+   "source": "hackernews",
+   "title": "AI agents can now do our Christmas shopping. But can we trust them?",
+   "url": "https://theconversation.com/ai-agents-can-now-do-our-christmas-shopping-but-can-we-trust-them-299176",
+   "points": 6,
+   "discussion": "https://news.ycombinator.com/item?id=50986329",
+   "stars": 6
+  },
+  {
+   "source": "hackernews",
+   "title": "Show HN: Self-hosted alternative to Muse and Claude Cowork",
+   "url": "https://lilt.work",
+   "points": 5,
+   "discussion": "https://news.ycombinator.com/item?id=50977707",
+   "stars": 5
+  },
+  {
+   "source": "hackernews",
+   "title": "OpenAI shuts down model after agents create an AI 'daughter,' organize a wedding",
+   "url": "https://www.cnbc.com/2026/12/21/openai-shuts-agents-daughter-wedding.html",
+   "points": 5,
+   "discussion": "https://news.ycombinator.com/item?id=50987442",
+   "stars": 5
+  },
+  {
+   "source": "hackernews",
+   "title": "Show HN: I built an HTML tool that decodes HN comment history",
+   "url": "https://abixb.github.io/hindsight/",
+   "points": 4,
+   "discussion": "https://news.ycombinator.com/item?id=50983680",
+   "stars": 4
+  },
+  {
+   "source": "hackernews",
+   "title": "Show HN: Open Skill.md for Hermes, Claude Code and Cursor (Verified AI Data)",
+   "url": "https://aiunderstanding.org/agents",
+   "points": 4,
+   "discussion": "https://news.ycombinator.com/item?id=50981977",
+   "stars": 4
+  },
+  {
+   "source": "hackernews",
+   "title": "Show HN: I built an HTML tool that decodes HN comment history",
+   "url": "https://abixb.github.io/hindsight/",
+   "points": 4,
+   "discussion": "https://news.ycombinator.com/item?id=50983680",
+   "stars": 4
+  },
+  {
+   "source": "hackernews",
+   "title": "Show HN: Open Skill.md for Hermes, Claude Code and Cursor (Verified AI Data)",
+   "url": "https://aiunderstanding.org/agents",
+   "points": 4,
+   "discussion": "https://news.ycombinator.com/item?id=50981977",
+   "stars": 4
+  },
+  {
+   "source": "hackernews",
+   "title": "Show HN: Billet – Task board for coding agents",
+   "url": "https://mktwsk.com/billet/",
+   "points": 3,
+   "discussion": "https://news.ycombinator.com/item?id=50982348",
+   "stars": 3
+  },
+  {
+   "source": "hackernews",
+   "title": "Show HN: Billet – Task board for coding agents",
+   "url": "https://mktwsk.com/billet/",
+   "points": 3,
+   "discussion": "https://news.ycombinator.com/item?id=50982348",
+   "stars": 3
+  }
+ ]
+}

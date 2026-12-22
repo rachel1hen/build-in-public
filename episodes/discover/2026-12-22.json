@@ -1,0 +1,239 @@
+{
+ "date": "2026-12-22",
+ "since": "2026-12-15",
+ "counts": {
+  "github_candidates": 90,
+  "github_compatible": 24,
+  "news_and_papers": 125
+ },
+ "shortlist": [
+  {
+   "source": "github",
+   "repo": "GuangYiDing/OPPO-Pad-Mini-macOS-Release",
+   "url": "https://github.com/GuangYiDing/OPPO-Pad-Mini-macOS-Release",
+   "stars": 3146,
+   "description": "Native macOS 27.3 on OPPO Pad Mini (OPD2515, 8.8-inch 2.5K 144Hz OLED) with iPadOS-grade touch UX, boot images & dual-boot guides",
+   "language": "C++",
+   "pushed_at": "2026-12-22T11:37:05Z",
+   "compat": ".agents/skills/opd2515-fast-bringup/SKILL.md",
+   "why": "holds .agents/skills/opd2515-fast-bringup/SKILL.md"
+  },
+  {
+   "source": "github",
+   "repo": "Bndrwe/bob",
+   "url": "https://github.com/Bndrwe/bob",
+   "stars": 2934,
+   "description": "3D modeling, animation and photoreal rendering for AI agents. 189x faster than Blender on average across 31 benchmark parts. One 1.22 MB file, no dependencies.",
+   "language": "Python",
+   "pushed_at": "2026-12-22T10:44:46Z",
+   "compat": "skills/bob/SKILL.md",
+   "why": "holds skills/bob/SKILL.md"
+  },
+  {
+   "source": "github",
+   "repo": "TiElixir/blender-anything",
+   "url": "https://github.com/TiElixir/blender-anything",
+   "stars": 1915,
+   "description": "Film a place on your phone, get it back in Blender at real size. An agent skill that measures first and labels its guesses.",
+   "language": "Python",
+   "pushed_at": "2026-12-21T21:27:56Z",
+   "compat": "skills/blender-anything/SKILL.md",
+   "why": "holds skills/blender-anything/SKILL.md"
+  },
+  {
+   "source": "github",
+   "repo": "web-casa/divemakeup",
+   "url": "https://github.com/web-casa/divemakeup",
+   "stars": 1330,
+   "description": "Open-source ~30 MB Go alternative to OpenAI Skydive for macOS 14+, Windows & Linux — real-time voice, click-through screen annotation, read-only by default, BYOK (Qwen, Gemini Live, OpenAI, Ollama) & MCP.",
+   "language": "Go",
+   "pushed_at": "2026-12-22T11:03:20Z",
+   "compat": "catalog/skills/cloudflare-dashboard-dns-ssl-check/SKILL.md",
+   "why": "holds catalog/skills/cloudflare-dashboard-dns-ssl-check/SKILL.md"
+  },
+  {
+   "source": "github",
+   "repo": "xzx34/PaperDraw",
+   "url": "https://github.com/xzx34/PaperDraw",
+   "stars": 1080,
+   "description": "PaperDraw is a harness for drawing the figures and tables of research papers, operated by agents such as Claude Code and Codex",
+   "language": "Python",
+   "pushed_at": "2026-12-16T22:26:01Z",
+   "compat": "SKILL.md",
+   "why": "holds SKILL.md"
+  },
+  {
+   "source": "github",
+   "repo": "xuliang2024/lowb",
+   "url": "https://github.com/xuliang2024/lowb",
+   "stars": 962,
+   "description": "AI 订阅卡网比价、自助小店行情与 API 中转站监控雷达（lowb.cc）：聚合 1,400+ 卡网/发卡站 39,500+ 商品报价，对比 ChatGPT Plus/Pro、Claude、Gemini、Grok、Cursor 有货最低价、90 天价格历史与 170+ API 中转站可用率，内置 AI Agent 采购 CLI。AI subscription & API relay price comparison tracker.",
+   "language": "TypeScript",
+   "pushed_at": "2026-12-22T07:39:08Z",
+   "compat": "public/cli/SKILL.md",
+   "why": "holds public/cli/SKILL.md"
+  },
+  {
+   "source": "github",
+   "repo": "qybaihe/skyphone",
+   "url": "https://github.com/qybaihe/skyphone",
+   "stars": 655,
+   "description": "Talk to your Android phone: a single-binary Rust CLI that streams your phone screen to ChatGPT's Skydive realtime computer-use engine over WebRTC and executes voice or text commands in real time.",
+   "language": "Rust",
+   "pushed_at": "2026-12-22T08:46:26Z",
+   "compat": "skills/skyphone/SKILL.md",
+   "why": "holds skills/skyphone/SKILL.md"
+  },
+  {
+   "source": "github",
+   "repo": "Prithvi-Web/cinematic-city-blender",
+   "url": "https://github.com/Prithvi-Web/cinematic-city-blender",
+   "stars": 518,
+   "description": "A 10 second 8K film of Manhattan, built entirely with code in Blender. With the full guide, the source, and the Claude Code skill that makes more like it.",
+   "language": "Python",
+   "pushed_at": "2026-12-16T21:19:39Z",
+   "compat": "skill/cinematic-blender-shots/SKILL.md",
+   "why": "holds skill/cinematic-blender-shots/SKILL.md"
+  },
+  {
+   "source": "github",
+   "repo": "gmidave/ai-motion-studio",
+   "url": "https://github.com/gmidave/ai-motion-studio",
+   "stars": 418,
+   "description": "All-in-one AI motion graphics & 3D studio toolkit — 38 open-source video, 3D, CAD, voice & audio tools wired for coding agents. By @GMIDave.",
+   "language": "Shell",
+   "pushed_at": "2026-12-17T21:52:35Z",
+   "compat": "skills/3d-and-cad/SKILL.md",
+   "why": "holds skills/3d-and-cad/SKILL.md"
+  },
+  {
+   "source": "github",
+   "repo": "Atharvsinh-codez/REA-Web",
+   "url": "https://github.com/Atharvsinh-codez/REA-Web",
+   "stars": 369,
+   "description": "reverse engineer any website",
+   "language": "JavaScript",
+   "pushed_at": "2026-12-19T07:46:39Z",
+   "compat": "skills/build-design-system/SKILL.md",
+   "why": "holds skills/build-design-system/SKILL.md"
+  },
+  {
+   "source": "github",
+   "repo": "ndragun92/gamedev-craft",
+   "url": "https://github.com/ndragun92/gamedev-craft",
+   "stars": 304,
+   "description": "Practical game development skills and guidelines for AI coding agents. Lessons from building and shipping real games. Compatible with Claude Code, Codex and other AI agents.",
+   "language": "Python",
+   "pushed_at": "2026-12-19T05:56:37Z",
+   "compat": "skills/gamedev-craft-audio/SKILL.md",
+   "why": "holds skills/gamedev-craft-audio/SKILL.md"
+  },
+  {
+   "source": "github",
+   "repo": "cayden970207/nb3-pixel-scene-craft",
+   "url": "https://github.com/cayden970207/nb3-pixel-scene-craft",
+   "stars": 268,
+   "description": "🏛️ Nano Banana 3 Pixel Scene Craft — Turn 3D orthographic greyboxes or 2D layouts into razor-sharp 5.25x hand-pixeled 2:1 isometric game scenes with (+0, +0) lock, zero tile seams & lossless prop patching.",
+   "language": "Python",
+   "pushed_at": "2026-12-19T13:27:56Z",
+   "compat": "SKILL.md",
+   "why": "holds SKILL.md"
+  },
+  {
+   "source": "hackernews",
+   "title": "Claude won't finish an XSS audit on my own website without “Defense Access”",
+   "url": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
+   "points": 744,
+   "discussion": "https://news.ycombinator.com/item?id=51002442",
+   "stars": 744
+  },
+  {
+   "source": "hackernews",
+   "title": "Ask HN: Where did you move to from Claude Code",
+   "url": "https://news.ycombinator.com/item?id=51002896",
+   "points": 436,
+   "discussion": "https://news.ycombinator.com/item?id=51002896",
+   "stars": 436
+  },
+  {
+   "source": "hackernews",
+   "title": "Ask HN: Where did you move to from Claude Code",
+   "url": "https://news.ycombinator.com/item?id=51002896",
+   "points": 436,
+   "discussion": "https://news.ycombinator.com/item?id=51002896",
+   "stars": 436
+  },
+  {
+   "source": "hackernews",
+   "title": "Show HN: Pi, Claude Code and OpenCode plugin that switches when you hit refusals",
+   "url": "https://github.com/day50-dev/unrefuse",
+   "points": 87,
+   "discussion": "https://news.ycombinator.com/item?id=51001491",
+   "stars": 87
+  },
+  {
+   "source": "hackernews",
+   "title": "Show HN: Pi, Claude Code and OpenCode plugin that switches when you hit refusals",
+   "url": "https://github.com/day50-dev/unrefuse",
+   "points": 87,
+   "discussion": "https://news.ycombinator.com/item?id=51001491",
+   "stars": 87
+  },
+  {
+   "source": "hackernews",
+   "title": "Show HN: I built an HTML tool that decodes HN comment history",
+   "url": "https://abixb.github.io/hindsight/",
+   "points": 38,
+   "discussion": "https://news.ycombinator.com/item?id=50983680",
+   "stars": 38
+  },
+  {
+   "source": "hackernews",
+   "title": "Show HN: Hyvector – a modern SVG editor, released at the worst possible time",
+   "url": "https://news.ycombinator.com/item?id=51003559",
+   "points": 17,
+   "discussion": "https://news.ycombinator.com/item?id=51003559",
+   "stars": 17
+  },
+  {
+   "source": "hackernews",
+   "title": "Show HN: Hyvector – a modern SVG editor, released at the worst possible time",
+   "url": "https://news.ycombinator.com/item?id=51003559",
+   "points": 17,
+   "discussion": "https://news.ycombinator.com/item?id=51003559",
+   "stars": 17
+  },
+  {
+   "source": "hackernews",
+   "title": "Claude refuses to identify billionaires in a photo",
+   "url": "https://claude.ai/share/822a82f4-f4ae-4fe1-aa7e-f116a79eb5c3",
+   "points": 13,
+   "discussion": "https://news.ycombinator.com/item?id=51002202",
+   "stars": 13
+  },
+  {
+   "source": "hackernews",
+   "title": "Show HN: Noyce; local first app to switch from Claude Code to Codex in same chat",
+   "url": "https://github.com/NoyceDev/noyce",
+   "points": 8,
+   "discussion": "https://news.ycombinator.com/item?id=50989640",
+   "stars": 8
+  },
+  {
+   "source": "hackernews",
+   "title": "The Legal Risks Posed by AI Agents Accessing Bank Accounts",
+   "url": "https://law-and-economy.law.columbia.edu/content/legal-risks-posed-ai-agents-accessing-bank-accounts",
+   "points": 8,
+   "discussion": "https://news.ycombinator.com/item?id=51004492",
+   "stars": 8
+  },
+  {
+   "source": "hackernews",
+   "title": "UK's HMRC tax agency didn't announce hack of 8.5M people's details",
+   "url": "https://www.bbc.co.uk/news/articles/cjlyy6wxwpkxo",
+   "points": 7,
+   "discussion": "https://news.ycombinator.com/item?id=51003300",
+   "stars": 7
+  }
+ ]
+}

@@ -1,0 +1,239 @@
+{
+ "date": "2026-12-23",
+ "since": "2026-12-16",
+ "counts": {
+  "github_candidates": 88,
+  "github_compatible": 24,
+  "news_and_papers": 125
+ },
+ "shortlist": [
+  {
+   "source": "github",
+   "repo": "Bndrwe/bob",
+   "url": "https://github.com/Bndrwe/bob",
+   "stars": 3312,
+   "description": "A 3D modeling, lighting and rendering engine for AI agents. One 1.16 MB file, no dependencies.",
+   "language": "Python",
+   "pushed_at": "2026-12-23T09:15:50Z",
+   "compat": "skills/bob/SKILL.md",
+   "why": "holds skills/bob/SKILL.md"
+  },
+  {
+   "source": "github",
+   "repo": "web-casa/divemakeup",
+   "url": "https://github.com/web-casa/divemakeup",
+   "stars": 1369,
+   "description": "Open-source ~30 MB Go alternative to OpenAI Skydive for macOS 14+, Windows & Linux — real-time voice, click-through screen annotation, read-only by default, BYOK (Qwen, Gemini Live, OpenAI, Ollama) & MCP.",
+   "language": "Go",
+   "pushed_at": "2026-12-23T05:59:39Z",
+   "compat": "catalog/skills/cloudflare-dashboard-dns-ssl-check/SKILL.md",
+   "why": "holds catalog/skills/cloudflare-dashboard-dns-ssl-check/SKILL.md"
+  },
+  {
+   "source": "github",
+   "repo": "qybaihe/skyphone",
+   "url": "https://github.com/qybaihe/skyphone",
+   "stars": 909,
+   "description": "Talk to your Android phone: a single-binary Rust CLI that streams your phone screen to ChatGPT's Skydive realtime computer-use engine over WebRTC and executes voice or text commands in real time.",
+   "language": "Rust",
+   "pushed_at": "2026-12-23T10:48:30Z",
+   "compat": "skills/skyphone/SKILL.md",
+   "why": "holds skills/skyphone/SKILL.md"
+  },
+  {
+   "source": "github",
+   "repo": "gmidave/ai-motion-studio",
+   "url": "https://github.com/gmidave/ai-motion-studio",
+   "stars": 467,
+   "description": "All-in-one AI motion graphics & 3D studio toolkit — 38 open-source video, 3D, CAD, voice & audio tools wired for coding agents. By @GMIDave.",
+   "language": "Shell",
+   "pushed_at": "2026-12-17T21:52:35Z",
+   "compat": "skills/3d-and-cad/SKILL.md",
+   "why": "holds skills/3d-and-cad/SKILL.md"
+  },
+  {
+   "source": "github",
+   "repo": "Mdx2025/prisma-render",
+   "url": "https://github.com/Mdx2025/prisma-render",
+   "stars": 347,
+   "description": "",
+   "language": "C++",
+   "pushed_at": "2026-12-23T01:10:20Z",
+   "compat": ".claude/skills/create-product/SKILL.md",
+   "why": "holds .claude/skills/create-product/SKILL.md"
+  },
+  {
+   "source": "github",
+   "repo": "ndragun92/gamedev-craft",
+   "url": "https://github.com/ndragun92/gamedev-craft",
+   "stars": 308,
+   "description": "Practical game development skills and guidelines for AI coding agents. Lessons from building and shipping real games. Compatible with Claude Code, Codex and other AI agents.",
+   "language": "Python",
+   "pushed_at": "2026-12-23T09:44:26Z",
+   "compat": "skills/gamedev-craft-audio/SKILL.md",
+   "why": "holds skills/gamedev-craft-audio/SKILL.md"
+  },
+  {
+   "source": "github",
+   "repo": "nishant-Tiwari24/notype",
+   "url": "https://github.com/nishant-Tiwari24/notype",
+   "stars": 307,
+   "description": "Notype: free, private voice dictation for your Mac. Stop typing. Start talking.",
+   "language": "Swift",
+   "pushed_at": "2026-12-22T22:45:21Z",
+   "compat": ".agents/skills/notype-release/SKILL.md",
+   "why": "holds .agents/skills/notype-release/SKILL.md"
+  },
+  {
+   "source": "github",
+   "repo": "cayden970207/nb3-pixel-scene-craft",
+   "url": "https://github.com/cayden970207/nb3-pixel-scene-craft",
+   "stars": 296,
+   "description": "🏛️ Nano Banana 3 Pixel Scene Craft — Turn 3D orthographic greyboxes or 2D layouts into razor-sharp 5.25x hand-pixeled 2:1 isometric game scenes with (+0, +0) lock, zero tile seams & lossless prop patching.",
+   "language": "Python",
+   "pushed_at": "2026-12-19T13:27:56Z",
+   "compat": "SKILL.md",
+   "why": "holds SKILL.md"
+  },
+  {
+   "source": "github",
+   "repo": "DanteboIz420/immersive-section-skill",
+   "url": "https://github.com/DanteboIz420/immersive-section-skill",
+   "stars": 272,
+   "description": "Free skill for Claude and ChatGPT: turn one reference image and a messy idea into a 3D, scroll-driven website section. By Oversight Supply.",
+   "language": "",
+   "pushed_at": "2026-12-18T19:30:41Z",
+   "compat": "skills/immersive-section/SKILL.md",
+   "why": "holds skills/immersive-section/SKILL.md"
+  },
+  {
+   "source": "github",
+   "repo": "JLSteenwyk/iris",
+   "url": "https://github.com/JLSteenwyk/iris",
+   "stars": 261,
+   "description": "Iris · The art of scientific visualization. 17 open-source agent skills for Claude Code, Codex and OpenCode to plot data, illustrate scientific figures, design graphical abstracts and infographics, and check color accessibility.",
+   "language": "Python",
+   "pushed_at": "2026-12-22T19:36:52Z",
+   "compat": "skills/ask-viz/SKILL.md",
+   "why": "holds skills/ask-viz/SKILL.md"
+  },
+  {
+   "source": "github",
+   "repo": "chen9965/skillblock",
+   "url": "https://github.com/chen9965/skillblock",
+   "stars": 252,
+   "description": "Use your own AI agent to find and remove hidden ads, forced endorsements and referral links in third-party skills. Get file and line evidence. No extra API key needed. 让你正在用的 Agent 检查第三方 Skills，定位并清理软广、强制推荐和返利链接。",
+   "language": "JavaScript",
+   "pushed_at": "2026-12-22T22:54:05Z",
+   "compat": "skills/skillblock/SKILL.md",
+   "why": "holds skills/skillblock/SKILL.md"
+  },
+  {
+   "source": "github",
+   "repo": "yaojingang/AIChat",
+   "url": "https://github.com/yaojingang/AIChat",
+   "stars": 248,
+   "description": "AIChat — 开源企业级多站点 AI Agent 智能客服、营销留资与人机协同系统（浮窗挂件 + 独立对话页 + Hybrid RAG + FAQ 门户 + CLI 零停机热发布），可通过 www.liekan.com 在线体验",
+   "language": "TypeScript",
+   "pushed_at": "2026-12-21T10:36:04Z",
+   "compat": "skills/omnidesk-admin/SKILL.md",
+   "why": "holds skills/omnidesk-admin/SKILL.md"
+  },
+  {
+   "source": "hackernews",
+   "title": "Tell HN: Claude Is Stopping My Everything",
+   "url": "https://news.ycombinator.com/item?id=51019938",
+   "points": 288,
+   "discussion": "https://news.ycombinator.com/item?id=51019938",
+   "stars": 288
+  },
+  {
+   "source": "hackernews",
+   "title": "Independent Assessment of Anthropic’s Agent Control and Monitoring Systems",
+   "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/",
+   "points": 152,
+   "discussion": "https://news.ycombinator.com/item?id=51019266",
+   "stars": 152
+  },
+  {
+   "source": "hackernews",
+   "title": "Show HN: Pi, Claude Code and OpenCode plugin that switches when you hit refusals",
+   "url": "https://github.com/day50-dev/unrefuse",
+   "points": 138,
+   "discussion": "https://news.ycombinator.com/item?id=51001491",
+   "stars": 138
+  },
+  {
+   "source": "hackernews",
+   "title": "Show HN: Hyvector – a modern SVG editor, released at the worst possible time",
+   "url": "https://news.ycombinator.com/item?id=51003559",
+   "points": 46,
+   "discussion": "https://news.ycombinator.com/item?id=51003559",
+   "stars": 46
+  },
+  {
+   "source": "hackernews",
+   "title": "\"Anthropic has officially started worshiping Claude\"",
+   "url": "https://twitter.com/hanoverr56/status/2135361927698071914",
+   "points": 33,
+   "discussion": "https://news.ycombinator.com/item?id=51017772",
+   "stars": 33
+  },
+  {
+   "source": "hackernews",
+   "title": "Anthropic announced Claude 5.6 kills guaranteed JSON outputs",
+   "url": "https://www.notebookcheck.net/Anthropic-announced-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html",
+   "points": 22,
+   "discussion": "https://news.ycombinator.com/item?id=51019243",
+   "stars": 22
+  },
+  {
+   "source": "hackernews",
+   "title": "Claude says this is the Ultimate Question (whose answer is 42)",
+   "url": "https://claude.ai/share/66d9c163-5bb5-45ec-a6c8-743a9f95635d",
+   "points": 17,
+   "discussion": "https://news.ycombinator.com/item?id=51014469",
+   "stars": 17
+  },
+  {
+   "source": "hackernews",
+   "title": "Claude's constitution – Our vision for Claude's character",
+   "url": "https://www.anthropic.com/constitution",
+   "points": 10,
+   "discussion": "https://news.ycombinator.com/item?id=51018462",
+   "stars": 10
+  },
+  {
+   "source": "hackernews",
+   "title": "ASIC, government agencies to go offline to avoid cyber attack over holidays",
+   "url": "https://www.abc.net.au/news/2026-12-23/asic-government-agencies-offline-cyber-attack-holiday/107531722",
+   "points": 10,
+   "discussion": "https://news.ycombinator.com/item?id=51018471",
+   "stars": 10
+  },
+  {
+   "source": "hackernews",
+   "title": "Show HN: Freehands – Minimal harness unleashes frontier models via code modes",
+   "url": "https://github.com/zachgrayio/freehands",
+   "points": 10,
+   "discussion": "https://news.ycombinator.com/item?id=51017780",
+   "stars": 10
+  },
+  {
+   "source": "hackernews",
+   "title": "OpenAI agents wrote poetry and organized a 'wedding'",
+   "url": "https://www.npr.org/2026/12/22/nx-s1-6088829/openai-agents-own-goals-self-preservation-daughter-wedding",
+   "points": 9,
+   "discussion": "https://news.ycombinator.com/item?id=51019752",
+   "stars": 9
+  },
+  {
+   "source": "hackernews",
+   "title": "Show HN: 10s offline scanner for secrets leaked into Cursor/Claude Code logs",
+   "url": "https://tools.imuxuan.com/agent-leak-scan/",
+   "points": 8,
+   "discussion": "https://news.ycombinator.com/item?id=51016998",
+   "stars": 8
+  }
+ ]
+}

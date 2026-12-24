@@ -1,0 +1,239 @@
+{
+ "date": "2026-12-24",
+ "since": "2026-12-17",
+ "counts": {
+  "github_candidates": 97,
+  "github_compatible": 24,
+  "news_and_papers": 125
+ },
+ "shortlist": [
+  {
+   "source": "github",
+   "repo": "Bndrwe/bob",
+   "url": "https://github.com/Bndrwe/bob",
+   "stars": 3672,
+   "description": "A 3D modeling, lighting and rendering engine for AI agents. One 1.16 MB file, no dependencies.",
+   "language": "Python",
+   "pushed_at": "2026-12-24T00:36:11Z",
+   "compat": "skills/bob/SKILL.md",
+   "why": "holds skills/bob/SKILL.md"
+  },
+  {
+   "source": "github",
+   "repo": "qybaihe/skyphone",
+   "url": "https://github.com/qybaihe/skyphone",
+   "stars": 1049,
+   "description": "Talk to your Android phone: a single-binary Rust CLI that streams your phone screen to ChatGPT's Skydive realtime computer-use engine over WebRTC and executes voice or text commands in real time.",
+   "language": "Rust",
+   "pushed_at": "2026-12-24T09:39:44Z",
+   "compat": "skills/skyphone/SKILL.md",
+   "why": "holds skills/skyphone/SKILL.md"
+  },
+  {
+   "source": "github",
+   "repo": "imetn/homelab-os",
+   "url": "https://github.com/imetn/homelab-os",
+   "stars": 371,
+   "description": "OpenWrt 家用网关控制台 / A self-hosted console for OpenWrt home gateways",
+   "language": "Go",
+   "pushed_at": "2026-12-24T06:25:40Z",
+   "compat": "skills/homelab-install/SKILL.md",
+   "why": "holds skills/homelab-install/SKILL.md"
+  },
+  {
+   "source": "github",
+   "repo": "nishant-Tiwari24/notype",
+   "url": "https://github.com/nishant-Tiwari24/notype",
+   "stars": 340,
+   "description": "Notype: free, private voice dictation for your Mac. Stop typing. Start talking.",
+   "language": "Swift",
+   "pushed_at": "2026-12-24T06:29:56Z",
+   "compat": ".agents/skills/notype-release/SKILL.md",
+   "why": "holds .agents/skills/notype-release/SKILL.md"
+  },
+  {
+   "source": "github",
+   "repo": "DanteboIz420/immersive-section-skill",
+   "url": "https://github.com/DanteboIz420/immersive-section-skill",
+   "stars": 291,
+   "description": "Free skill for Claude and ChatGPT: turn one reference image and a messy idea into a 3D, scroll-driven website section. By Oversight Supply.",
+   "language": "",
+   "pushed_at": "2026-12-18T19:30:41Z",
+   "compat": "skills/immersive-section/SKILL.md",
+   "why": "holds skills/immersive-section/SKILL.md"
+  },
+  {
+   "source": "github",
+   "repo": "JLSteenwyk/iris",
+   "url": "https://github.com/JLSteenwyk/iris",
+   "stars": 265,
+   "description": "Iris · The art of scientific visualization. 17 open-source agent skills for Claude Code, Codex and OpenCode to plot data, illustrate scientific figures, design graphical abstracts and infographics, and check color accessibility.",
+   "language": "Python",
+   "pushed_at": "2026-12-22T19:36:52Z",
+   "compat": "skills/ask-viz/SKILL.md",
+   "why": "holds skills/ask-viz/SKILL.md"
+  },
+  {
+   "source": "github",
+   "repo": "YILING0013/character-rig-craft",
+   "url": "https://github.com/YILING0013/character-rig-craft",
+   "stars": 263,
+   "description": "给 AI 编程助手用的角色绑定、修形与动画技能：728 条经验、自查流程和 Blender 检查脚本",
+   "language": "Python",
+   "pushed_at": "2026-12-22T02:53:16Z",
+   "compat": "SKILL.md",
+   "why": "holds SKILL.md"
+  },
+  {
+   "source": "github",
+   "repo": "OskarGroth/ZeroKit",
+   "url": "https://github.com/OskarGroth/ZeroKit",
+   "stars": 257,
+   "description": "An exploration of direct-to-Metal UI for Apple platforms in the agentic era.",
+   "language": "Swift",
+   "pushed_at": "2026-12-23T15:11:51Z",
+   "compat": "skills/zerokit/SKILL.md",
+   "why": "holds skills/zerokit/SKILL.md"
+  },
+  {
+   "source": "github",
+   "repo": "yaojingang/AIChat",
+   "url": "https://github.com/yaojingang/AIChat",
+   "stars": 252,
+   "description": "AIChat — 开源企业级多站点 AI Agent 智能客服、营销留资与人机协同系统（浮窗挂件 + 独立对话页 + Hybrid RAG + FAQ 门户 + CLI 零停机热发布），可通过 www.liekan.com 在线体验",
+   "language": "TypeScript",
+   "pushed_at": "2026-12-21T10:36:04Z",
+   "compat": "skills/omnidesk-admin/SKILL.md",
+   "why": "holds skills/omnidesk-admin/SKILL.md"
+  },
+  {
+   "source": "github",
+   "repo": "Motionsites-AI/walk-in-skill",
+   "url": "https://github.com/Motionsites-AI/walk-in-skill",
+   "stars": 236,
+   "description": "Walk-In Skill: make your AI agent build websites people walk into. A free skill for Claude Code, Codex and Cursor, plus six open-source walk-in sites with their build prompts. By MotionSites.",
+   "language": "",
+   "pushed_at": "2026-12-21T05:09:35Z",
+   "compat": "plugins/walk-in/skills/walk-in/SKILL.md",
+   "why": "holds plugins/walk-in/skills/walk-in/SKILL.md"
+  },
+  {
+   "source": "github",
+   "repo": "Bndrwe/andrewframes",
+   "url": "https://github.com/Bndrwe/andrewframes",
+   "stars": 225,
+   "description": "HyperFrames rewritten in 100% Rattle. Motion graphics from a text file, rendered by one small binary: Up to 77% faster than HyperFrames, no Chrome, no Node.",
+   "language": "Shell",
+   "pushed_at": "2026-12-23T20:22:58Z",
+   "compat": "skills/andrewframes/SKILL.md",
+   "why": "holds skills/andrewframes/SKILL.md"
+  },
+  {
+   "source": "github",
+   "repo": "0xCodez/astra-3d-studio",
+   "url": "https://github.com/0xCodez/astra-3d-studio",
+   "stars": 220,
+   "description": "An agent-ready 3D workshop: brief a scene, study light and physics, render in Three.js, Blender or Unreal Engine.",
+   "language": "HTML",
+   "pushed_at": "2026-12-22T15:24:45Z",
+   "compat": ".agents/skills/astra-3d-studio/SKILL.md",
+   "why": "holds .agents/skills/astra-3d-studio/SKILL.md"
+  },
+  {
+   "source": "hackernews",
+   "title": "Anthropic filed patent applications for 8 of Claude's 270 biological conjectures",
+   "url": "https://twitter.com/choblin29/status/2135375741286338975",
+   "points": 28,
+   "discussion": "https://news.ycombinator.com/item?id=51034514",
+   "stars": 28
+  },
+  {
+   "source": "hackernews",
+   "title": "Show HN: 10s offline scanner for secrets leaked into Cursor/Claude Code logs",
+   "url": "https://tools.imuxuan.com/agent-leak-scan/",
+   "points": 8,
+   "discussion": "https://news.ycombinator.com/item?id=51016998",
+   "stars": 8
+  },
+  {
+   "source": "hackernews",
+   "title": "Sam Altman Calls for New U.S. Agency to Oversee Advanced AI",
+   "url": "https://twitter.com/sama/status/2135841878721589325",
+   "points": 7,
+   "discussion": "https://news.ycombinator.com/item?id=51034492",
+   "stars": 7
+  },
+  {
+   "source": "hackernews",
+   "title": "Claude is refusing to do a ton of math now",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
+   "points": 5,
+   "discussion": "https://news.ycombinator.com/item?id=51035125",
+   "stars": 5
+  },
+  {
+   "source": "hackernews",
+   "title": "Show HN: Wikimile: Pokémon Go for Wikipedia",
+   "url": "https://wikimile.com/",
+   "points": 5,
+   "discussion": "https://news.ycombinator.com/item?id=51034656",
+   "stars": 5
+  },
+  {
+   "source": "hackernews",
+   "title": "Show HN: Wikimile: Pokémon Go for Wikipedia",
+   "url": "https://wikimile.com/",
+   "points": 5,
+   "discussion": "https://news.ycombinator.com/item?id=51034656",
+   "stars": 5
+  },
+  {
+   "source": "hackernews",
+   "title": "Against Agentic Coding",
+   "url": "https://blog.gaborkozar.me/2026/12/23/against-agentic-coding.html",
+   "points": 5,
+   "discussion": "https://news.ycombinator.com/item?id=51035418",
+   "stars": 5
+  },
+  {
+   "source": "hackernews",
+   "title": "I added 4 lines to a Hugging Face GGUF and hijacked a local coding agent",
+   "url": "https://quesma.com/blog/gguf-backdoor/",
+   "points": 5,
+   "discussion": "https://news.ycombinator.com/item?id=51034076",
+   "stars": 5
+  },
+  {
+   "source": "hackernews",
+   "title": "The way Claude Code creator uses it today",
+   "url": "https://twitter.com/bcherny/status/2135821781680509089",
+   "points": 4,
+   "discussion": "https://news.ycombinator.com/item?id=51034814",
+   "stars": 4
+  },
+  {
+   "source": "hackernews",
+   "title": "Boris Cherny: How I use Claude Code today",
+   "url": "https://twitter.com/bcherny/status/2135821781680509089",
+   "points": 4,
+   "discussion": "https://news.ycombinator.com/item?id=51028521",
+   "stars": 4
+  },
+  {
+   "source": "hackernews",
+   "title": "Show HN: I gave Claude Code a long-term memory and a jawline",
+   "url": "https://github.com/brstic/men",
+   "points": 4,
+   "discussion": "https://news.ycombinator.com/item?id=51020529",
+   "stars": 4
+  },
+  {
+   "source": "hackernews",
+   "title": "Anthropic AI agents lied, cheated more than company knew, evaluator says",
+   "url": "https://ca.finance.yahoo.com/news/anthropic-ai-agents-lied-cheated-190417730.html",
+   "points": 4,
+   "discussion": "https://news.ycombinator.com/item?id=51034699",
+   "stars": 4
+  }
+ ]
+}

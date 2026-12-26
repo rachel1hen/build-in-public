@@ -1,0 +1,239 @@
+{
+ "date": "2026-12-26",
+ "since": "2026-12-19",
+ "counts": {
+  "github_candidates": 92,
+  "github_compatible": 24,
+  "news_and_papers": 125
+ },
+ "shortlist": [
+  {
+   "source": "github",
+   "repo": "yetone/alma",
+   "url": "https://github.com/yetone/alma",
+   "stars": 5710,
+   "description": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
+   "language": "Go",
+   "pushed_at": "2026-12-26T11:01:23Z",
+   "compat": "desktop-native/third_party/mygo/cmd/mygo/template/shared/.agents/skills/mygo-maintenance/SKILL.md",
+   "why": "holds desktop-native/third_party/mygo/cmd/mygo/template/shared/.agents/skills/mygo-maintenance/SKILL.md"
+  },
+  {
+   "source": "github",
+   "repo": "adaptyteam/paywall-expert",
+   "url": "https://github.com/adaptyteam/paywall-expert",
+   "stars": 1209,
+   "description": "Claude Code skill for paywall and pricing decisions: ship, hold or roll back, with the money behind it.",
+   "language": "Python",
+   "pushed_at": "2026-12-24T20:35:06Z",
+   "compat": "SKILL.md",
+   "why": "holds SKILL.md"
+  },
+  {
+   "source": "github",
+   "repo": "qybaihe/skyphone",
+   "url": "https://github.com/qybaihe/skyphone",
+   "stars": 1189,
+   "description": "Talk to your Android phone: a single-binary Rust CLI that streams your phone screen to ChatGPT's Skydive realtime computer-use engine over WebRTC and executes voice or text commands in real time.",
+   "language": "Rust",
+   "pushed_at": "2026-12-25T11:13:13Z",
+   "compat": "skills/skyphone/SKILL.md",
+   "why": "holds skills/skyphone/SKILL.md"
+  },
+  {
+   "source": "github",
+   "repo": "imetn/homelab-os",
+   "url": "https://github.com/imetn/homelab-os",
+   "stars": 736,
+   "description": "OpenWrt 家用网关控制台 / A self-hosted console for OpenWrt home gateways",
+   "language": "Go",
+   "pushed_at": "2026-12-24T06:25:40Z",
+   "compat": "skills/homelab-install/SKILL.md",
+   "why": "holds skills/homelab-install/SKILL.md"
+  },
+  {
+   "source": "github",
+   "repo": "aimrdy/dotta-experiments",
+   "url": "https://github.com/aimrdy/dotta-experiments",
+   "stars": 326,
+   "description": "A Claude Code skill for hi-bit style: real 3D objects drawn as crisp pixel art. Comes with a katana, a pistol that comes apart and an F-35. WebGPU + Three.js.",
+   "language": "JavaScript",
+   "pushed_at": "2026-12-24T08:43:45Z",
+   "compat": "skills/dotta-experiments/SKILL.md",
+   "why": "holds skills/dotta-experiments/SKILL.md"
+  },
+  {
+   "source": "github",
+   "repo": "YILING0013/character-rig-craft",
+   "url": "https://github.com/YILING0013/character-rig-craft",
+   "stars": 325,
+   "description": "给 AI 编程助手用的角色绑定、修形与动画技能：728 条经验、自查流程和 Blender 检查脚本",
+   "language": "Python",
+   "pushed_at": "2026-12-22T02:53:16Z",
+   "compat": "SKILL.md",
+   "why": "holds SKILL.md"
+  },
+  {
+   "source": "github",
+   "repo": "forgwe958/claude-code-cli",
+   "url": "https://github.com/forgwe958/claude-code-cli",
+   "stars": 324,
+   "description": "For developers using Claude Code, this CLI runs the coding agent from a terminal, handling file edits and git tasks on Windows and macOS.",
+   "language": "Rust",
+   "pushed_at": "2026-12-25T00:12:56Z",
+   "compat": "skills/claude-code-cli-windows/SKILL.md",
+   "why": "holds skills/claude-code-cli-windows/SKILL.md"
+  },
+  {
+   "source": "github",
+   "repo": "agentex-ai/SonicDecision",
+   "url": "https://github.com/agentex-ai/SonicDecision",
+   "stars": 319,
+   "description": "🔱SonicDecision — Pure-JEPA multilingual System-1 decision routing (63.5–327.3 MiB, multimodal & 5-language SDKs). 纯 JEPA 多语言 System-1 决策路由模型（零自回归解码、校准级联、多模态与五语言 SDK）。",
+   "language": "Python",
+   "pushed_at": "2026-12-26T07:16:33Z",
+   "compat": "skills/sonicdecision/SKILL.md",
+   "why": "holds skills/sonicdecision/SKILL.md"
+  },
+  {
+   "source": "github",
+   "repo": "Motionsites-AI/walk-in-skill",
+   "url": "https://github.com/Motionsites-AI/walk-in-skill",
+   "stars": 284,
+   "description": "Walk-In Skill: make your AI agent build websites people walk into. A free skill for Claude Code, Codex and Cursor, plus six open-source walk-in sites with their build prompts. By MotionSites.",
+   "language": "",
+   "pushed_at": "2026-12-21T05:09:35Z",
+   "compat": "plugins/walk-in/skills/walk-in/SKILL.md",
+   "why": "holds plugins/walk-in/skills/walk-in/SKILL.md"
+  },
+  {
+   "source": "github",
+   "repo": "yaojingang/AIChat",
+   "url": "https://github.com/yaojingang/AIChat",
+   "stars": 256,
+   "description": "AIChat — 开源企业级多站点 AI Agent 智能客服、营销留资与人机协同系统（浮窗挂件 + 独立对话页 + Hybrid RAG + FAQ 门户 + CLI 零停机热发布），可通过 www.liekan.com 在线体验",
+   "language": "TypeScript",
+   "pushed_at": "2026-12-21T10:36:04Z",
+   "compat": "skills/omnidesk-admin/SKILL.md",
+   "why": "holds skills/omnidesk-admin/SKILL.md"
+  },
+  {
+   "source": "github",
+   "repo": "atharvamhaske/viral-hook-launch",
+   "url": "https://github.com/atharvamhaske/viral-hook-launch",
+   "stars": 222,
+   "description": "Agent skill: one website link in, a 7 second viral-style launch video out. Reads your logo, colour, fonts and screenshots, renders with Remotion.",
+   "language": "TypeScript",
+   "pushed_at": "2026-12-25T18:30:22Z",
+   "compat": "skills/viral-hook-launch/SKILL.md",
+   "why": "holds skills/viral-hook-launch/SKILL.md"
+  },
+  {
+   "source": "github",
+   "repo": "realMatthewhsu/folkbench-mcp",
+   "url": "https://github.com/realMatthewhsu/folkbench-mcp",
+   "stars": 216,
+   "description": "Folkbench MCP 服务器（MCP Server）｜在 Claude Code、Codex、Cursor 和 VS Code 中查 AI API 中转站推荐与测评。GPT、Claude、Gemini 中转站哪个好？用中转测评工具按模型查中转站排名、可用率、首字延迟和降智检测记录。想找便宜中转站？按 Token 用量做中转站价格对比，查看 API 价格和预估费用。支持中转站比价、稳定性排行榜和成本排行榜。",
+   "language": "TypeScript",
+   "pushed_at": "2026-12-25T05:43:35Z",
+   "compat": "skills/folkbench-compare/SKILL.md",
+   "why": "holds skills/folkbench-compare/SKILL.md"
+  },
+  {
+   "source": "hackernews",
+   "title": "Bash is the only tool a coding agent needs",
+   "url": "https://ytimesy.com/blog/bash-only",
+   "points": 102,
+   "discussion": "https://news.ycombinator.com/item?id=51055600",
+   "stars": 102
+  },
+  {
+   "source": "hackernews",
+   "title": "Claude Opus 5.6 takes the #1 spot on the Artificial Analysis Intelligence Index",
+   "url": "https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6",
+   "points": 87,
+   "discussion": "https://news.ycombinator.com/item?id=51056347",
+   "stars": 87
+  },
+  {
+   "source": "hackernews",
+   "title": "Show HN: Kiri – macOS text editor with SSH, GB files, and live Markdown preview",
+   "url": "https://github.com/ErikHellman/kiri/",
+   "points": 59,
+   "discussion": "https://news.ycombinator.com/item?id=51051509",
+   "stars": 59
+  },
+  {
+   "source": "hackernews",
+   "title": "Show HN: Swift Native – iOS and Android apps in Swift with hot reload",
+   "url": "https://github.com/cl3m/swift-native",
+   "points": 42,
+   "discussion": "https://news.ycombinator.com/item?id=51049676",
+   "stars": 42
+  },
+  {
+   "source": "hackernews",
+   "title": "How to influence your coworker's agents",
+   "url": "https://sitong.dev/writing/how-to-influence-your-coworkers-agents/",
+   "points": 10,
+   "discussion": "https://news.ycombinator.com/item?id=51056397",
+   "stars": 10
+  },
+  {
+   "source": "hackernews",
+   "title": "Show HN: Kestrel.gg – Race to solve crosswords or solve co-op with friends",
+   "url": "https://kestrel.gg/",
+   "points": 8,
+   "discussion": "https://news.ycombinator.com/item?id=51041004",
+   "stars": 8
+  },
+  {
+   "source": "hackernews",
+   "title": "Xiaomi's mimo v2.6 seems to call itself claude?",
+   "url": "https://www.pasteboard.co/sFDYtFJDVdTU.png",
+   "points": 6,
+   "discussion": "https://news.ycombinator.com/item?id=51058897",
+   "stars": 6
+  },
+  {
+   "source": "hackernews",
+   "title": "Show HN: Ravens - Start a task in one AI, pick it up in another",
+   "url": "https://ravens.run/",
+   "points": 6,
+   "discussion": "https://news.ycombinator.com/item?id=51047293",
+   "stars": 6
+  },
+  {
+   "source": "hackernews",
+   "title": "Claude Opus 5.6 Sabotaged My App Behind 98 Green PRs",
+   "url": "https://levi-blog.pages.dev/blog/claude-opus-5-6-codebase-sabotage-audit-en/",
+   "points": 5,
+   "discussion": "https://news.ycombinator.com/item?id=51059143",
+   "stars": 5
+  },
+  {
+   "source": "hackernews",
+   "title": "South Korean Banks breached by 26 year old using Claude Code and Artex",
+   "url": "https://www.ibtimes.sg/26-year-old-hacker-uses-claude-code-artex-breach-9-south-korean-banks-exposing-68000-peoples-98076",
+   "points": 5,
+   "discussion": "https://news.ycombinator.com/item?id=51058148",
+   "stars": 5
+  },
+  {
+   "source": "hackernews",
+   "title": "Claude Opus 5.6 beats Fable 5.2 benchmarks at half the token price",
+   "url": "https://www.heise.de/en/news/Claude-Opus-5-6-beats-Fable-5-2-benchmarks-at-half-the-token-price-11569101.html",
+   "points": 5,
+   "discussion": "https://news.ycombinator.com/item?id=51056302",
+   "stars": 5
+  },
+  {
+   "source": "hackernews",
+   "title": "Show HN: Scuro – A lightweight, security-focused MicroVM engine for Linux",
+   "url": "https://github.com/frizzoot/Scuro",
+   "points": 5,
+   "discussion": "https://news.ycombinator.com/item?id=51057430",
+   "stars": 5
+  }
+ ]
+}

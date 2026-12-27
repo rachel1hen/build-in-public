@@ -1,0 +1,239 @@
+{
+ "date": "2026-12-27",
+ "since": "2026-12-20",
+ "counts": {
+  "github_candidates": 90,
+  "github_compatible": 24,
+  "news_and_papers": 125
+ },
+ "shortlist": [
+  {
+   "source": "github",
+   "repo": "yetone/alma",
+   "url": "https://github.com/yetone/alma",
+   "stars": 6449,
+   "description": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
+   "language": "Go",
+   "pushed_at": "2026-12-27T11:02:53Z",
+   "compat": "desktop-native/third_party/mygo/cmd/mygo/template/shared/.agents/skills/mygo-maintenance/SKILL.md",
+   "why": "holds desktop-native/third_party/mygo/cmd/mygo/template/shared/.agents/skills/mygo-maintenance/SKILL.md"
+  },
+  {
+   "source": "github",
+   "repo": "adaptyteam/paywall-expert",
+   "url": "https://github.com/adaptyteam/paywall-expert",
+   "stars": 1222,
+   "description": "Claude Code skill for paywall and pricing decisions: ship, hold or roll back, with the money behind it.",
+   "language": "Python",
+   "pushed_at": "2026-12-24T20:35:06Z",
+   "compat": "SKILL.md",
+   "why": "holds SKILL.md"
+  },
+  {
+   "source": "github",
+   "repo": "imetn/homelab-os",
+   "url": "https://github.com/imetn/homelab-os",
+   "stars": 902,
+   "description": "OpenWrt 家用网关控制台 / A self-hosted console for OpenWrt home gateways",
+   "language": "Go",
+   "pushed_at": "2026-12-27T08:15:06Z",
+   "compat": "skills/homelab-install/SKILL.md",
+   "why": "holds skills/homelab-install/SKILL.md"
+  },
+  {
+   "source": "github",
+   "repo": "andrewtdiz/anime-pilot",
+   "url": "https://github.com/andrewtdiz/anime-pilot",
+   "stars": 450,
+   "description": "An anime character built from code in Clay Engine",
+   "language": "TypeScript",
+   "pushed_at": "2026-12-26T04:18:55Z",
+   "compat": ".claude/skills/anime-character-in-code/SKILL.md",
+   "why": "holds .claude/skills/anime-character-in-code/SKILL.md"
+  },
+  {
+   "source": "github",
+   "repo": "forgwe958/claude-code-cli",
+   "url": "https://github.com/forgwe958/claude-code-cli",
+   "stars": 435,
+   "description": "For developers using Claude Code, this CLI runs the coding agent from a terminal, handling file edits and git tasks on Windows and macOS.",
+   "language": "Rust",
+   "pushed_at": "2026-12-25T00:12:56Z",
+   "compat": "skills/claude-code-cli-windows/SKILL.md",
+   "why": "holds skills/claude-code-cli-windows/SKILL.md"
+  },
+  {
+   "source": "github",
+   "repo": "aimrdy/dotta-experiments",
+   "url": "https://github.com/aimrdy/dotta-experiments",
+   "stars": 378,
+   "description": "A Claude Code skill for hi-bit style: real 3D objects drawn as crisp pixel art. Comes with a katana, a pistol that comes apart and an F-35. WebGPU + Three.js.",
+   "language": "JavaScript",
+   "pushed_at": "2026-12-24T08:43:45Z",
+   "compat": "skills/dotta-experiments/SKILL.md",
+   "why": "holds skills/dotta-experiments/SKILL.md"
+  },
+  {
+   "source": "github",
+   "repo": "realMatthewhsu/folkbench-mcp",
+   "url": "https://github.com/realMatthewhsu/folkbench-mcp",
+   "stars": 370,
+   "description": "Folkbench MCP 服务器（MCP Server）｜在 Claude Code、Codex、Cursor 和 VS Code 中查 AI API 中转站推荐与测评。GPT、Claude、Gemini 中转站哪个好？用中转测评工具按模型查中转站排名、可用率、首字延迟和降智检测记录。想找便宜中转站？按 Token 用量做中转站价格对比，查看 API 价格和预估费用。支持中转站比价、稳定性排行榜和成本排行榜。",
+   "language": "TypeScript",
+   "pushed_at": "2026-12-25T05:43:35Z",
+   "compat": "skills/folkbench-compare/SKILL.md",
+   "why": "holds skills/folkbench-compare/SKILL.md"
+  },
+  {
+   "source": "github",
+   "repo": "YILING0013/character-rig-craft",
+   "url": "https://github.com/YILING0013/character-rig-craft",
+   "stars": 347,
+   "description": "给 AI 编程助手用的角色绑定、修形与动画技能：728 条经验、自查流程和 Blender 检查脚本",
+   "language": "Python",
+   "pushed_at": "2026-12-22T02:53:16Z",
+   "compat": "SKILL.md",
+   "why": "holds SKILL.md"
+  },
+  {
+   "source": "github",
+   "repo": "Motionsites-AI/cinematic-scroll",
+   "url": "https://github.com/Motionsites-AI/cinematic-scroll",
+   "stars": 345,
+   "description": "Cinematic Scroll Websites: make your AI agent build cinematic websites that play as you scroll. A free skill for Claude Code, Codex and Cursor, with ten scroll designs and their build prompts. By MotionSites.",
+   "language": "JavaScript",
+   "pushed_at": "2026-12-25T05:06:46Z",
+   "compat": "plugins/cinematic-scroll-websites/skills/cinematic-scroll-websites/SKILL.md",
+   "why": "holds plugins/cinematic-scroll-websites/skills/cinematic-scroll-websites/SKILL.md"
+  },
+  {
+   "source": "github",
+   "repo": "Motionsites-AI/walk-in-skill",
+   "url": "https://github.com/Motionsites-AI/walk-in-skill",
+   "stars": 322,
+   "description": "Walk-In Skill: make your AI agent build websites people walk into. A free skill for Claude Code, Codex and Cursor, plus seven open-source walk-in sites with their build prompts. By MotionSites.",
+   "language": "",
+   "pushed_at": "2026-12-26T12:48:29Z",
+   "compat": "plugins/walk-in/skills/walk-in/SKILL.md",
+   "why": "holds plugins/walk-in/skills/walk-in/SKILL.md"
+  },
+  {
+   "source": "github",
+   "repo": "atharvamhaske/viral-hook-launch",
+   "url": "https://github.com/atharvamhaske/viral-hook-launch",
+   "stars": 295,
+   "description": "Agent skill: one website link in, a 7 second viral-style launch video out. Reads your logo, colour, fonts and screenshots, renders with Remotion.",
+   "language": "TypeScript",
+   "pushed_at": "2026-12-25T18:30:22Z",
+   "compat": "skills/viral-hook-launch/SKILL.md",
+   "why": "holds skills/viral-hook-launch/SKILL.md"
+  },
+  {
+   "source": "github",
+   "repo": "AgentlyLabs/OpenFactory",
+   "url": "https://github.com/AgentlyLabs/OpenFactory",
+   "stars": 262,
+   "description": "The open standard for AI factories, running on the AI plans you already pay for. Connect Claude Code, Codex, Grok and more in one terminal: one AI builds, another reviews, and you make the decisions.",
+   "language": "JavaScript",
+   "pushed_at": "2026-12-27T04:37:22Z",
+   "compat": "skills/openfactory/SKILL.md",
+   "why": "holds skills/openfactory/SKILL.md"
+  },
+  {
+   "source": "hackernews",
+   "title": "If using Opus 5.6, check your projects and skills with a different provider",
+   "url": "https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/",
+   "points": 591,
+   "discussion": "https://news.ycombinator.com/item?id=51062162",
+   "stars": 591
+  },
+  {
+   "source": "hackernews",
+   "title": "Show HN: Kiri – macOS text editor with SSH, GB files, and live Markdown preview",
+   "url": "https://github.com/ErikHellman/kiri/",
+   "points": 61,
+   "discussion": "https://news.ycombinator.com/item?id=51051509",
+   "stars": 61
+  },
+  {
+   "source": "hackernews",
+   "title": "Ask HN: What skills do you want to develop or improve in 2027?",
+   "url": "https://news.ycombinator.com/item?id=51067587",
+   "points": 45,
+   "discussion": "https://news.ycombinator.com/item?id=51067587",
+   "stars": 45
+  },
+  {
+   "source": "hackernews",
+   "title": "Show HN: Swift Native – iOS and Android apps in Swift with hot reload",
+   "url": "https://github.com/cl3m/swift-native",
+   "points": 44,
+   "discussion": "https://news.ycombinator.com/item?id=51049676",
+   "stars": 44
+  },
+  {
+   "source": "hackernews",
+   "title": "Attack yourself using DeepSeek API",
+   "url": "https://news.ycombinator.com/item?id=51062079",
+   "points": 29,
+   "discussion": "https://news.ycombinator.com/item?id=51062079",
+   "stars": 29
+  },
+  {
+   "source": "hackernews",
+   "title": "Ask HN: How would we know if AI agents are posting on HN disguised as humans?",
+   "url": "https://news.ycombinator.com/item?id=51070265",
+   "points": 7,
+   "discussion": "https://news.ycombinator.com/item?id=51070265",
+   "stars": 7
+  },
+  {
+   "source": "hackernews",
+   "title": "Claude Opus 5.6 takes rule-following too far and silently deletes research data",
+   "url": "https://the-decoder.com/claude-opus-5-6-takes-rule-following-too-far-and-silently-deletes-research-data/",
+   "points": 6,
+   "discussion": "https://news.ycombinator.com/item?id=51070475",
+   "stars": 6
+  },
+  {
+   "source": "hackernews",
+   "title": "Show HN: Mobaide – Use coding agents on all your computers without SSH",
+   "url": "https://github.com/syrax90/mobaide",
+   "points": 6,
+   "discussion": "https://news.ycombinator.com/item?id=51048820",
+   "stars": 6
+  },
+  {
+   "source": "hackernews",
+   "title": "Show HN: Ravens - Start a task in one AI, pick it up in another",
+   "url": "https://ravens.run/",
+   "points": 6,
+   "discussion": "https://news.ycombinator.com/item?id=51047293",
+   "stars": 6
+  },
+  {
+   "source": "hackernews",
+   "title": "Ask HN: Do you have a favorite AI model for programming? Why?",
+   "url": "https://news.ycombinator.com/item?id=51072284",
+   "points": 4,
+   "discussion": "https://news.ycombinator.com/item?id=51072284",
+   "stars": 4
+  },
+  {
+   "source": "hackernews",
+   "title": "Streamer clones unreleased indie game with Claude in 20 minutes",
+   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/streamer-clones-unreleased-indie-game-with-claude-in-20-minutes-spurring-backlash-what-if-i-stole-this-guys-game-dev-fears-more-ai-copycats-will-follow",
+   "points": 4,
+   "discussion": "https://news.ycombinator.com/item?id=51060070",
+   "stars": 4
+  },
+  {
+   "source": "hackernews",
+   "title": "Show HN: The story of Christmas, rendered with Three.js in your browser (2 MB)",
+   "url": "https://rejoy.games/stories/the-birth-of-jesus",
+   "points": 4,
+   "discussion": "https://news.ycombinator.com/item?id=51053731",
+   "stars": 4
+  }
+ ]
+}

@@ -1,0 +1,239 @@
+{
+ "date": "2026-12-28",
+ "since": "2026-12-21",
+ "counts": {
+  "github_candidates": 95,
+  "github_compatible": 24,
+  "news_and_papers": 125
+ },
+ "shortlist": [
+  {
+   "source": "github",
+   "repo": "yetone/alma",
+   "url": "https://github.com/yetone/alma",
+   "stars": 7512,
+   "description": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
+   "language": "Go",
+   "pushed_at": "2026-12-28T13:11:32Z",
+   "compat": "desktop-native/third_party/mygo/cmd/mygo/template/shared/.agents/skills/mygo-maintenance/SKILL.md",
+   "why": "holds desktop-native/third_party/mygo/cmd/mygo/template/shared/.agents/skills/mygo-maintenance/SKILL.md"
+  },
+  {
+   "source": "github",
+   "repo": "adaptyteam/paywall-expert",
+   "url": "https://github.com/adaptyteam/paywall-expert",
+   "stars": 1249,
+   "description": "Claude Code skill for paywall and pricing decisions: ship, hold or roll back, with the money behind it.",
+   "language": "Python",
+   "pushed_at": "2026-12-24T20:35:06Z",
+   "compat": "SKILL.md",
+   "why": "holds SKILL.md"
+  },
+  {
+   "source": "github",
+   "repo": "imetn/homelab-os",
+   "url": "https://github.com/imetn/homelab-os",
+   "stars": 1089,
+   "description": "OpenWrt 家用网关控制台 / A self-hosted console for OpenWrt home gateways",
+   "language": "Go",
+   "pushed_at": "2026-12-28T12:03:47Z",
+   "compat": "skills/homelab-install/SKILL.md",
+   "why": "holds skills/homelab-install/SKILL.md"
+  },
+  {
+   "source": "github",
+   "repo": "AgentlyLabs/OpenFactory",
+   "url": "https://github.com/AgentlyLabs/OpenFactory",
+   "stars": 815,
+   "description": "The open standard for AI factories, running on the AI plans you already pay for. Connect Claude Code, Codex, Grok and more in one terminal: one AI builds, another reviews, and you make the decisions.",
+   "language": "JavaScript",
+   "pushed_at": "2026-12-28T02:42:48Z",
+   "compat": "skills/openfactory/SKILL.md",
+   "why": "holds skills/openfactory/SKILL.md"
+  },
+  {
+   "source": "github",
+   "repo": "andrewtdiz/anime-pilot",
+   "url": "https://github.com/andrewtdiz/anime-pilot",
+   "stars": 774,
+   "description": "An anime character built from code in Clay Engine",
+   "language": "TypeScript",
+   "pushed_at": "2026-12-26T04:18:55Z",
+   "compat": ".claude/skills/anime-character-in-code/SKILL.md",
+   "why": "holds .claude/skills/anime-character-in-code/SKILL.md"
+  },
+  {
+   "source": "github",
+   "repo": "samyin999/busy-clawd",
+   "url": "https://github.com/samyin999/busy-clawd",
+   "stars": 612,
+   "description": "A small Clawd on Claude Code's message box who acts out what Claude is doing",
+   "language": "TypeScript",
+   "pushed_at": "2026-12-28T09:54:03Z",
+   "compat": "skills/make/SKILL.md",
+   "why": "holds skills/make/SKILL.md"
+  },
+  {
+   "source": "github",
+   "repo": "realMatthewhsu/folkbench-mcp",
+   "url": "https://github.com/realMatthewhsu/folkbench-mcp",
+   "stars": 541,
+   "description": "Folkbench MCP 服务器（MCP Server）｜在 Claude Code、Codex、Cursor 和 VS Code 中查 AI API 中转站推荐与测评。GPT、Claude、Gemini 中转站哪个好？用中转测评工具按模型查中转站排名、可用率、首字延迟和降智检测记录。想找便宜中转站？按 Token 用量做中转站价格对比，查看 API 价格和预估费用。支持中转站比价、稳定性排行榜和成本排行榜。",
+   "language": "TypeScript",
+   "pushed_at": "2026-12-25T05:43:35Z",
+   "compat": "skills/folkbench-compare/SKILL.md",
+   "why": "holds skills/folkbench-compare/SKILL.md"
+  },
+  {
+   "source": "github",
+   "repo": "forgwe958/claude-code-cli",
+   "url": "https://github.com/forgwe958/claude-code-cli",
+   "stars": 464,
+   "description": "For developers using Claude Code, this CLI runs the coding agent from a terminal, handling file edits and git tasks on Windows and macOS.",
+   "language": "Rust",
+   "pushed_at": "2026-12-28T12:10:19Z",
+   "compat": "skills/claude-code-cli-windows/SKILL.md",
+   "why": "holds skills/claude-code-cli-windows/SKILL.md"
+  },
+  {
+   "source": "github",
+   "repo": "Motionsites-AI/cinematic-scroll",
+   "url": "https://github.com/Motionsites-AI/cinematic-scroll",
+   "stars": 424,
+   "description": "Cinematic Scroll Websites: make your AI agent build cinematic websites that play as you scroll. A free skill for Claude Code, Codex and Cursor, with ten scroll designs and their build prompts. By MotionSites.",
+   "language": "JavaScript",
+   "pushed_at": "2026-12-25T05:06:46Z",
+   "compat": "plugins/cinematic-scroll-websites/skills/cinematic-scroll-websites/SKILL.md",
+   "why": "holds plugins/cinematic-scroll-websites/skills/cinematic-scroll-websites/SKILL.md"
+  },
+  {
+   "source": "github",
+   "repo": "aimrdy/dotta-experiments",
+   "url": "https://github.com/aimrdy/dotta-experiments",
+   "stars": 406,
+   "description": "A Claude Code skill for hi-bit style: real 3D objects drawn as crisp pixel art. Comes with a katana, a pistol that comes apart and an F-35. WebGPU + Three.js.",
+   "language": "JavaScript",
+   "pushed_at": "2026-12-24T08:43:45Z",
+   "compat": "skills/dotta-experiments/SKILL.md",
+   "why": "holds skills/dotta-experiments/SKILL.md"
+  },
+  {
+   "source": "github",
+   "repo": "atharvamhaske/viral-hook-launch",
+   "url": "https://github.com/atharvamhaske/viral-hook-launch",
+   "stars": 380,
+   "description": "Agent skill: one website link in, a 7-second launch video out. Reads your logo, colour, fonts and screenshots. See films made with it at viralhooklaunch.lol",
+   "language": "TypeScript",
+   "pushed_at": "2026-12-27T16:55:44Z",
+   "compat": "skills/viral-hook-launch/SKILL.md",
+   "why": "holds skills/viral-hook-launch/SKILL.md"
+  },
+  {
+   "source": "github",
+   "repo": "YILING0013/character-rig-craft",
+   "url": "https://github.com/YILING0013/character-rig-craft",
+   "stars": 379,
+   "description": "给 AI 编程助手用的角色绑定、修形与动画技能：728 条经验、自查流程和 Blender 检查脚本",
+   "language": "Python",
+   "pushed_at": "2026-12-22T02:53:16Z",
+   "compat": "SKILL.md",
+   "why": "holds SKILL.md"
+  },
+  {
+   "source": "hackernews",
+   "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
+   "url": "https://twitter.com/addyosmani/status/2137276318526148657",
+   "points": 1793,
+   "discussion": "https://news.ycombinator.com/item?id=51080837",
+   "stars": 1793
+  },
+  {
+   "source": "hackernews",
+   "title": "Anthropic trying to hide submissions on HN wrt kill authority for Claude",
+   "url": "https://news.ycombinator.com/item?id=51080871",
+   "points": 305,
+   "discussion": "https://news.ycombinator.com/item?id=51080871",
+   "stars": 305
+  },
+  {
+   "source": "hackernews",
+   "title": "Anthropic Employee: Claude 'Should Be Allowed to Kill in Some Circumstances'",
+   "url": "https://kotaku.com/anthropic-employee-says-that-claude-should-be-allowed-to-kill-in-some-circumstances-2001013934",
+   "points": 155,
+   "discussion": "https://news.ycombinator.com/item?id=51080089",
+   "stars": 155
+  },
+  {
+   "source": "hackernews",
+   "title": "Anthropic engineer argues Claude should have conditional lethal authority",
+   "url": "https://www.zerohedge.com/ai/elite-do-not-need-be-human-anthropic-engineer-says-claude-should-be-allowed-kill-then-deletes",
+   "points": 152,
+   "discussion": "https://news.ycombinator.com/item?id=51079731",
+   "stars": 152
+  },
+  {
+   "source": "hackernews",
+   "title": "Claude Desktop for Windows device checks: An analysis of Umber Finch",
+   "url": "https://github.com/LiteLoaderCC/LiteloaderCC/blob/main/docs/device-check-umber-finch-conclusions.md",
+   "points": 39,
+   "discussion": "https://news.ycombinator.com/item?id=51081082",
+   "stars": 39
+  },
+  {
+   "source": "hackernews",
+   "title": "Ask HN: How are you spending your 2x Claude usage?",
+   "url": "https://news.ycombinator.com/item?id=51081948",
+   "points": 6,
+   "discussion": "https://news.ycombinator.com/item?id=51081948",
+   "stars": 6
+  },
+  {
+   "source": "hackernews",
+   "title": "Show HN:Turn your Claude Code and Codex logs into a 3D planet, in the browser",
+   "url": "https://onemilliontoken.com",
+   "points": 6,
+   "discussion": "https://news.ycombinator.com/item?id=51077548",
+   "stars": 6
+  },
+  {
+   "source": "hackernews",
+   "title": "Show HN: The story of Christmas, rendered with Three.js in your browser (2 MB)",
+   "url": "https://rejoy.games/stories/the-birth-of-jesus",
+   "points": 4,
+   "discussion": "https://news.ycombinator.com/item?id=51053731",
+   "stars": 4
+  },
+  {
+   "source": "hackernews",
+   "title": "Ask HN: How are you keeping your own apps up to date?",
+   "url": "https://news.ycombinator.com/item?id=51084403",
+   "points": 4,
+   "discussion": "https://news.ycombinator.com/item?id=51084403",
+   "stars": 4
+  },
+  {
+   "source": "hackernews",
+   "title": "Claude Now Downgrades to 4.8",
+   "url": "https://news.ycombinator.com/item?id=51086851",
+   "points": 3,
+   "discussion": "https://news.ycombinator.com/item?id=51086851",
+   "stars": 3
+  },
+  {
+   "source": "hackernews",
+   "title": "Tell HN: Claude 5.6 silently inserted unrequested HR policy changes",
+   "url": "https://news.ycombinator.com/item?id=51085850",
+   "points": 3,
+   "discussion": "https://news.ycombinator.com/item?id=51085850",
+   "stars": 3
+  },
+  {
+   "source": "hackernews",
+   "title": "Encrypted device-check module found in Claude Desktop (now turned off)",
+   "url": "https://raw.githubusercontent.com/LiteLoaderCC/claude-risk-control-report/main/README.en.md",
+   "points": 3,
+   "discussion": "https://news.ycombinator.com/item?id=51081922",
+   "stars": 3
+  }
+ ]
+}

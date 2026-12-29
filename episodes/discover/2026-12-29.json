@@ -1,0 +1,239 @@
+{
+ "date": "2026-12-29",
+ "since": "2026-12-22",
+ "counts": {
+  "github_candidates": 97,
+  "github_compatible": 24,
+  "news_and_papers": 110
+ },
+ "shortlist": [
+  {
+   "source": "github",
+   "repo": "yetone/alma",
+   "url": "https://github.com/yetone/alma",
+   "stars": 7946,
+   "description": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
+   "language": "Go",
+   "pushed_at": "2026-12-29T12:16:56Z",
+   "compat": "desktop-native/third_party/mygo/cmd/mygo/template/shared/.agents/skills/mygo-maintenance/SKILL.md",
+   "why": "holds desktop-native/third_party/mygo/cmd/mygo/template/shared/.agents/skills/mygo-maintenance/SKILL.md"
+  },
+  {
+   "source": "github",
+   "repo": "adaptyteam/paywall-expert",
+   "url": "https://github.com/adaptyteam/paywall-expert",
+   "stars": 1266,
+   "description": "Claude Code skill for paywall and pricing decisions: ship, hold or roll back, with the money behind it.",
+   "language": "Python",
+   "pushed_at": "2026-12-24T20:35:06Z",
+   "compat": "SKILL.md",
+   "why": "holds SKILL.md"
+  },
+  {
+   "source": "github",
+   "repo": "imetn/homelab-os",
+   "url": "https://github.com/imetn/homelab-os",
+   "stars": 1182,
+   "description": "OpenWrt 家用网关控制台 / A self-hosted console for OpenWrt home gateways",
+   "language": "Go",
+   "pushed_at": "2026-12-29T10:35:11Z",
+   "compat": "skills/homelab-install/SKILL.md",
+   "why": "holds skills/homelab-install/SKILL.md"
+  },
+  {
+   "source": "github",
+   "repo": "AgentlyLabs/OpenFactory",
+   "url": "https://github.com/AgentlyLabs/OpenFactory",
+   "stars": 1007,
+   "description": "The open standard for AI factories, running on the AI plans you already pay for. Connect Claude Code, Codex, Grok and more in one terminal: one AI builds, another reviews, and you make the decisions.",
+   "language": "JavaScript",
+   "pushed_at": "2026-12-28T16:42:43Z",
+   "compat": "skills/openfactory/SKILL.md",
+   "why": "holds skills/openfactory/SKILL.md"
+  },
+  {
+   "source": "github",
+   "repo": "andrewtdiz/anime-pilot",
+   "url": "https://github.com/andrewtdiz/anime-pilot",
+   "stars": 996,
+   "description": "An anime character built from code in Clay Engine",
+   "language": "TypeScript",
+   "pushed_at": "2026-12-26T04:18:55Z",
+   "compat": ".claude/skills/anime-character-in-code/SKILL.md",
+   "why": "holds .claude/skills/anime-character-in-code/SKILL.md"
+  },
+  {
+   "source": "github",
+   "repo": "samyin999/busy-clawd",
+   "url": "https://github.com/samyin999/busy-clawd",
+   "stars": 673,
+   "description": "A small Clawd on Claude Code's message box who acts out what Claude is doing",
+   "language": "TypeScript",
+   "pushed_at": "2026-12-28T09:54:03Z",
+   "compat": "skills/make/SKILL.md",
+   "why": "holds skills/make/SKILL.md"
+  },
+  {
+   "source": "github",
+   "repo": "farrashaykar/not-just-x",
+   "url": "https://github.com/farrashaykar/not-just-x",
+   "stars": 642,
+   "description": "Anti-slop and humanizer skill for every medium, in English, Indonesian and Mandarin (beta). Detects machine-made habits, keeps facts and voice. No frontier model required.",
+   "language": "JavaScript",
+   "pushed_at": "2026-12-29T09:57:29Z",
+   "compat": "skills/not-just-x/SKILL.md",
+   "why": "holds skills/not-just-x/SKILL.md"
+  },
+  {
+   "source": "github",
+   "repo": "Motionsites-AI/cinematic-scroll",
+   "url": "https://github.com/Motionsites-AI/cinematic-scroll",
+   "stars": 481,
+   "description": "Cinematic Scroll Websites: make your AI agent build cinematic websites that play as you scroll. A free skill for Claude Code, Codex and Cursor, with ten scroll designs and their build prompts. By MotionSites.",
+   "language": "JavaScript",
+   "pushed_at": "2026-12-25T05:06:46Z",
+   "compat": "plugins/cinematic-scroll-websites/skills/cinematic-scroll-websites/SKILL.md",
+   "why": "holds plugins/cinematic-scroll-websites/skills/cinematic-scroll-websites/SKILL.md"
+  },
+  {
+   "source": "github",
+   "repo": "aimrdy/dotta-experiments",
+   "url": "https://github.com/aimrdy/dotta-experiments",
+   "stars": 431,
+   "description": "A Claude Code skill for hi-bit style: real 3D objects drawn as crisp pixel art. Comes with a katana, a pistol that comes apart and an F-35. WebGPU + Three.js.",
+   "language": "JavaScript",
+   "pushed_at": "2026-12-24T08:43:45Z",
+   "compat": "skills/dotta-experiments/SKILL.md",
+   "why": "holds skills/dotta-experiments/SKILL.md"
+  },
+  {
+   "source": "github",
+   "repo": "atharvamhaske/viral-hook-launch",
+   "url": "https://github.com/atharvamhaske/viral-hook-launch",
+   "stars": 417,
+   "description": "Agent skill: one website link in, a 7-second launch video out. Reads your logo, colour, fonts and screenshots. See films made with it at viralhooklaunch.lol",
+   "language": "TypeScript",
+   "pushed_at": "2026-12-27T16:55:44Z",
+   "compat": "skills/viral-hook-launch/SKILL.md",
+   "why": "holds skills/viral-hook-launch/SKILL.md"
+  },
+  {
+   "source": "github",
+   "repo": "paipiange2/ai-minigame-publisher",
+   "url": "https://github.com/paipiange2/ai-minigame-publisher",
+   "stars": 394,
+   "description": "One-click multi-platform AI mini-game publisher Agent Skill covering 13 platforms (Douyin, Bilibili Toy, TapTap, Xiaohongshu, YouTube Playables, Roblox, etc.)",
+   "language": "JavaScript",
+   "pushed_at": "2026-12-26T08:23:21Z",
+   "compat": ".agents/skills/ai-minigame-publisher/SKILL.md",
+   "why": "holds .agents/skills/ai-minigame-publisher/SKILL.md"
+  },
+  {
+   "source": "github",
+   "repo": "gokayfem/conceptual-smooth-rigging",
+   "url": "https://github.com/gokayfem/conceptual-smooth-rigging",
+   "stars": 338,
+   "description": "Blender rigging workflow, deformation checks and a worked orc parkour scene.",
+   "language": "Python",
+   "pushed_at": "2026-12-25T22:11:45Z",
+   "compat": "skills/conceptual-smooth-rigging/SKILL.md",
+   "why": "holds skills/conceptual-smooth-rigging/SKILL.md"
+  },
+  {
+   "source": "hackernews",
+   "title": "Removing a fraud prevention test from Claude",
+   "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+   "points": 793,
+   "discussion": "https://news.ycombinator.com/item?id=51097445",
+   "stars": 793
+  },
+  {
+   "source": "hackernews",
+   "title": "Anthropic removes Claude feature that silently scanned your devices",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+   "points": 84,
+   "discussion": "https://news.ycombinator.com/item?id=51101985",
+   "stars": 84
+  },
+  {
+   "source": "hackernews",
+   "title": "Anthropic under fire for hoovering up metadata on Claude users",
+   "url": "https://www.theregister.com/security/2026/12/28/anthropic-under-fire-for-hoovering-up-metadata-on-claude-users/5318502",
+   "points": 50,
+   "discussion": "https://news.ycombinator.com/item?id=51099141",
+   "stars": 50
+  },
+  {
+   "source": "hackernews",
+   "title": "Hit a Guardrail- File a Chargeback",
+   "url": "https://news.ycombinator.com/item?id=51095831",
+   "points": 28,
+   "discussion": "https://news.ycombinator.com/item?id=51095831",
+   "stars": 28
+  },
+  {
+   "source": "hackernews",
+   "title": "Flowentra – Better than more mean tweets about Claude",
+   "url": "https://flowentra-virid.vercel.app/",
+   "points": 7,
+   "discussion": "https://news.ycombinator.com/item?id=51097847",
+   "stars": 7
+  },
+  {
+   "source": "hackernews",
+   "title": "Show HN:Turn your Claude Code and Codex logs into a 3D planet, in the browser",
+   "url": "https://onemilliontoken.com",
+   "points": 6,
+   "discussion": "https://news.ycombinator.com/item?id=51077548",
+   "stars": 6
+  },
+  {
+   "source": "hackernews",
+   "title": "Show HN: Callgeist – move your Artifacts out of Claude",
+   "url": "https://www.callgeist.com/",
+   "points": 5,
+   "discussion": "https://news.ycombinator.com/item?id=51095463",
+   "stars": 5
+  },
+  {
+   "source": "hackernews",
+   "title": "Show HN: Callgeist – move your Artifacts out of Claude",
+   "url": "https://www.callgeist.com/",
+   "points": 5,
+   "discussion": "https://news.ycombinator.com/item?id=51095463",
+   "stars": 5
+  },
+  {
+   "source": "hackernews",
+   "title": "Show HN: Job-outreach: agent skill that checks if a remote job is open to you",
+   "url": "https://github.com/Sanoy24/job-outreach-skill",
+   "points": 5,
+   "discussion": "https://news.ycombinator.com/item?id=51099929",
+   "stars": 5
+  },
+  {
+   "source": "hackernews",
+   "title": "I built 18 apps and have no idea what to do with them",
+   "url": "https://news.ycombinator.com/item?id=51098915",
+   "points": 4,
+   "discussion": "https://news.ycombinator.com/item?id=51098915",
+   "stars": 4
+  },
+  {
+   "source": "hackernews",
+   "title": "Show HN: We built this TUI to avoid Claude Code lock-in (or codex agy Grok etc.)",
+   "url": "https://noricli.dev",
+   "points": 4,
+   "discussion": "https://news.ycombinator.com/item?id=51095488",
+   "stars": 4
+  },
+  {
+   "source": "hackernews",
+   "title": "Show HN: We built this TUI to avoid Claude Code lock-in (or codex agy Grok etc.)",
+   "url": "https://noricli.dev",
+   "points": 4,
+   "discussion": "https://news.ycombinator.com/item?id=51095488",
+   "stars": 4
+  }
+ ]
+}

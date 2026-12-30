@@ -1,0 +1,239 @@
+{
+ "date": "2026-12-30",
+ "since": "2026-12-23",
+ "counts": {
+  "github_candidates": 92,
+  "github_compatible": 24,
+  "news_and_papers": 125
+ },
+ "shortlist": [
+  {
+   "source": "github",
+   "repo": "yetone/alma",
+   "url": "https://github.com/yetone/alma",
+   "stars": 8195,
+   "description": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
+   "language": "Go",
+   "pushed_at": "2026-12-30T10:48:49Z",
+   "compat": "desktop-native/third_party/mygo/cmd/mygo/template/shared/.agents/skills/mygo-maintenance/SKILL.md",
+   "why": "holds desktop-native/third_party/mygo/cmd/mygo/template/shared/.agents/skills/mygo-maintenance/SKILL.md"
+  },
+  {
+   "source": "github",
+   "repo": "adaptyteam/paywall-expert",
+   "url": "https://github.com/adaptyteam/paywall-expert",
+   "stars": 1273,
+   "description": "Claude Code skill for paywall and pricing decisions: ship, hold or roll back, with the money behind it.",
+   "language": "Python",
+   "pushed_at": "2026-12-24T20:35:06Z",
+   "compat": "SKILL.md",
+   "why": "holds SKILL.md"
+  },
+  {
+   "source": "github",
+   "repo": "AgentlyLabs/OpenFactory",
+   "url": "https://github.com/AgentlyLabs/OpenFactory",
+   "stars": 1263,
+   "description": "The open standard for AI factories, running on the AI plans you already pay for. Connect Claude Code, Codex, Grok and more in one terminal: one AI builds, another reviews, and you make the decisions.",
+   "language": "JavaScript",
+   "pushed_at": "2026-12-30T11:50:58Z",
+   "compat": "skills/openfactory/SKILL.md",
+   "why": "holds skills/openfactory/SKILL.md"
+  },
+  {
+   "source": "github",
+   "repo": "andrewtdiz/anime-pilot",
+   "url": "https://github.com/andrewtdiz/anime-pilot",
+   "stars": 1198,
+   "description": "An anime character built from code in Clay Engine",
+   "language": "TypeScript",
+   "pushed_at": "2026-12-26T04:18:55Z",
+   "compat": ".claude/skills/anime-character-in-code/SKILL.md",
+   "why": "holds .claude/skills/anime-character-in-code/SKILL.md"
+  },
+  {
+   "source": "github",
+   "repo": "samyin999/busy-clawd",
+   "url": "https://github.com/samyin999/busy-clawd",
+   "stars": 706,
+   "description": "A small Clawd on Claude Code's message box who acts out what Claude is doing",
+   "language": "TypeScript",
+   "pushed_at": "2026-12-30T11:35:41Z",
+   "compat": "skills/make/SKILL.md",
+   "why": "holds skills/make/SKILL.md"
+  },
+  {
+   "source": "github",
+   "repo": "farrashaykar/not-just-x",
+   "url": "https://github.com/farrashaykar/not-just-x",
+   "stars": 662,
+   "description": "Anti-slop and humanizer skill for every medium, in English, Indonesian and Mandarin (beta). Detects machine-made habits, keeps facts and voice. No frontier model required.",
+   "language": "JavaScript",
+   "pushed_at": "2026-12-30T11:09:09Z",
+   "compat": "skills/not-just-x/SKILL.md",
+   "why": "holds skills/not-just-x/SKILL.md"
+  },
+  {
+   "source": "github",
+   "repo": "Motionsites-AI/cinematic-scroll",
+   "url": "https://github.com/Motionsites-AI/cinematic-scroll",
+   "stars": 546,
+   "description": "Cinematic Scroll Websites: make your AI agent build cinematic websites that play as you scroll. A free skill for Claude Code, Codex and Cursor, with ten scroll designs and their build prompts. By MotionSites.",
+   "language": "JavaScript",
+   "pushed_at": "2026-12-25T05:06:46Z",
+   "compat": "plugins/cinematic-scroll-websites/skills/cinematic-scroll-websites/SKILL.md",
+   "why": "holds plugins/cinematic-scroll-websites/skills/cinematic-scroll-websites/SKILL.md"
+  },
+  {
+   "source": "github",
+   "repo": "paipiange2/easygame",
+   "url": "https://github.com/paipiange2/easygame",
+   "stars": 512,
+   "description": "拍片哥EasyGame（原 ai-minigame-publisher）— AI 小游戏多平台一键发布与小白可视化工作台（400+ OpenGame 模板、扫码/填 Key 登录、可选 AI 二创、17 平台一键上架）| Visual studio & one-click publisher for 17 platforms",
+   "language": "JavaScript",
+   "pushed_at": "2026-12-30T06:24:29Z",
+   "compat": ".agents/skills/easygame/SKILL.md",
+   "why": "holds .agents/skills/easygame/SKILL.md"
+  },
+  {
+   "source": "github",
+   "repo": "jotage0410/genealogia-brasil",
+   "url": "https://github.com/jotage0410/genealogia-brasil",
+   "stars": 502,
+   "description": "Métodos, listas de arquivos e ajuda para pesquisar a história da sua família no Brasil. Mande o link no Claude e converse. Cresce com quem usa e contribui.",
+   "language": "Python",
+   "pushed_at": "2026-12-30T10:00:38Z",
+   "compat": ".claude/skills/arvore-html/SKILL.md",
+   "why": "holds .claude/skills/arvore-html/SKILL.md"
+  },
+  {
+   "source": "github",
+   "repo": "stlin256/paper-broadside",
+   "url": "https://github.com/stlin256/paper-broadside",
+   "stars": 499,
+   "description": "岸舰导弹-向海军论文开炮！ | Paper Broadside · Open research evidence registry",
+   "language": "Python",
+   "pushed_at": "2026-12-30T11:41:15Z",
+   "compat": "skills/author-paper-review/SKILL.md",
+   "why": "holds skills/author-paper-review/SKILL.md"
+  },
+  {
+   "source": "github",
+   "repo": "aimrdy/dotta-experiments",
+   "url": "https://github.com/aimrdy/dotta-experiments",
+   "stars": 441,
+   "description": "A Claude Code skill for hi-bit style: real 3D objects drawn as crisp pixel art. Comes with a katana, a pistol that comes apart and an F-35. WebGPU + Three.js.",
+   "language": "JavaScript",
+   "pushed_at": "2026-12-24T08:43:45Z",
+   "compat": "skills/dotta-experiments/SKILL.md",
+   "why": "holds skills/dotta-experiments/SKILL.md"
+  },
+  {
+   "source": "github",
+   "repo": "gokayfem/conceptual-smooth-rigging",
+   "url": "https://github.com/gokayfem/conceptual-smooth-rigging",
+   "stars": 348,
+   "description": "Blender rigging workflow, deformation checks and a worked orc parkour scene.",
+   "language": "Python",
+   "pushed_at": "2026-12-30T03:54:26Z",
+   "compat": "skills/conceptual-smooth-rigging/SKILL.md",
+   "why": "holds skills/conceptual-smooth-rigging/SKILL.md"
+  },
+  {
+   "source": "hackernews",
+   "title": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
+   "url": "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072",
+   "points": 620,
+   "discussion": "https://news.ycombinator.com/item?id=51114459",
+   "stars": 620
+  },
+  {
+   "source": "hackernews",
+   "title": "Two New Anthropic Fingerprinting Software Found – Sift and Glistening Summit",
+   "url": "https://www.reddit.com/r/ClaudeCode/comments/1ywsrey/two_new_anthropic_fingerprinting_software_found/",
+   "points": 46,
+   "discussion": "https://news.ycombinator.com/item?id=51111464",
+   "stars": 46
+  },
+  {
+   "source": "hackernews",
+   "title": "Anthropic removes hidden Claude Desktop system scanner after backlash",
+   "url": "https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash/",
+   "points": 29,
+   "discussion": "https://news.ycombinator.com/item?id=51114779",
+   "stars": 29
+  },
+  {
+   "source": "hackernews",
+   "title": "NVIDIA open weight model Nemotron 4 reported to beat Claude Fable 5.2",
+   "url": "https://twitter.com/QadmiriOmar/status/2137953039151755546",
+   "points": 26,
+   "discussion": "https://news.ycombinator.com/item?id=51110632",
+   "stars": 26
+  },
+  {
+   "source": "hackernews",
+   "title": "Anthropic Admits 'Spyware' in Claude Desktop Was on Your Smartphone Too",
+   "url": "https://decrypt.co/385755/anthropic-spyware-claude-desktop-smartphone-too",
+   "points": 19,
+   "discussion": "https://news.ycombinator.com/item?id=51111915",
+   "stars": 19
+  },
+  {
+   "source": "hackernews",
+   "title": "Anthropic Asked Rabbi Who Justifies Killing Babies to Help Shape Claude's Morals",
+   "url": "https://twitter.com/wallyrashid/status/2137979876678525100",
+   "points": 15,
+   "discussion": "https://news.ycombinator.com/item?id=51113538",
+   "stars": 15
+  },
+  {
+   "source": "hackernews",
+   "title": "Anthropic Got Caught Spying. Check Your Claude [video]",
+   "url": "https://www.youtube.com/watch?v=jqQpQkTJYY0",
+   "points": 8,
+   "discussion": "https://news.ycombinator.com/item?id=51110935",
+   "stars": 8
+  },
+  {
+   "source": "hackernews",
+   "title": "Claude users erupt over Anthropic's hidden tracking tool",
+   "url": "https://www.axios.com/2026/12/29/anthropic-backlash-claude-secret-tracking-tool",
+   "points": 7,
+   "discussion": "https://news.ycombinator.com/item?id=51115253",
+   "stars": 7
+  },
+  {
+   "source": "hackernews",
+   "title": "Show HN: Callgeist – move your Artifacts out of Claude",
+   "url": "https://www.callgeist.com/",
+   "points": 7,
+   "discussion": "https://news.ycombinator.com/item?id=51095463",
+   "stars": 7
+  },
+  {
+   "source": "hackernews",
+   "title": "Show HN: Self-hosted archive for all your AI chats, instantly searchable",
+   "url": "https://github.com/ameesme/fiche",
+   "points": 5,
+   "discussion": "https://news.ycombinator.com/item?id=51108949",
+   "stars": 5
+  },
+  {
+   "source": "hackernews",
+   "title": "Anthropic limits Zero Data Retention for businesses using Claude Opus 5.6",
+   "url": "https://the-decoder.com/anthropic-limits-zero-data-retention-for-businesses-using-claude-opus-5-6/",
+   "points": 4,
+   "discussion": "https://news.ycombinator.com/item?id=51117544",
+   "stars": 4
+  },
+  {
+   "source": "hackernews",
+   "title": "T3 Code faces App Store removal after mentioning Claude in its description",
+   "url": "https://twitter.com/theo/status/2138016006954193180",
+   "points": 4,
+   "discussion": "https://news.ycombinator.com/item?id=51111913",
+   "stars": 4
+  }
+ ]
+}

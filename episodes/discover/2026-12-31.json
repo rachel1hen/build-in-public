@@ -1,0 +1,239 @@
+{
+ "date": "2026-12-31",
+ "since": "2026-12-24",
+ "counts": {
+  "github_candidates": 87,
+  "github_compatible": 24,
+  "news_and_papers": 125
+ },
+ "shortlist": [
+  {
+   "source": "github",
+   "repo": "DeadInternetStudios/wet-pixels",
+   "url": "https://github.com/DeadInternetStudios/wet-pixels",
+   "stars": 3267,
+   "description": "Pixel art, solved. With dynamic lighting. An AI agent skill and Python toolkit for any game engine, with real-time 3D lighting and weather in Godot.",
+   "language": "Python",
+   "pushed_at": "2026-12-30T17:56:17Z",
+   "compat": "skills/pixel/SKILL.md",
+   "why": "holds skills/pixel/SKILL.md"
+  },
+  {
+   "source": "github",
+   "repo": "andrewtdiz/anime-pilot",
+   "url": "https://github.com/andrewtdiz/anime-pilot",
+   "stars": 1319,
+   "description": "An anime character built from code in Clay Engine",
+   "language": "TypeScript",
+   "pushed_at": "2026-12-26T04:18:55Z",
+   "compat": ".claude/skills/anime-character-in-code/SKILL.md",
+   "why": "holds .claude/skills/anime-character-in-code/SKILL.md"
+  },
+  {
+   "source": "github",
+   "repo": "stlin256/paper-broadside",
+   "url": "https://github.com/stlin256/paper-broadside",
+   "stars": 900,
+   "description": "岸舰导弹-向海军论文开炮！ | Paper Broadside · Open research evidence registry",
+   "language": "JavaScript",
+   "pushed_at": "2026-12-31T11:44:40Z",
+   "compat": "skills/author-paper-review/SKILL.md",
+   "why": "holds skills/author-paper-review/SKILL.md"
+  },
+  {
+   "source": "github",
+   "repo": "xraymemory/shrooms.md",
+   "url": "https://github.com/xraymemory/shrooms.md",
+   "stars": 870,
+   "description": "LOG IN, TURN ON, FREAK OUT",
+   "language": "",
+   "pushed_at": "2026-12-31T06:50:12Z",
+   "compat": "SKILL.md",
+   "why": "holds SKILL.md"
+  },
+  {
+   "source": "github",
+   "repo": "samyin999/busy-clawd",
+   "url": "https://github.com/samyin999/busy-clawd",
+   "stars": 721,
+   "description": "A small Clawd on Claude Code's message box who acts out what Claude is doing",
+   "language": "TypeScript",
+   "pushed_at": "2026-12-31T08:17:09Z",
+   "compat": "skills/make/SKILL.md",
+   "why": "holds skills/make/SKILL.md"
+  },
+  {
+   "source": "github",
+   "repo": "farrashaykar/not-just-x",
+   "url": "https://github.com/farrashaykar/not-just-x",
+   "stars": 667,
+   "description": "Anti-slop and humanizer skill for every medium, in English, Indonesian and Mandarin (beta). Detects machine-made habits, keeps facts and voice. No frontier model required.",
+   "language": "JavaScript",
+   "pushed_at": "2026-12-31T12:14:57Z",
+   "compat": "skills/not-just-x/SKILL.md",
+   "why": "holds skills/not-just-x/SKILL.md"
+  },
+  {
+   "source": "github",
+   "repo": "Motionsites-AI/cinematic-scroll",
+   "url": "https://github.com/Motionsites-AI/cinematic-scroll",
+   "stars": 645,
+   "description": "Cinematic Scroll Websites: make your AI agent build cinematic websites that play as you scroll. A free skill for Claude Code, Codex and Cursor, with ten scroll designs and their build prompts. By MotionSites.",
+   "language": "JavaScript",
+   "pushed_at": "2026-12-25T05:06:46Z",
+   "compat": "plugins/cinematic-scroll-websites/skills/cinematic-scroll-websites/SKILL.md",
+   "why": "holds plugins/cinematic-scroll-websites/skills/cinematic-scroll-websites/SKILL.md"
+  },
+  {
+   "source": "github",
+   "repo": "jotage0410/genealogia-brasil",
+   "url": "https://github.com/jotage0410/genealogia-brasil",
+   "stars": 572,
+   "description": "Métodos, listas de arquivos e ajuda para pesquisar a história da sua família no Brasil. Mande o link no Claude e converse. Cresce com quem usa e contribui.",
+   "language": "Python",
+   "pushed_at": "2026-12-31T03:17:55Z",
+   "compat": ".claude/skills/ajudar-outras-familias/SKILL.md",
+   "why": "holds .claude/skills/ajudar-outras-familias/SKILL.md"
+  },
+  {
+   "source": "github",
+   "repo": "paipiange2/easygame",
+   "url": "https://github.com/paipiange2/easygame",
+   "stars": 561,
+   "description": "拍片哥EasyGame（原 ai-minigame-publisher）— AI 小游戏多平台一键发布与小白可视化工作台（400+ OpenGame 模板、扫码/填 Key 登录、可选 AI 二创、17 平台一键上架）| Visual studio & one-click publisher for 17 platforms",
+   "language": "JavaScript",
+   "pushed_at": "2026-12-31T03:47:58Z",
+   "compat": ".agents/skills/easygame/SKILL.md",
+   "why": "holds .agents/skills/easygame/SKILL.md"
+  },
+  {
+   "source": "github",
+   "repo": "luisMDev/game-mechanics-skill",
+   "url": "https://github.com/luisMDev/game-mechanics-skill",
+   "stars": 552,
+   "description": "Claude Code skill with 20 game design mechanics that make games fun, transcribed from a post by @gognaa",
+   "language": "",
+   "pushed_at": "2026-12-31T11:12:59Z",
+   "compat": "skills/game-mechanics/SKILL.md",
+   "why": "holds skills/game-mechanics/SKILL.md"
+  },
+  {
+   "source": "github",
+   "repo": "lusor-ai/phone-cli",
+   "url": "https://github.com/lusor-ai/phone-cli",
+   "stars": 430,
+   "description": "Control real iPhones (iOS 27+, zero Xcode) and Androids from the command line or MCP.",
+   "language": "Rust",
+   "pushed_at": "2026-12-31T05:56:25Z",
+   "compat": "experimental/phone-cli-blood/skills/blood-phone/SKILL.md",
+   "why": "holds experimental/phone-cli-blood/skills/blood-phone/SKILL.md"
+  },
+  {
+   "source": "github",
+   "repo": "bikinmotion/bloodmotion",
+   "url": "https://github.com/bikinmotion/bloodmotion",
+   "stars": 419,
+   "description": "Hyperframes alternative, written in blood language, HTML to video engine, without a browser",
+   "language": "HTML",
+   "pushed_at": "2026-12-31T11:08:10Z",
+   "compat": "skills/bloodmotion/SKILL.md",
+   "why": "holds skills/bloodmotion/SKILL.md"
+  },
+  {
+   "source": "hackernews",
+   "title": "Claude Sift Beacon Evidence",
+   "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+   "points": 458,
+   "discussion": "https://news.ycombinator.com/item?id=51130170",
+   "stars": 458
+  },
+  {
+   "source": "hackernews",
+   "title": "Request Your Claude Data",
+   "url": "https://declauding.org/",
+   "points": 270,
+   "discussion": "https://news.ycombinator.com/item?id=51128612",
+   "stars": 270
+  },
+  {
+   "source": "hackernews",
+   "title": "Anthropic Claude Desktop Privacy Class Action Complaint",
+   "url": "https://www.hallattorneys.com/dockets/anthropic",
+   "points": 189,
+   "discussion": "https://news.ycombinator.com/item?id=51129158",
+   "stars": 189
+  },
+  {
+   "source": "hackernews",
+   "title": "Anthropic Claude Desktop Privacy Class Action",
+   "url": "https://www.hallattorneys.com/anthropic",
+   "points": 45,
+   "discussion": "https://news.ycombinator.com/item?id=51129192",
+   "stars": 45
+  },
+  {
+   "source": "hackernews",
+   "title": "Claude sending plain-text chat titles to Sift Science",
+   "url": "https://twitter.com/DavidRBellamy/status/2138458339247833340",
+   "points": 30,
+   "discussion": "https://news.ycombinator.com/item?id=51128617",
+   "stars": 30
+  },
+  {
+   "source": "hackernews",
+   "title": "Claude Shipped a Second Fingerprinter",
+   "url": "https://twitter.com/omeragoldberg/status/2138060760173490359",
+   "points": 23,
+   "discussion": "https://news.ycombinator.com/item?id=51129309",
+   "stars": 23
+  },
+  {
+   "source": "hackernews",
+   "title": "Show HN: I indexed 200k UI components so Claude stops building its own",
+   "url": "https://github.com/mishafyi/OpenDesign-MCP",
+   "points": 20,
+   "discussion": "https://news.ycombinator.com/item?id=51123786",
+   "stars": 20
+  },
+  {
+   "source": "hackernews",
+   "title": "Human directed agent swarm claims to have found a lot of fraud by City of Austin",
+   "url": "https://twitter.com/atxdatadigger/status/2131392602280694217",
+   "points": 19,
+   "discussion": "https://news.ycombinator.com/item?id=51128917",
+   "stars": 19
+  },
+  {
+   "source": "hackernews",
+   "title": "Anthropic' class action lawsuit after Claude Desktop scanned users' PCs",
+   "url": "https://www.notebookcheck.net/Anthropic-hit-with-class-action-lawsuit-after-Claude-Desktop-secretly-scanned-users-PCs.1492758.0.html",
+   "points": 6,
+   "discussion": "https://news.ycombinator.com/item?id=51130571",
+   "stars": 6
+  },
+  {
+   "source": "hackernews",
+   "title": "Show HN: Self-hosted archive for all your AI chats, instantly searchable",
+   "url": "https://github.com/ameesme/fiche",
+   "points": 5,
+   "discussion": "https://news.ycombinator.com/item?id=51108949",
+   "stars": 5
+  },
+  {
+   "source": "hackernews",
+   "title": "\"Go back to Win32\": An ex-Microsoft exec says C# \"killed\" Windows app dev",
+   "url": "https://www.windowslatest.com/2026/12/30/go-back-to-win32-an-ex-microsoft-exec-says-c-really-killed-windows-app-development-and-in-the-age-of-ai-coding-agents-the-old-api-can-do-it-all/",
+   "points": 5,
+   "discussion": "https://news.ycombinator.com/item?id=51130027",
+   "stars": 5
+  },
+  {
+   "source": "hackernews",
+   "title": "Anthropic disguises a third-party beacon tracker inside Claude",
+   "url": "https://twitter.com/DavidRBellamy/status/2138497629382160871",
+   "points": 4,
+   "discussion": "https://news.ycombinator.com/item?id=51130291",
+   "stars": 4
+  }
+ ]
+}

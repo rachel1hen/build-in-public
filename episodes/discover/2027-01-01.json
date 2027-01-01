@@ -1,0 +1,239 @@
+{
+ "date": "2027-01-01",
+ "since": "2026-12-25",
+ "counts": {
+  "github_candidates": 94,
+  "github_compatible": 24,
+  "news_and_papers": 125
+ },
+ "shortlist": [
+  {
+   "source": "github",
+   "repo": "DeadInternetStudios/wet-pixels",
+   "url": "https://github.com/DeadInternetStudios/wet-pixels",
+   "stars": 4665,
+   "description": "Pixel art, solved. With dynamic lighting. An AI agent skill and Python toolkit for any game engine, with real-time 3D lighting and weather in Godot.",
+   "language": "Python",
+   "pushed_at": "2026-12-31T23:45:06Z",
+   "compat": "skills/pixel/SKILL.md",
+   "why": "holds skills/pixel/SKILL.md"
+  },
+  {
+   "source": "github",
+   "repo": "andrewtdiz/anime-pilot",
+   "url": "https://github.com/andrewtdiz/anime-pilot",
+   "stars": 1392,
+   "description": "An anime character built from code in Clay Engine",
+   "language": "TypeScript",
+   "pushed_at": "2026-12-26T04:18:55Z",
+   "compat": ".claude/skills/anime-character-in-code/SKILL.md",
+   "why": "holds .claude/skills/anime-character-in-code/SKILL.md"
+  },
+  {
+   "source": "github",
+   "repo": "farrashaykar/not-just-x",
+   "url": "https://github.com/farrashaykar/not-just-x",
+   "stars": 1188,
+   "description": "Anti-slop and humanizer skill for every medium: English and Indonesian, with beta Mandarin, Japanese, Korean and French. Detects machine-made habits, keeps facts and voice. No frontier model required.",
+   "language": "JavaScript",
+   "pushed_at": "2027-01-01T10:35:13Z",
+   "compat": "skills/not-just-x/SKILL.md",
+   "why": "holds skills/not-just-x/SKILL.md"
+  },
+  {
+   "source": "github",
+   "repo": "xraymemory/shrooms.md",
+   "url": "https://github.com/xraymemory/shrooms.md",
+   "stars": 1126,
+   "description": "LOG IN, TURN ON, FREAK OUT",
+   "language": "",
+   "pushed_at": "2026-12-31T06:50:12Z",
+   "compat": "SKILL.md",
+   "why": "holds SKILL.md"
+  },
+  {
+   "source": "github",
+   "repo": "stlin256/paper-broadside",
+   "url": "https://github.com/stlin256/paper-broadside",
+   "stars": 1028,
+   "description": "岸舰导弹-向海军论文开炮！ | Paper Broadside · Open research evidence registry",
+   "language": "JavaScript",
+   "pushed_at": "2027-01-01T12:48:19Z",
+   "compat": "skills/author-paper-review/SKILL.md",
+   "why": "holds skills/author-paper-review/SKILL.md"
+  },
+  {
+   "source": "github",
+   "repo": "luisMDev/game-mechanics-skill",
+   "url": "https://github.com/luisMDev/game-mechanics-skill",
+   "stars": 656,
+   "description": "Claude Code skill with 20 game design mechanics that make games fun, transcribed from a post by @gognaa",
+   "language": "",
+   "pushed_at": "2026-12-31T11:12:59Z",
+   "compat": "skills/game-mechanics/SKILL.md",
+   "why": "holds skills/game-mechanics/SKILL.md"
+  },
+  {
+   "source": "github",
+   "repo": "jotage0410/genealogia-brasil",
+   "url": "https://github.com/jotage0410/genealogia-brasil",
+   "stars": 600,
+   "description": "Métodos, listas de arquivos e ajuda para pesquisar a história da sua família no Brasil. Mande o link no Claude e converse. Cresce com quem usa e contribui.",
+   "language": "Python",
+   "pushed_at": "2027-01-01T04:26:27Z",
+   "compat": ".claude/skills/ajudar-outras-familias/SKILL.md",
+   "why": "holds .claude/skills/ajudar-outras-familias/SKILL.md"
+  },
+  {
+   "source": "github",
+   "repo": "paipiange2/easygame",
+   "url": "https://github.com/paipiange2/easygame",
+   "stars": 588,
+   "description": "拍片哥EasyGame（原 ai-minigame-publisher）— AI 小游戏多平台一键发布与小白可视化工作台（400+ OpenGame 模板、扫码/填 Key 登录、可选 AI 二创、17 平台一键上架）| Visual studio & one-click publisher for 17 platforms",
+   "language": "JavaScript",
+   "pushed_at": "2027-01-01T05:56:59Z",
+   "compat": ".agents/skills/easygame/SKILL.md",
+   "why": "holds .agents/skills/easygame/SKILL.md"
+  },
+  {
+   "source": "github",
+   "repo": "yasirnoori/unslop-dashboard",
+   "url": "https://github.com/yasirnoori/unslop-dashboard",
+   "stars": 578,
+   "description": "A Claude skill that turns a vibecoded dashboard into one that looks designed.",
+   "language": "CSS",
+   "pushed_at": "2026-12-31T07:13:43Z",
+   "compat": "unslop-dashboard/SKILL.md",
+   "why": "holds unslop-dashboard/SKILL.md"
+  },
+  {
+   "source": "github",
+   "repo": "iagoesteevezz/toysRust",
+   "url": "https://github.com/iagoesteevezz/toysRust",
+   "stars": 531,
+   "description": "A lightweight, drop-in replacement for Microsoft PowerToys, written in Rust: 42 Windows utilities in one tiny process.",
+   "language": "Rust",
+   "pushed_at": "2027-01-01T12:50:44Z",
+   "compat": ".claude/",
+   "why": "holds .claude/"
+  },
+  {
+   "source": "github",
+   "repo": "bikinmotion/bloodmotion",
+   "url": "https://github.com/bikinmotion/bloodmotion",
+   "stars": 525,
+   "description": "Hyperframes alternative, written in blood language, HTML to video engine, without a browser",
+   "language": "HTML",
+   "pushed_at": "2027-01-01T03:15:32Z",
+   "compat": "skills/bloodmotion/SKILL.md",
+   "why": "holds skills/bloodmotion/SKILL.md"
+  },
+  {
+   "source": "github",
+   "repo": "lusor-ai/blood-phone",
+   "url": "https://github.com/lusor-ai/blood-phone",
+   "stars": 468,
+   "description": "Pure-Blood mobile phone CLI and stdio MCP server (1.5 MB single binary, ~1 ms cold start, zero deps). For zero-Xcode iOS 27+ see lusor-ai/phone-cli.",
+   "language": "Shell",
+   "pushed_at": "2026-12-31T14:31:38Z",
+   "compat": "skills/blood-phone/SKILL.md",
+   "why": "holds skills/blood-phone/SKILL.md"
+  },
+  {
+   "source": "hackernews",
+   "title": "Tell HN: Opus 5.5 is aggressively checking licenses",
+   "url": "https://news.ycombinator.com/item?id=51139671",
+   "points": 711,
+   "discussion": "https://news.ycombinator.com/item?id=51139671",
+   "stars": 711
+  },
+  {
+   "source": "hackernews",
+   "title": "Ask HN: What explains Anthropic's recent string of unpopular decisions?",
+   "url": "https://news.ycombinator.com/item?id=51140488",
+   "points": 140,
+   "discussion": "https://news.ycombinator.com/item?id=51140488",
+   "stars": 140
+  },
+  {
+   "source": "hackernews",
+   "title": "Tell HN: Today I have some hope about programming",
+   "url": "https://news.ycombinator.com/item?id=51142125",
+   "points": 136,
+   "discussion": "https://news.ycombinator.com/item?id=51142125",
+   "stars": 136
+  },
+  {
+   "source": "hackernews",
+   "title": "Chat titles and location data erroneously shared with fraud prevention provider",
+   "url": "https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider",
+   "points": 98,
+   "discussion": "https://news.ycombinator.com/item?id=51141937",
+   "stars": 98
+  },
+  {
+   "source": "hackernews",
+   "title": "Three low-cost models scored above Claude Opus 5.5 on 28 coding tasks",
+   "url": "https://pathguided.com/reports/workhorses",
+   "points": 64,
+   "discussion": "https://news.ycombinator.com/item?id=51141956",
+   "stars": 64
+  },
+  {
+   "source": "hackernews",
+   "title": "Claude Shannon: Scientific Aspects of Juggling (1993) [pdf]",
+   "url": "https://www.jonglage.net/theorie/notation/siteswap-avancee/refs/Claude%20Shannon%20-%20Scientific%20Aspects%20of%20Juggling.pdf",
+   "points": 60,
+   "discussion": "https://news.ycombinator.com/item?id=51139410",
+   "stars": 60
+  },
+  {
+   "source": "hackernews",
+   "title": "Show HN: PhotoBomb3D – Print any image and fold it into a 3D cube",
+   "url": "https://henrygetz.github.io/PhotoBomb3D/",
+   "points": 41,
+   "discussion": "https://news.ycombinator.com/item?id=51143447",
+   "stars": 41
+  },
+  {
+   "source": "hackernews",
+   "title": "Tell HN: You can't ever change your Anthropic email",
+   "url": "https://news.ycombinator.com/item?id=51145835",
+   "points": 27,
+   "discussion": "https://news.ycombinator.com/item?id=51145835",
+   "stars": 27
+  },
+  {
+   "source": "hackernews",
+   "title": "Show HN: I indexed 200k UI components so Claude stops building its own",
+   "url": "https://github.com/mishafyi/OpenDesign-MCP",
+   "points": 22,
+   "discussion": "https://news.ycombinator.com/item?id=51123786",
+   "stars": 22
+  },
+  {
+   "source": "hackernews",
+   "title": "Show HN: I built a local-first typesetting studio, Manicule",
+   "url": "https://vnymay.github.io/Manicule/",
+   "points": 7,
+   "discussion": "https://news.ycombinator.com/item?id=51145721",
+   "stars": 7
+  },
+  {
+   "source": "hackernews",
+   "title": "Show HN: I built a local-first typesetting studio, Manicule",
+   "url": "https://vnymay.github.io/Manicule/",
+   "points": 7,
+   "discussion": "https://news.ycombinator.com/item?id=51145721",
+   "stars": 7
+  },
+  {
+   "source": "hackernews",
+   "title": "Claude Fable refused deep research on Peptides, Cell engineering and mRNA",
+   "url": "https://news.ycombinator.com/item?id=51143507",
+   "points": 6,
+   "discussion": "https://news.ycombinator.com/item?id=51143507",
+   "stars": 6
+  }
+ ]
+}

@@ -1,0 +1,239 @@
+{
+ "date": "2027-01-02",
+ "since": "2026-12-26",
+ "counts": {
+  "github_candidates": 95,
+  "github_compatible": 24,
+  "news_and_papers": 125
+ },
+ "shortlist": [
+  {
+   "source": "github",
+   "repo": "DeadInternetStudios/wet-pixels",
+   "url": "https://github.com/DeadInternetStudios/wet-pixels",
+   "stars": 5781,
+   "description": "Pixel art, solved. With dynamic lighting. An AI agent skill and Python toolkit for any game engine, with real-time 3D lighting and weather in Godot.",
+   "language": "Python",
+   "pushed_at": "2027-01-02T10:18:36Z",
+   "compat": "skills/pixel/SKILL.md",
+   "why": "holds skills/pixel/SKILL.md"
+  },
+  {
+   "source": "github",
+   "repo": "yasirnoori/unslop-dashboard",
+   "url": "https://github.com/yasirnoori/unslop-dashboard",
+   "stars": 1599,
+   "description": "A Claude skill that turns a vibecoded dashboard into one that looks designed.",
+   "language": "CSS",
+   "pushed_at": "2026-12-31T07:13:43Z",
+   "compat": "unslop-dashboard/SKILL.md",
+   "why": "holds unslop-dashboard/SKILL.md"
+  },
+  {
+   "source": "github",
+   "repo": "iagoesteevezz/toysRust",
+   "url": "https://github.com/iagoesteevezz/toysRust",
+   "stars": 1528,
+   "description": "A lightweight, drop-in replacement for Microsoft PowerToys, written in Rust: 42 Windows utilities in one tiny process.",
+   "language": "Rust",
+   "pushed_at": "2027-01-02T11:28:54Z",
+   "compat": ".claude/",
+   "why": "holds .claude/"
+  },
+  {
+   "source": "github",
+   "repo": "farrashaykar/not-just-x",
+   "url": "https://github.com/farrashaykar/not-just-x",
+   "stars": 1216,
+   "description": "Anti-slop and humanizer skill for every medium: English and Indonesian, with beta Mandarin, Japanese, Korean and French. Detects machine-made habits, keeps facts and voice. No frontier model required.",
+   "language": "JavaScript",
+   "pushed_at": "2027-01-01T10:35:13Z",
+   "compat": "skills/not-just-x/SKILL.md",
+   "why": "holds skills/not-just-x/SKILL.md"
+  },
+  {
+   "source": "github",
+   "repo": "xraymemory/shrooms.md",
+   "url": "https://github.com/xraymemory/shrooms.md",
+   "stars": 1178,
+   "description": "LOG IN, TURN ON, FREAK OUT",
+   "language": "",
+   "pushed_at": "2026-12-31T06:50:12Z",
+   "compat": "SKILL.md",
+   "why": "holds SKILL.md"
+  },
+  {
+   "source": "github",
+   "repo": "stlin256/paper-broadside",
+   "url": "https://github.com/stlin256/paper-broadside",
+   "stars": 1098,
+   "description": "岸舰导弹-向海军论文开炮！ | Paper Broadside · Open research evidence registry",
+   "language": "JavaScript",
+   "pushed_at": "2027-01-02T11:09:39Z",
+   "compat": "skills/author-paper-review/SKILL.md",
+   "why": "holds skills/author-paper-review/SKILL.md"
+  },
+  {
+   "source": "github",
+   "repo": "luisMDev/game-mechanics-skill",
+   "url": "https://github.com/luisMDev/game-mechanics-skill",
+   "stars": 690,
+   "description": "Claude Code skill with 20 game design mechanics that make games fun, transcribed from a post by @gognaa",
+   "language": "",
+   "pushed_at": "2026-12-31T11:12:59Z",
+   "compat": "skills/game-mechanics/SKILL.md",
+   "why": "holds skills/game-mechanics/SKILL.md"
+  },
+  {
+   "source": "github",
+   "repo": "marcohildebrandmh-ops/booca-all-sports",
+   "url": "https://github.com/marcohildebrandmh-ops/booca-all-sports",
+   "stars": 605,
+   "description": "Free 3D compendium of human movement: one muscle figure, man or woman, 414 sports, 1,928 motions. See which muscle works, live in the browser. Refine motions with your own AI (MCP + skills). For animation, games and learning. Not medical or training advice, most muscle values are calculated. Read DISCLAIMER.md.",
+   "language": "JavaScript",
+   "pushed_at": "2026-12-31T17:16:46Z",
+   "compat": ".claude/skills/motion-gauntlet/SKILL.md",
+   "why": "holds .claude/skills/motion-gauntlet/SKILL.md"
+  },
+  {
+   "source": "github",
+   "repo": "tuzuminami/symplect3d",
+   "url": "https://github.com/tuzuminami/symplect3d",
+   "stars": 519,
+   "description": "CUDA-independent procedural 3D physics and photoreal CGI rendering engine in Rust (portable CPU + vendor-neutral wgpu), with AI-first architecture and documentation.",
+   "language": "Rust",
+   "pushed_at": "2027-01-02T10:52:24Z",
+   "compat": "skills/symplect3d/SKILL.md",
+   "why": "holds skills/symplect3d/SKILL.md"
+  },
+  {
+   "source": "github",
+   "repo": "sunmodza/picgrep",
+   "url": "https://github.com/sunmodza/picgrep",
+   "stars": 456,
+   "description": "Grep for local images in Rust — search by objects, layout, OCR & CLIP for terminals and AI agents.",
+   "language": "Rust",
+   "pushed_at": "2027-01-02T07:27:09Z",
+   "compat": ".agents/skills/picgrep/SKILL.md",
+   "why": "holds .agents/skills/picgrep/SKILL.md"
+  },
+  {
+   "source": "github",
+   "repo": "ghostayame/data-broker-opt-out-skill",
+   "url": "https://github.com/ghostayame/data-broker-opt-out-skill",
+   "stars": 438,
+   "description": "A Claude skill that finds data brokers and people-search sites exposing your personal information, then helps you opt out. ",
+   "language": "",
+   "pushed_at": "2026-12-30T00:34:32Z",
+   "compat": "data-broker-opt-out/SKILL.md",
+   "why": "holds data-broker-opt-out/SKILL.md"
+  },
+  {
+   "source": "github",
+   "repo": "Sstobo/bloodlathe",
+   "url": "https://github.com/Sstobo/bloodlathe",
+   "stars": 431,
+   "description": "A Blood language pipeline that converts images to 3d models with skeletons and procedural animation. Run by your Claude Code or Codex agent.",
+   "language": "JavaScript",
+   "pushed_at": "2027-01-02T06:30:00Z",
+   "compat": "studio/bloodlathe/skill/SKILL.md",
+   "why": "holds studio/bloodlathe/skill/SKILL.md"
+  },
+  {
+   "source": "hackernews",
+   "title": "Claude fraud modules use prompt injection to deter agents from doing writeups",
+   "url": "https://news.ycombinator.com/item?id=51153304",
+   "points": 41,
+   "discussion": "https://news.ycombinator.com/item?id=51153304",
+   "stars": 41
+  },
+  {
+   "source": "hackernews",
+   "title": "Show HN: I built a local-first typesetting studio, Manicule",
+   "url": "https://vnymay.github.io/Manicule/",
+   "points": 35,
+   "discussion": "https://news.ycombinator.com/item?id=51145721",
+   "stars": 35
+  },
+  {
+   "source": "hackernews",
+   "title": "Show HN: mi1gba – Run Monkey Island 1 on a GBA",
+   "url": "https://github.com/iamjackg/mi1gba",
+   "points": 27,
+   "discussion": "https://news.ycombinator.com/item?id=51148773",
+   "stars": 27
+  },
+  {
+   "source": "hackernews",
+   "title": "Anthropic shared chat titles and location data with Sift for 18 months",
+   "url": "https://www.engadget.com/2361715/anthropic-claude-user-data-unintentionally-sent-to-a-fraud-detection-vendor/",
+   "points": 23,
+   "discussion": "https://news.ycombinator.com/item?id=51156279",
+   "stars": 23
+  },
+  {
+   "source": "hackernews",
+   "title": "Show HN: Porthog – See what's running on your localhost ports",
+   "url": "https://github.com/sutharjay1/porthog",
+   "points": 9,
+   "discussion": "https://news.ycombinator.com/item?id=51145950",
+   "stars": 9
+  },
+  {
+   "source": "hackernews",
+   "title": "Gemini Now Ignores Rules, Similar to Claude. What's Your AI Quality Solution?",
+   "url": "https://news.ycombinator.com/item?id=51150064",
+   "points": 8,
+   "discussion": "https://news.ycombinator.com/item?id=51150064",
+   "stars": 8
+  },
+  {
+   "source": "hackernews",
+   "title": "Ask HN: Why is Hacker News suppressing news critical of Anthropic?",
+   "url": "https://news.ycombinator.com/item?id=51154811",
+   "points": 7,
+   "discussion": "https://news.ycombinator.com/item?id=51154811",
+   "stars": 7
+  },
+  {
+   "source": "hackernews",
+   "title": "Show HN: Helios ADE, all your coding agents in single chat, across machines",
+   "url": "https://github.com/viditvidit/helios-ade",
+   "points": 5,
+   "discussion": "https://news.ycombinator.com/item?id=51135972",
+   "stars": 5
+  },
+  {
+   "source": "hackernews",
+   "title": "A hand-built reflex agent that learns NieR:Automata on Linux",
+   "url": "https://github.com/VeritySH/zafarayla",
+   "points": 5,
+   "discussion": "https://news.ycombinator.com/item?id=51155316",
+   "stars": 5
+  },
+  {
+   "source": "hackernews",
+   "title": "Ask HN: How to grow as software engineer in 2027?",
+   "url": "https://news.ycombinator.com/item?id=51153581",
+   "points": 4,
+   "discussion": "https://news.ycombinator.com/item?id=51153581",
+   "stars": 4
+  },
+  {
+   "source": "hackernews",
+   "title": "Show HN: Dynamotd – SSH login message that shows what's wrong with your server",
+   "url": "https://github.com/gdubicki/dynamotd",
+   "points": 3,
+   "discussion": "https://news.ycombinator.com/item?id=51151486",
+   "stars": 3
+  },
+  {
+   "source": "hackernews",
+   "title": "Opus 5.6 refuses to share dialog from movies",
+   "url": "https://claude.ai/share/b0320842-2cfc-48c6-b2de-d21f4bdec473",
+   "points": 3,
+   "discussion": "https://news.ycombinator.com/item?id=51151050",
+   "stars": 3
+  }
+ ]
+}
